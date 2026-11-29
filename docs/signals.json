@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:09:36+09:00",
+  "generated_at": "2026-11-29T12:35:47+09:00",
   "items": [
     {
       "id": "event-1a0c4b72",
@@ -2098,6 +2098,21 @@
       "first_seen": "2026-11-18"
     },
     {
+      "id": "weather-53b1ab07",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週日多雲時晴、週一晴時多雲、週二晴時多雲、週三多雲、週四多雲、週五多雲時晴、週六晴時多雲；氣溫約 17～27°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-11-29",
+      "date_end": null,
+      "area": "全島",
+      "category": "天氣",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false
+    },
+    {
       "id": "news-7f856226",
       "kind": "news",
       "title": "離島博覽會在那霸登場至11/29",
@@ -2483,6 +2498,22 @@
       "first_seen": null
     },
     {
+      "id": "event-b143ace3",
+      "kind": "event",
+      "title": "沖繩外面的被爐嗎？",
+      "summary": "「沖繩外面的被爐嗎？」絲滿的海葡萄農場“Kaindo”，可欣賞海上日落的“日落被爐”僅在冬季開放！",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000019.000138819.html",
+      "date": "2026-11-29",
+      "date_end": "2026-12-29",
+      "area": "南部",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-11-26"
+    },
+    {
       "id": "event-9b555459",
       "kind": "event",
       "title": "幸福微笑雜貨Vol.12彡",
@@ -2651,21 +2682,6 @@
       "area": "離島",
       "category": "天氣警報",
       "tourist_impact": "none",
-      "local_life": false,
-      "vibe": false
-    },
-    {
-      "id": "weather-6c46fb2f",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週六多雲時晴、週日晴時多雲、週一晴時多雲、週二晴時多雲、週三多雲時晴、週四多雲、週五多雲時晴；氣溫約 17～27°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-11-28",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
       "local_life": false,
       "vibe": false
     },
@@ -2911,11 +2927,11 @@
       "first_seen": "2026-11-26"
     },
     {
-      "id": "event-ba2e966f",
+      "id": "event-4b27dd3e",
       "kind": "event",
-      "title": "迪士尼經典 ~ 魔術之夜音樂會 2026",
+      "title": "迪士尼經典魔法之夜音樂會 2026",
       "summary": "11/28 週六 沖繩\n沖繩會議中心劇場大樓\n演出開始時間 19:00 開門時間 18:00\n\nS 座位 8,900 A 座位 7,700 有限 SS 座位 12,000 已售完 學生座位 2,200 已售完\n\n學生座位將透過 RBC T…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://www.harmonyjapan.com/doc2026/",
       "date": "2026-11-28",
       "date_end": "2026-11-29",
@@ -2924,14 +2940,14 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": null
+      "first_seen": "2026-11-29"
     },
     {
-      "id": "event-d7fa3959",
+      "id": "event-74cf37ab",
       "kind": "event",
-      "title": "第22屆宇流麻市產業節",
+      "title": "第22屆宇流麻市工業節",
       "summary": "第22屆宇流麻市產業節將於2026年舉辦\n以固志川永旺為主會場，是體驗宇流麻魅力產業的機會，請與家人朋友一同前來。\n日期和時間 2026年11月28日（星期六）和29日（星期日）10:00 17:00\n\n日期和時間\n2026年11月28日…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://www.city.uruma.lg.jp/1007002000/event/p000003.html",
       "date": "2026-11-28",
       "date_end": "2026-11-29",
@@ -2940,7 +2956,7 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-11-12"
+      "first_seen": "2026-11-29"
     },
     {
       "id": "event-db12900e",
@@ -2959,27 +2975,11 @@
       "first_seen": "2026-11-12"
     },
     {
-      "id": "event-5174074c",
-      "kind": "event",
-      "title": "沖繩高中舞台節2026（沖繩本田贊助）",
-      "summary": "",
-      "source": "okinawastory",
-      "url": "https://gakuaru.jp/gakuarufesta_special/",
-      "date": "2026-11-28",
-      "date_end": "2026-11-29",
-      "area": "中部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": true,
-      "first_seen": "2026-11-25"
-    },
-    {
       "id": "event-c7113101",
       "kind": "event",
       "title": "沖繩美食跳蚤 vol.28",
       "summary": "\\ 沖繩美食跳蚤第 28 卷/即將舉行\n\n下面是英文\n\n11/28 12:00-21:00（週六）\n11/29 12:00-18:00（週日）\n宜野灣碼頭海濱公園\n入場費：300日圓\n22歲以下免費，23歲以上每人300日圓。\n\nOKIN…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://www.instagram.com/p/DeTQriwAWXN/?img_index=1",
       "date": "2026-11-28",
       "date_end": "2026-11-29",
@@ -2988,23 +2988,7 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
-    },
-    {
-      "id": "event-aba58bb7",
-      "kind": "event",
-      "title": "沖繩外面的被爐嗎？",
-      "summary": "「沖繩外面的被爐嗎？」絲滿的海葡萄農場“Kaindo”，可欣賞海上日落的“日落被爐”僅在冬季開放！",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000019.000138819.html",
-      "date": "2026-11-28",
-      "date_end": "2026-12-28",
-      "area": "南部",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-26"
+      "first_seen": "2026-11-29"
     },
     {
       "id": "event-2c74d80a",
@@ -3023,11 +3007,11 @@
       "first_seen": "2026-11-26"
     },
     {
-      "id": "event-4eb12e6b",
+      "id": "event-48b3f748",
       "kind": "event",
-      "title": "「新里釀酒廠180週年感恩節」",
+      "title": "新裡清酒釀酒廠 180 週年感恩節",
       "summary": "沖繩最古老的釀酒廠新裡清酒釀酒廠慶祝成立 180 週年\n適合全家人一起度過的 2 天樂趣，包括工廠參觀、泡盛研討會、現場音樂和 Eisa。\n\n沖繩縣宇流麻市成立於 1846 年的新里酒造株式會社是沖繩最古老的釀酒廠，將於 2026 年迎來…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://shinzato-shuzo.co.jp/news/detail/6979/",
       "date": "2026-11-28",
       "date_end": "2026-11-29",
@@ -3036,46 +3020,14 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-12"
+      "first_seen": "2026-11-29"
     },
     {
-      "id": "event-9ef2757a",
+      "id": "event-ec2bd808",
       "kind": "event",
-      "title": "KAZE JETSKI 在宮古島享受耐力",
-      "summary": "沖繩縣宮古島市與那霸前濱海灘\n\n 學校/駕駛活動/比賽\n日期與時間：2026年11月28日星期六 - 2026年11月29日星期日申請期間：2026年10月1日（星期四）9:00 2026年10月31日（星期六）\n地點 宮古島前濱海灘 地…",
-      "source": "okinawastory",
-      "url": "https://www.kawasaki-motors.com/ja-jp/events/1409/kazejetskienjoy%E8%80%90%E4%B9%85in%E5%AE%AE%E5%8F%A4%E5%B3%B6",
-      "date": "2026-11-28",
-      "date_end": "2026-11-29",
-      "area": "離島",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": null
-    },
-    {
-      "id": "event-fea1749d",
-      "kind": "event",
-      "title": "5號那霸服裝",
-      "summary": "沖繩Cosplay City主辦的#Cosplay活動\n第五屆#NahaCos 申請今天開始\n\n11 月 28 日星期六 倉庫島\n\n11月29日 日本國際通\n\n點此申請參與\n https://bi-cos.com/nahacos5\n\n申請…",
-      "source": "okinawastory",
-      "url": "https://x.com/okicoscity/status/2086726091293733013",
-      "date": "2026-11-28",
-      "date_end": "2026-11-29",
-      "area": "中部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-12"
-    },
-    {
-      "id": "event-aebb22fb",
-      "kind": "event",
-      "title": "2026年琉球瑜珈節",
+      "title": "ヨガフェスタ琉球2026開催決定",
       "summary": "連結、擴充、健康\n2026年11月28日（星期六）、29日（星期日）\n海洋博公園 護衛21世紀森林公園\n海洋博公園慶祝開園50週年\n為沖繩注入活力的參與活動\n由 @yambaru_tsunagaru 製作",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://www.instagram.com/yogafest_ryukyu/",
       "date": "2026-11-28",
       "date_end": "2026-11-29",
@@ -3084,7 +3036,39 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-11-25"
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "event-9ef2757a",
+      "kind": "event",
+      "title": "KAZE JETSKI 在宮古島享受耐力",
+      "summary": "沖繩縣宮古島市與那霸前濱海灘\n\n 學校/駕駛活動/比賽\n日時2026年11月28日(土)-29日(日)參加申輒期間2026年10月1日(木) 9:0010月31日(土)\n地點宮古島前浜ビーチ所住沖縄県宮古島市與那霸前浜\nお問い合わせ先一般…",
+      "source": "okimeguri",
+      "url": "https://www.kawasaki-motors.com/ja-jp/events/1409/kazejetskienjoy%E8%80%90%E4%B9%85in%E5%AE%AE%E5%8F%A4%E5%B3%B6",
+      "date": "2026-11-28",
+      "date_end": "2026-11-29",
+      "area": "離島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-11-29"
+    },
+    {
+      "id": "event-fea1749d",
+      "kind": "event",
+      "title": "5號那霸服裝",
+      "summary": "沖繩Cosplay City主辦的#Cosplay活動\n第五屆#NahaCos 申請今天開始\n\n11 月 28 日星期六 倉庫島\n\n11月29日 日本國際通\n\n点击此处申请参与\n https://bi-cos.com/nahacos5…",
+      "source": "okimeguri",
+      "url": "https://x.com/okicoscity/status/2086726091293733013",
+      "date": "2026-11-28",
+      "date_end": "2026-11-29",
+      "area": "中部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-11-29"
     },
     {
       "id": "news-5507ebce",
@@ -3312,22 +3296,6 @@
       "vibe": false
     },
     {
-      "id": "event-fcb3c26a",
-      "kind": "event",
-      "title": "離島特產展",
-      "summary": "在離島特產展中品嚐各種美食，並欣賞當地的民謠以及傳統三線演奏。",
-      "source": "visitokinawa",
-      "url": "https://honyaku.j-server.com/LUCOKNWP/ns/tl.cgi/https://www.pref.okinawa.lg.jp/kensei/shinko/1017087/1017118/1030785/1041716.html?SLANG=ja&TLANG=zhb&XMODE=0&XCHARSET=utf-8&XJSID=0",
-      "date": "2026-11-27",
-      "date_end": "2026-11-29",
-      "area": "那霸",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-18"
-    },
-    {
       "id": "event-8e7b22f9",
       "kind": "event",
       "title": "舉辦兩人攝影展「Katariyashiba」",
@@ -3344,11 +3312,11 @@
       "first_seen": "2026-11-12"
     },
     {
-      "id": "event-385ce771",
+      "id": "event-0919b2bb",
       "kind": "event",
       "title": "第50屆琉球紅形聯盟展",
-      "summary": "关于第一届琉球红形协会展的通知。\n\n红型的历史是随着琉球王朝而演变的。\n\n巧合的是，该协会成立50周年，恰逢首里城正殿重建之年。\n\n回溯本源，我们重新审视前人传承下来的经典图案。\n\n尊重过去，连接未来。跨越時空的共鳴，\n我们希望让您感受到…",
-      "source": "okinawastory",
+      "summary": "關於第一屆琉球紅形協會展的通知。\n\n紅型的歷史是隨著琉球王朝而演變的。\n\n巧合的是，該協會成立50週年，恰逢首里城正殿重建之年。\n\n回溯本源，我們重新檢視前人傳承下來的經典圖案。\n\n尊重過去，連結未來。跨越時空的共鳴，\n我們希望讓您感受到…",
+      "source": "okimeguri",
       "url": "https://www.ryukyu-bingata.com/2026/09/24/%e7%ac%ac50%e5%9b%9e%e7%90%89%e7%90%83%e3%81%b3%e3%82%93%e3%81%8c%e3%81%9f%e7%b5%84%e5%90%88%e5%b1%95%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
       "date": "2026-11-27",
       "date_end": "2026-11-29",
@@ -3357,7 +3325,7 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-12"
+      "first_seen": "2026-11-29"
     },
     {
       "id": "event-4031ceb5",
@@ -3392,11 +3360,11 @@
       "first_seen": "2026-11-18"
     },
     {
-      "id": "event-44bf2d8d",
+      "id": "event-14329ec9",
       "kind": "event",
       "title": "2026 年偏遠島嶼博覽會",
       "summary": "活動詳情\n縣支持孤島博覽會舉辦執行委員會主辦的離島博覽會的舉辦。\n\n離島博覽會自1989年開始舉辦，旨在促進離島產業發展，促進離島地區與城市、離島之間的交流，透過居民的聰明才智，發現當地新資源，支持社區發展。\n\n活動期間\n2026年11月…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://www.pref.okinawa.lg.jp/kensei/shinko/1017087/1017118/1030785/1041716.html",
       "date": "2026-11-27",
       "date_end": "2026-11-29",
@@ -3405,7 +3373,7 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": "2026-11-29"
     },
     {
       "id": "news-8067e435",
@@ -3874,11 +3842,11 @@
       "first_seen": "2026-11-18"
     },
     {
-      "id": "event-73236604",
+      "id": "event-b56b7462",
       "kind": "event",
-      "title": "比嘉義德版畫展 比嘉義德版畫展 - 宇津郎風景",
-      "summary": "期間\n11/24 星期二 11/29 星期日\n\n時間\n最後一天上午 10 點至晚上 7 點至下午 5 點\n\n場地\n陳列室1\n\n入場費\n免費\n\n展覽內容\n列印",
-      "source": "okinawastory",
+      "title": "比嘉義德版畫藝術展",
+      "summary": "時期\n11/24 星期二 11/29 星期日\n\n時間\n最後一天上午 10 點至晚上 7 點至下午 5 點\n\n場地\n陳列室1\n\n入場費\n免費\n\n展覽內容\n列印",
+      "source": "okimeguri",
       "url": "https://naha-palette.jp/gallery/event/5189",
       "date": "2026-11-24",
       "date_end": "2026-11-29",
@@ -3887,14 +3855,14 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-18"
+      "first_seen": "2026-11-29"
     },
     {
-      "id": "event-dcc315a8",
+      "id": "event-d64641c5",
       "kind": "event",
       "title": "小石書法展 - 反思我們走過的路",
-      "summary": "期間\n11/24 星期二 11/29 星期日\n\n時間\n最後一天上午 10 點至晚上 7 點至下午 5 點\n\n場地\n第二展廳\n\n入場費\n免費\n\n展覽內容\n書法",
-      "source": "okinawastory",
+      "summary": "時期\n11/24 星期二 11/29 星期日\n\n時間\n最後一天上午 10 點至晚上 7 點至下午 5 點\n\n場地\n第二展廳\n\n入場費\n免費\n\n展覽內容\n書法",
+      "source": "okimeguri",
       "url": "https://naha-palette.jp/gallery/event/5192",
       "date": "2026-11-24",
       "date_end": "2026-11-29",
@@ -3903,14 +3871,14 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-18"
+      "first_seen": "2026-11-29"
     },
     {
-      "id": "event-4490ebe6",
+      "id": "event-96a8ca35",
       "kind": "event",
-      "title": "ART GROUP MAX ～第11屆令及五人展",
-      "summary": "期間\n11/24 星期二 11/29 星期日\n\n時間\n最後一天上午 10 點至晚上 7 點至下午 5 點\n\n場地\n展覽室\n\n入場費\n免費\n\n展覽內容\n繪畫",
-      "source": "okinawastory",
+      "title": "2026年11月24日 ART GROUP MAX 第11回令和五人展",
+      "summary": "時期\n11/24 星期二 11/29 星期日\n\n時間\n最後一天上午 10 點至晚上 7 點至下午 5 點\n\n場地\n展覽室\n\n入場費\n免費\n\n展覽內容\n繪畫",
+      "source": "okimeguri",
       "url": "https://naha-palette.jp/gallery/event/5194",
       "date": "2026-11-24",
       "date_end": "2026-11-29",
@@ -3919,7 +3887,7 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-18"
+      "first_seen": "2026-11-29"
     },
     {
       "id": "event-74a112fd",
