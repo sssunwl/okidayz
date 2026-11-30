@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:38:25+09:00",
+  "generated_at": "2026-11-30T13:01:28+09:00",
   "items": [
     {
       "id": "event-39761681",
@@ -674,22 +674,6 @@
       "first_seen": null
     },
     {
-      "id": "event-c518c6f9",
-      "kind": "event",
-      "title": "倒數計時活動",
-      "summary": "[沖繩東方酒店度假村及水療中心] 將於12月31日（星期四）舉辦“倒數計時活動”，以傳統的Eisa和海灘煙火慶祝新年。",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000002209.000016207.html",
-      "date": "2026-12-31",
-      "date_end": "2026-12-31",
-      "area": "全島",
-      "category": "活動",
-      "tourist_impact": "high",
-      "local_life": true,
-      "vibe": false,
-      "first_seen": "2026-11-26"
-    },
-    {
       "id": "event-c0718547",
       "kind": "event",
       "title": "「萬國新旅館的琉球宴會」",
@@ -992,6 +976,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": null
+    },
+    {
+      "id": "event-8c006337",
+      "kind": "event",
+      "title": "12月故事會",
+      "summary": "故事志工說故事",
+      "source": "naha",
+      "url": "https://www.city.naha.okinawa.jp/lib/n-ohanasi/1006711.html",
+      "date": "2026-12-19",
+      "date_end": "2026-12-20",
+      "area": "全島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-11-30"
     },
     {
       "id": "event-be62b97e",
@@ -2114,6 +2114,21 @@
       "first_seen": "2026-11-18"
     },
     {
+      "id": "weather-3b74d4df",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週一晴、週二晴時多雲、週三多雲時晴、週四多雲、週五多雲時晴、週六晴時多雲、週日晴時多雲；氣溫約 17～27°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-11-30",
+      "date_end": null,
+      "area": "全島",
+      "category": "天氣",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false
+    },
+    {
       "id": "news-e22e8183",
       "kind": "news",
       "title": "首里城旁龍潭樹上鵜鶘歇息",
@@ -2399,21 +2414,6 @@
       "vibe": false
     },
     {
-      "id": "weather-53b1ab07",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週日多雲時晴、週一晴時多雲、週二晴時多雲、週三多雲、週四多雲、週五多雲時晴、週六晴時多雲；氣溫約 17～27°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-11-29",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
-      "local_life": false,
-      "vibe": false
-    },
-    {
       "id": "news-7f856226",
       "kind": "news",
       "title": "離島博覽會在那霸登場至11/29",
@@ -2637,22 +2637,6 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false
-    },
-    {
-      "id": "event-b143ace3",
-      "kind": "event",
-      "title": "沖繩外面的被爐嗎？",
-      "summary": "「沖繩外面的被爐嗎？」絲滿的海葡萄農場“Kaindo”，可欣賞海上日落的“日落被爐”僅在冬季開放！",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000019.000138819.html",
-      "date": "2026-11-29",
-      "date_end": "2026-12-29",
-      "area": "南部",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-26"
     },
     {
       "id": "news-0ed1f3ba",
@@ -3424,6 +3408,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-28"
+    },
+    {
+      "id": "event-f64f1d4d",
+      "kind": "event",
+      "title": "美濱美國村冬季點燈",
+      "summary": "整個冬季期間，只要來到位於北谷町德波島上的美濱美國村用餐或購物，都能欣賞到繽紛的假日燈光秀。",
+      "source": "visitokinawa",
+      "url": "https://love.chatan.jp/zh-hant/mihama-%e7%be%8e%e5%9c%8b%e6%9d%91%e8%90%bd%e7%85%a7%e6%98%8e%e6%b4%bb%e5%8b%95%ef%bc%882025-2026%ef%bc%89%e6%ad%a3%e5%9c%a8%e8%88%89%e8%be%a6/",
+      "date": "2026-11-20",
+      "date_end": "2027-03-15",
+      "area": "全島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-11-30"
     },
     {
       "id": "event-f92b9aa6",
