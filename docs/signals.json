@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:06:35+09:00",
+  "generated_at": "2026-12-01T20:36:08+09:00",
   "items": [
     {
       "id": "event-5aa46907",
@@ -802,6 +802,22 @@
       "first_seen": null
     },
     {
+      "id": "event-fb1d0482",
+      "kind": "event",
+      "title": "2026第5屆88星座燈飾",
+      "summary": "宮古島栗馬度假村海木酒店將於 12 月 23 日（週三）至 12 月 25 日（週五）在酒店的水畔露台舉辦“2026 年第 5 屆 88 星座燈飾活動”，用燈籠再現天空中的 88 個星座。每天17:50左右開始\n與MIYAKO GALAX…",
+      "source": "goyah",
+      "url": "https://goyah.net/okinawa_event/archives/10199",
+      "date": "2026-12-23",
+      "date_end": "2026-12-25",
+      "area": "全島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": false,
+      "first_seen": "2026-12-01"
+    },
+    {
       "id": "today-600c1663",
       "kind": "today",
       "title": "🍋 冬至",
@@ -1266,6 +1282,22 @@
       "first_seen": null
     },
     {
+      "id": "event-4709517c",
+      "kind": "event",
+      "title": "第4屆88星座燈飾2026",
+      "summary": "宮古島栗馬度假村海木酒店將於 2026 年 12 月 12 日星期六至 12 月 14 日星期一在酒店內的水盆露台舉辦“2026 年第 4 屆 88 星座燈飾活動”，用燈籠燈光再現天空中的 88 個星座。每天 17 次\n與MIYAKO G…",
+      "source": "goyah",
+      "url": "https://goyah.net/okinawa_event/archives/10196",
+      "date": "2026-12-12",
+      "date_end": "2026-12-14",
+      "area": "全島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": false,
+      "first_seen": "2026-12-01"
+    },
+    {
       "id": "event-54ce73f3",
       "kind": "event",
       "title": "沖繩市場",
@@ -1424,22 +1456,6 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-26"
-    },
-    {
-      "id": "event-b203a2f2",
-      "kind": "event",
-      "title": "「Transformers x Den-Q POP UP SHOP」將於2026年12月11日起在San-A浦添西海岸PARCO CITY",
-      "summary": "「Transformers x Den-Q POP UP SHOP」將於2026年12月11日起在San-A浦添西海岸PARCO CITY舉辦！",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000290.000090559.html",
-      "date": "2026-12-11",
-      "date_end": "2026-12-11",
-      "area": "南部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-27"
     },
     {
       "id": "event-81dcc006",
@@ -1698,7 +1714,7 @@
       "first_seen": "2026-11-19"
     },
     {
-      "id": "event-0a11a1da",
+      "id": "event-bb821202",
       "kind": "event",
       "title": "舉辦“Hoya Boya National Stage Caravan in 沖繩美麗海水族館”",
       "summary": "沖繩美麗海水族位於沖繩縣國頭郡本部町，佐藤圭一館長很高興地通知您，我們將與宮城縣氣仙沼市聯合舉辦名為“Hoya Boya National Stage Caravan”的活動，在沖繩美麗海水族館舉行。\n\n舉辦本次活動的目的是進一步加深氣仙…",
@@ -2002,7 +2018,7 @@
       "first_seen": "2026-11-19"
     },
     {
-      "id": "event-c2ca882c",
+      "id": "event-520cf2a9",
       "kind": "event",
       "title": "「札幌生啤酒 Black Label THE DAY 2026 in OKINAWA」",
       "summary": "札幌啤酒株式會社將於12月3日（星期四）起在沖繩時代大廈1樓舉辦札幌生啤酒黑標THE DAY 2026 in OKINAWA。\n\n在本次活動中，為了讓沖繩的大家都能體驗到Black Label的原始美味，可以連續三天享受追求3C（註1）的…",
@@ -2016,22 +2032,6 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-25"
-    },
-    {
-      "id": "event-51e45b2a",
-      "kind": "event",
-      "title": "Omuraisutei（沖繩地區）",
-      "summary": "「Omuraisutei（沖繩地區）」將於12月3日（星期四）起舉辦冬季特產「Glaom® Fair”",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000693.000028006.html",
-      "date": "2026-12-03",
-      "date_end": "2026-12-03",
-      "area": "全島",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-27"
     },
     {
       "id": "event-080b4bf6",
@@ -2048,6 +2048,21 @@
       "local_life": true,
       "vibe": false,
       "first_seen": "2026-11-19"
+    },
+    {
+      "id": "weather-8fd558ac",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週二多雲時晴、週三多雲時晴、週四多雲、週五多雲時晴、週六晴時多雲、週日晴時多雲、週一晴時多雲；氣溫約 19～28°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-12-01",
+      "date_end": null,
+      "area": "全島",
+      "category": "天氣",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false
     },
     {
       "id": "today-76699405",
@@ -2291,7 +2306,7 @@
       "vibe": false
     },
     {
-      "id": "event-e44b5a65",
+      "id": "event-165b1306",
       "kind": "event",
       "title": "首里城 - 琉球城",
       "summary": "",
@@ -2305,6 +2320,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "event-67003676",
+      "kind": "event",
+      "title": "萬豪國際集團在沖繩開設了沖繩裡桑萬豪度假酒店及水療中心，這是一家擁有 831 間客房的海濱度假酒店",
+      "summary": "萬豪國際集團在沖繩開設了沖繩裡桑萬豪度假酒店及水療中心，這是一家擁有 831 間客房的海濱度假酒店",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000162.000124910.html",
+      "date": "2026-12-01",
+      "date_end": "2026-12-31",
+      "area": "全島",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "event-f6628833",
@@ -2355,22 +2386,6 @@
       "first_seen": "2026-11-18"
     },
     {
-      "id": "event-f786231f",
-      "kind": "event",
-      "title": "沖繩裡桑萬豪度假酒店及水療中心",
-      "summary": "亞洲最大的萬豪酒店在沖繩海濱開業「沖繩裡桑萬豪度假酒店及水療中心」將於 2026 年 12 月 1 日開業",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000400.000031330.html",
-      "date": "2026-12-01",
-      "date_end": "2026-12-31",
-      "area": "全島",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-28"
-    },
-    {
       "id": "event-638c03ab",
       "kind": "event",
       "title": "喜璃愈志聖誕老人從海上現身！ 《海島聖誕節》",
@@ -2401,6 +2416,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-18"
+    },
+    {
+      "id": "event-78285403",
+      "kind": "event",
+      "title": "Chinsukou Chocolat",
+      "summary": "「Chinsukou Chocolat」上市30週年！紀念口味將於12月1日發售。銷售額的一部分將捐贈給「沖繩粉紅絲帶」。透過糖果支持乳癌宣傳活動",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000010.000119932.html",
+      "date": "2026-12-01",
+      "date_end": "2026-12-31",
+      "area": "全島",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-01"
     },
     {
       "id": "alert-4cfb5423",
@@ -2459,21 +2490,6 @@
       "area": "離島",
       "category": "天氣警報",
       "tourist_impact": "none",
-      "local_life": false,
-      "vibe": false
-    },
-    {
-      "id": "weather-3b74d4df",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週一晴、週二晴時多雲、週三多雲時晴、週四多雲、週五多雲時晴、週六晴時多雲、週日晴時多雲；氣溫約 17～27°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-11-30",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
       "local_life": false,
       "vibe": false
     },
@@ -3446,7 +3462,7 @@
       "kind": "event",
       "title": "沖繩縣藝術文化節照片精選展",
       "summary": "特展通知\n \n 沖繩縣藝術文化節照片精選展\n \n 活動期間\n 11月24日（星期二）、12月9日（星期三）、2026年\n \n 開放時間\n 10:00~18:00（最後入場時間：17:30）\n \n 每週一休息\n \n 價格 入場免費\n 常設展…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://yamamizu.vill.higashi.okinawa.jp/topics/detail.jsp?id__=322",
       "date": "2026-11-24",
       "date_end": "2026-12-09",
@@ -3455,7 +3471,7 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-18"
+      "first_seen": "2026-12-01"
     },
     {
       "id": "event-4c17aaec",

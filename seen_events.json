@@ -10,6 +10,8 @@
     "https://goyah.net/okinawa_event/archives/10123",
     "https://goyah.net/okinawa_event/archives/10132",
     "https://goyah.net/okinawa_event/archives/10148",
+    "https://goyah.net/okinawa_event/archives/10196",
+    "https://goyah.net/okinawa_event/archives/10199",
     "https://goyah.net/okinawa_event/archives/9188",
     "https://goyah.net/okinawa_event/archives/9221",
     "https://goyah.net/okinawa_event/archives/9227",
@@ -631,6 +633,7 @@
     "https://prtimes.jp/main/html/rd/p/000000003.000193918.html",
     "https://prtimes.jp/main/html/rd/p/000000007.000193459.html",
     "https://prtimes.jp/main/html/rd/p/000000008.000182054.html",
+    "https://prtimes.jp/main/html/rd/p/000000010.000119932.html",
     "https://prtimes.jp/main/html/rd/p/000000010.000173749.html",
     "https://prtimes.jp/main/html/rd/p/000000015.000141472.html",
     "https://prtimes.jp/main/html/rd/p/000000019.000060744.html",
@@ -648,6 +651,7 @@
     "https://prtimes.jp/main/html/rd/p/000000130.000017267.html",
     "https://prtimes.jp/main/html/rd/p/000000144.000063930.html",
     "https://prtimes.jp/main/html/rd/p/000000157.000180015.html",
+    "https://prtimes.jp/main/html/rd/p/000000162.000124910.html",
     "https://prtimes.jp/main/html/rd/p/000000241.000024500.html",
     "https://prtimes.jp/main/html/rd/p/000000243.000024500.html",
     "https://prtimes.jp/main/html/rd/p/000000246.000024500.html",
@@ -1432,5 +1436,5 @@
     "prtimes",
     "visitokinawa"
   ],
-  "updated": "2026-11-30T04:01:28.409489"
+  "updated": "2026-12-01T11:36:08.343238"
 }
