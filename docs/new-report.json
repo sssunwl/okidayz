@@ -1,12 +1,7 @@
 {
-  "generated": "2026-12-01 20:04",
-  "listed": 143,
+  "generated": "2026-12-03 02:42",
+  "listed": 142,
   "asked": 45,
-  "kept": 11,
-  "skipped": [
-    {
-      "item": "師走も元気に！ヘパろう！ヘパリーゼW年末応援 試飲サンプリン",
-      "reason": "新聞稿抓取失敗（HTTPSConnectionPool(host='prtimes.jp', port=443): Read timed out. (read timeout=20)）"
-    }
-  ]
+  "kept": 5,
+  "skipped": []
 }
