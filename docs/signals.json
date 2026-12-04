@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:07:10+09:00",
+  "generated_at": "2026-12-04T20:11:01+09:00",
   "items": [
     {
       "id": "event-860741ba",
@@ -3072,6 +3072,21 @@
       "vibe": false
     },
     {
+      "id": "news-88aabb87",
+      "kind": "news",
+      "title": "那霸榮町市場舉辦高齡者內職體驗",
+      "summary": "那霸栄町市場周邊為了打造高齡者的聚集空間，11月20日舉辦了60歲以上可參加的內職體驗活動。活動希望透過作業交流，減緩孤立、預防照護，並帶動市場活化。",
+      "source": "沖縄タイムス",
+      "url": "http://www.okinawatimes.co.jp/articles/-/1980550",
+      "date": "2026-12-04",
+      "date_end": null,
+      "area": "那霸",
+      "category": "生活",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": false
+    },
+    {
       "id": "news-a36b2a02",
       "kind": "news",
       "title": "透過遊戲學習沖繩文化　首屆「ウチナーンピック」",
@@ -3102,6 +3117,36 @@
       "vibe": false
     },
     {
+      "id": "news-8de1a7a8",
+      "kind": "news",
+      "title": "與那原町 87歲長者參加麵包競走",
+      "summary": "這是沖繩日常照片專欄，記者以輕鬆方式記錄生活片段。內容提到11月22日於與那原町觀光交流施設舉行的運動大會上，87歲的知念幸盛先生參加了麵包競走。",
+      "source": "沖縄タイムス",
+      "url": "http://www.okinawatimes.co.jp/articles/-/1980575",
+      "date": "2026-12-04",
+      "date_end": null,
+      "area": "中部",
+      "category": "生活",
+      "tourist_impact": "none",
+      "local_life": true,
+      "vibe": true
+    },
+    {
+      "id": "news-56f7a069",
+      "kind": "news",
+      "title": "美軍嚴格化自由行動制度　凌晨禁入酒吧",
+      "summary": "在日美軍司令部見直並公布「自由行動制度」。全在日美軍人自7日正午起，凌晨0至5時禁止進入基地外提供酒類的店家。",
+      "source": "沖縄タイムス",
+      "url": "http://www.okinawatimes.co.jp/articles/-/1981039",
+      "date": "2026-12-04",
+      "date_end": null,
+      "area": "全島",
+      "category": "全國",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false
+    },
+    {
       "id": "news-1df93178",
       "kind": "news",
       "title": "田芋魅力進校園　浦添神森小學體驗種植",
@@ -3114,6 +3159,81 @@
       "category": "生活",
       "tourist_impact": "none",
       "local_life": true,
+      "vibe": false
+    },
+    {
+      "id": "news-dbb8474e",
+      "kind": "news",
+      "title": "浦添獅子舞祭登場，三地同場演出",
+      "summary": "浦添市第3屆獅子舞祭11月15日在市立宮城小學校舉行。勢理客、仲西、內間3地的獅子舞同場登場，並有兒童獅子舞、棒術、舞蹈與Eisa助陣。",
+      "source": "沖縄タイムス",
+      "url": "http://www.okinawatimes.co.jp/articles/-/1980552",
+      "date": "2026-12-04",
+      "date_end": null,
+      "area": "中部",
+      "category": "觀光",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": true
+    },
+    {
+      "id": "news-412f252f",
+      "kind": "news",
+      "title": "沖繩縣警啟動年末年始綜合警戒",
+      "summary": "沖繩縣警1日開始年末年始綜合警戒，將強化防範犯罪與事故，持續到明年1月3日。當天在本部舉行看板設置式，約50名相關人員參加。",
+      "source": "沖縄タイムス",
+      "url": "http://www.okinawatimes.co.jp/articles/-/1980577",
+      "date": "2026-12-04",
+      "date_end": null,
+      "area": "全島",
+      "category": "全國",
+      "tourist_impact": "none",
+      "local_life": false,
+      "vibe": false
+    },
+    {
+      "id": "news-b919b571",
+      "kind": "news",
+      "title": "沖繩洋菓子協會捐300個聖誕蛋糕給福祉施設",
+      "summary": "為配合歲末助人運動，沖繩縣洋菓子協會向縣內174處福祉設施捐贈300個聖誕蛋糕。贈呈式於縣綜合福祉中心舉行，蛋糕已交由相關團體保管。",
+      "source": "沖縄タイムス",
+      "url": "http://www.okinawatimes.co.jp/articles/-/1980698",
+      "date": "2026-12-04",
+      "date_end": null,
+      "area": "全島",
+      "category": "生活",
+      "tourist_impact": "none",
+      "local_life": true,
+      "vibe": false
+    },
+    {
+      "id": "news-c4d1d216",
+      "kind": "news",
+      "title": "沖繩建設新聞源河忠雄就任代表取締役",
+      "summary": "沖繩建設新聞（那霸市）會長源河忠雄4日拜訪沖繩時報社致意。其於11月25日的股東會與董事會後，成為代表取締役，與下地輝昭社長共同擁有代表權。",
+      "source": "沖縄タイムス",
+      "url": "http://www.okinawatimes.co.jp/articles/-/1981187",
+      "date": "2026-12-04",
+      "date_end": null,
+      "area": "那霸",
+      "category": "全國",
+      "tourist_impact": "none",
+      "local_life": false,
+      "vibe": false
+    },
+    {
+      "id": "news-5dd1e296",
+      "kind": "news",
+      "title": "沖繩115棵榕樹攝影書出版",
+      "summary": "南都推動的「ガジュマル記録プロジェクト」出版攝影書《逢いに行くガジュマルＯＫＩＮＡＷＡ》。書中收錄沖繩本島與伊江島共115棵榕樹，並附地圖。",
+      "source": "沖縄タイムス",
+      "url": "http://www.okinawatimes.co.jp/articles/-/1980551",
+      "date": "2026-12-04",
+      "date_end": null,
+      "area": "全島",
+      "category": "生活",
+      "tourist_impact": "low",
+      "local_life": false,
       "vibe": false
     },
     {
@@ -3192,6 +3312,21 @@
       "vibe": true
     },
     {
+      "id": "news-d0427c32",
+      "kind": "news",
+      "title": "向女性連續傳送性訊息　78歲男遭逮捕",
+      "summary": "浦添署3日以違反《跟蹤騷擾規制法》嫌疑，逮捕一名自稱無職、住宜野灣市的78歲男子。警方表示，他被控持續透過LINE向前女友傳送訊息，男子否認犯行。",
+      "source": "沖縄タイムス",
+      "url": "http://www.okinawatimes.co.jp/articles/-/1980709",
+      "date": "2026-12-04",
+      "date_end": null,
+      "area": "南部",
+      "category": "生活",
+      "tourist_impact": "none",
+      "local_life": false,
+      "vibe": false
+    },
+    {
       "id": "news-d8683353",
       "kind": "news",
       "title": "名護農園發現疑似子彈　縣議籲查明原因",
@@ -3237,6 +3372,21 @@
       "vibe": true
     },
     {
+      "id": "news-d27f46e7",
+      "kind": "news",
+      "title": "今年 NAHA 馬拉松恐遇異常高溫",
+      "summary": "12月6日舉行的第40屆紀念 NAHA 馬拉松，天氣預報顯示今年可能異常炎熱。那霸最高氣溫預估28℃，接近10月中旬的氣溫。",
+      "source": "沖縄タイムス",
+      "url": "http://www.okinawatimes.co.jp/articles/-/1980985",
+      "date": "2026-12-04",
+      "date_end": null,
+      "area": "那霸",
+      "category": "天氣警報",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": true
+    },
+    {
       "id": "news-6127421e",
       "kind": "news",
       "title": "「無緣社會」入選年度流行語前十",
@@ -3250,6 +3400,21 @@
       "tourist_impact": "none",
       "local_life": false,
       "vibe": false
+    },
+    {
+      "id": "news-c719b365",
+      "kind": "news",
+      "title": "NAHA馬拉松高溫來襲　賽前賽中注意事項",
+      "summary": "第40屆紀念 NAHA 馬拉松將於6日舉行，沖繩地方預估會有嚴厲高溫。醫療救護部會呼籲參賽者比賽中注意補水，若感到身體異常應及早停止比賽。",
+      "source": "沖縄タイムス",
+      "url": "http://www.okinawatimes.co.jp/articles/-/1980883",
+      "date": "2026-12-04",
+      "date_end": null,
+      "area": "那霸",
+      "category": "生活",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": true
     },
     {
       "id": "news-4eded007",
@@ -3332,8 +3497,8 @@
     {
       "id": "alert-4cfb5423",
       "kind": "alert",
-      "title": "沖繩本島地方留意強雨與雷擊",
-      "summary": "沖繩本島地方在29日中午前，需注意突發強降雨與雷擊。",
+      "title": "沖繩本島留意短時強雨與雷擊",
+      "summary": "沖繩本島地區29日中午前，需留意突如其來的強降雨與雷擊。本文未提到其他影響或解除資訊。",
       "source": "氣象庁警報",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=471000&lang=ja",
       "date": "2026-12-04",
@@ -3347,8 +3512,8 @@
     {
       "id": "alert-17e5081b",
       "kind": "alert",
-      "title": "宮古島地方氣象警報・注意報解除",
-      "summary": "宮古島地方的氣象注意報已解除。相關警報與注意報目前不再發布。",
+      "title": "宮古島地區氣象警報解除",
+      "summary": "宮古島地區的注意報已解除。內容未提及其他新的警報或影響。",
       "source": "氣象庁警報",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=473000&lang=ja",
       "date": "2026-12-04",
@@ -3363,7 +3528,7 @@
       "id": "alert-d1282948",
       "kind": "alert",
       "title": "大東島地區發布氣象警報注意報",
-      "summary": "大東島地區提醒民眾留意突發強降雨與雷擊。請注意天氣變化並提高警覺。",
+      "summary": "大東島地區需注意突發強降雨與雷擊。請留意天氣變化，避免在戶外長時間停留。",
       "source": "氣象庁警報",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=472000&lang=ja",
       "date": "2026-12-04",
@@ -3377,8 +3542,8 @@
     {
       "id": "alert-6dcef383",
       "kind": "alert",
-      "title": "八重山地區氣象警報注意報解除",
-      "summary": "八重山地區的氣象注意報已解除。相關警報、注意報現已結束。",
+      "title": "八重山地區氣象警報與注意報解除",
+      "summary": "八重山地區的氣象注意報已解除。此為恢復正常的通知，沒有其他新增警戒內容。",
       "source": "氣象庁警報",
       "url": "https://www.jma.go.jp/bosai/warning/#area_type=class20s&area_code=474000&lang=ja",
       "date": "2026-12-04",
