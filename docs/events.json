@@ -1311,11 +1311,12 @@
     "stars": 0,
     "description": "位於沖繩縣那霸市的純九堂書店那霸店目前正在舉辦板垣圭介的格鬥漫畫《Baki》系列的官方原創藝術展《Baki Haku!!》。屆時將有該系列慶祝 35 週年的現場手稿，以及可以欣賞作品世界的拍照點。此外，除了在東京會場展示的半間巴奇和半間裕次郎的真人大小雕像外，在2022年舉辦的系列30週年紀念展上透過眾籌創作並展出的傑克·哈默也將亮相。",
     "image": "",
-    "location": "ジュンク堂書店 那覇店 ・ 那覇市",
+    "location": "純九堂書店那霸店/那霸市",
     "price": "有料",
     "official_url": "https://bakihaku.fundom-event.com/",
     "area": "那覇市",
     "description_ja": "ただいま沖縄県那覇市のジュンク堂書店 那覇店では、板垣恵介による格闘漫画刃牙シリーズの公式原画展刃牙博ッッ!!を開催中です。連載35周年を迎えたシリーズの生原稿や、作品の世界を楽しめるフォトスポットが展開。さらに、東京会場で飾られた範馬刃牙と範馬勇次郎の等身大スタチューに加え、2022年に開催された連載30周年記念展の際にクラウドファンディングで制作・展示されたジャック・ハンマーも登場最強の範馬親",
+    "location_ja": "ジュンク堂書店 那覇店 ・ 那覇市",
     "first_seen": "2026-12-04"
   },
   {
@@ -1443,55 +1444,62 @@
     "first_seen": "2026-12-01"
   },
   {
-    "name": "「アイデアがカタチになるときデザイナー岸本一夫」",
-    "name_zh": "「當一個想法成形時：設計師岸本一夫」",
+    "name": "ふたり写真展カタリアシバ開催",
+    "name_zh": "Katariashiba 舉辦兩場攝影展",
     "date_start": "2026-11-27",
-    "date_end": "2026-12-13",
-    "url": "https://www.okinawastory.jp/event/600023469",
-    "source": "okinawastory",
+    "date_end": "2026-12-06",
+    "url": "https://okimeguri.com/prediction-calendar/details/events/7087",
+    "source": "okimeguri",
     "category": "",
     "stars": 0,
-    "description": "當想法成形時，將在沖繩縣立博物館和美術館舉辦岸本一夫在名護的特別展覽。\n\n \n\nKazuo Kishimoto 為 JAGDA 日本平面設計協會和 Orion Beer 等公司創作了令人難忘的標誌。其完成過程涉及一位不知名之手的工作。\n\n本次展覽將展出手繪原始海報圖以及大量將想法變為現實過程中創作的草圖。\n\n \n\n日期和時間 令和",
-    "image": "https://www.city.nago.okinawa.jp/articles/2026110400040/file_contents/kizimotokazuo_tirasi_omote.jpg",
-    "location": "名護博物館畫廊 ・沖繩縣名護市大中4-20-50",
+    "description": "從2026年11月27日星期五到2026年12月6日星期日，兩人攝影展Kataria Shiba將與沖繩全島攝影節同時舉辦。\n平伸美和神谷真希的攝影展以宇流麻市勝連半島和大宜味村賈那城這兩個氣候、文化不同的地方為主題，透過照片可以感受各自的魅力。\n請藉此機會拜訪我們。\n\n活動時間：2026年11月27日星期五",
+    "image": "",
+    "location": "阿麻和公園/宇流麻市",
     "price": "免費",
-    "official_url": "https://www.city.nago.okinawa.jp/articles/2026110400040/",
-    "area": "名護市",
-    "first_seen": "2026-11-18"
+    "official_url": "https://www.instagram.com/amawari_park/",
+    "area": "うるま市",
+    "description_ja": "2026年11月27日(金)から2026年12月6日(日)まで、沖縄全島フォトフェスティバルと同時開催で、ふたり写真展カタリアシバが開催されます。\n平良信美さんと上谷真希さんによる写真展では、うるま市勝連半島と大宜味村謝名城とういう異なる風土や文化を持つふたつの土地をテーマに、写真を通してそれぞれの魅力に触れることができます。\nぜひこの機会にお越しください。\n\n開催期間2026年11月27日(金)",
+    "location_ja": "あまわりパーク ・ うるま市",
+    "first_seen": "2026-12-04"
   },
   {
     "name": "沖縄全島フォトフェスティバル",
     "name_zh": "沖繩全島攝影節",
     "date_start": "2026-11-27",
     "date_end": "2026-12-06",
-    "url": "https://www.okinawastory.jp/event/600023460",
-    "source": "okinawastory",
+    "url": "https://okimeguri.com/prediction-calendar/details/events/7101",
+    "source": "okimeguri",
     "category": "",
     "stars": 0,
-    "description": "以攝影為契機，舉辦沖繩全島人民與文化交會的攝影節。\n主會場將是浦添市美術館，同時在沖繩縣各地的衛星場館也會舉辦活動。\n\n日期：2026年11月27日（星期五）～2026年12月6日（星期日）\n每週一休息\n周五至 19:00（入场截止至 18:30）\n截止12月6日（周日）最后一天15:00\n會場 浦添市立美術館 縣內各地的衛星會場\n冲绳全岛摄影节执行委员会主办\n浦添市教育贊助",
-    "image": "https://urasoe-artmuseum.jp/admin/wp-content/uploads/2026/10/%E6%B2%96%E7%B8%84%E5%85%A8%E5%B3%B6%E3%83%95%E3%82%A9%E3%83%88%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB-01-725x1024.jpg.webp",
-    "location": "浦添市美術館 + 縣內衛星場 ・ 沖繩縣浦添市仲間 1-9-2",
+    "description": "以攝影為契機，舉辦沖繩全島人民與文化交會的攝影節。\n主會場將是浦添市美術館，同時在沖繩縣各地的衛星場館也會舉辦活動。\n\n日期：2026年11月27日（星期五）～2026年12月6日（星期日）\n每週一休息\n週五至 19:00（入場截止至 18:30）\n截止12月6日（週日）最後一天15:00\n會場 浦添市立美術館 縣內各地的衛星會場\n沖繩全島攝影節執行委員會主辦\n浦添市教育贊助",
+    "image": "",
+    "location": "浦添市立美術館 + 縣內各地的衛星場館 ・浦添市",
     "price": "有料",
     "official_url": "https://urasoe-artmuseum.jp/exhibition/okinawa-photo-festival_2026/",
     "area": "浦添市",
-    "first_seen": "2026-11-18"
+    "description_ja": "写真をきっかけに、沖縄の島のあちこちで人と文化が交わる写真の祭典を開催します\n浦添市美術館をメイン会場に、沖縄県内各地のサテライト会場で同時開催。\n\n会期2026年11月27日(金) ~ 12月6日(日)\n月曜日休館\n金曜日は19時まで(入館は18:30まで)\n最終日、12月6日(日)は15時まで\n会場浦添市美術館県内各地のサテライト会場\n主催沖縄全島フォトフェスティバル実行委員会\n後援浦添市教育",
+    "location_ja": "浦添市美術館＋県内各地のサテライト会場 ・ 浦添市",
+    "first_seen": "2026-12-04"
   },
   {
-    "name": "ふたり写真展「カタリアシバ」",
-    "name_zh": "舉辦兩人攝影展「Katariyashiba」",
+    "name": "アイデアがカタチになるときデザイナー岸本一夫開催のお知らせ",
+    "name_zh": "設計師岸本一夫 (Kazuo Kishimoto) 創意成形活動",
     "date_start": "2026-11-27",
-    "date_end": "2026-12-06",
-    "url": "https://www.okinawastory.jp/event/600023444",
-    "source": "okinawastory",
+    "date_end": "2026-12-13",
+    "url": "https://okimeguri.com/prediction-calendar/details/events/7110",
+    "source": "okimeguri",
     "category": "",
     "stars": 0,
-    "description": "從2026年11月27日星期五到2026年12月6日星期日，兩人攝影展Kataria Shiba將與沖繩全島攝影節同時舉辦。\n平伸美和神谷真希的攝影展以宇流麻市勝連半島和大宜味村賈那城這兩個氣候、文化不同的地方為主題，透過照片可以感受各自的魅力。\n請藉此機會拜訪我們。\n\n活動時間：2026年11月27日星期五",
-    "image": "https://static.infomotion.app/erf/1794285420303_カタリアシバ.JPG",
-    "location": "阿麻和公園 ・沖繩縣宇流麻市勝連南南風原3807-2",
+    "description": "當想法成形時，將在沖繩縣立博物館和美術館舉辦岸本一夫在名護的特別展覽。\n\n \n\nKazuo Kishimoto 為 JAGDA 日本平面設計協會和 Orion Beer 等公司創作了令人難忘的標誌。其完成過程涉及一位不知名之手的工作。\n\n本次展覽將展出手繪原始海報圖以及大量將想法變為現實過程中創作的草圖。\n\n \n\n日期和時間 令和",
+    "image": "",
+    "location": "名護博物館畫廊/名護市",
     "price": "免費",
-    "official_url": "https://www.instagram.com/amawari_park/",
-    "area": "うるま市",
-    "first_seen": "2026-11-12"
+    "official_url": "https://www.city.nago.okinawa.jp/articles/2026110400040/",
+    "area": "名護市",
+    "name_zh_full": "設計師岸本一夫 (Kazuo Kishimoto) 創意成形活動公告",
+    "description_ja": "沖縄県立博物館・美術館企画展in名護アイデアがカタチになるとき岸本一夫が開催されます。\n\n \n\nJAGDA公益社団法人日本グラフィックデザイン協会やオリオンビールなど、記憶に残る名作ロゴマークを生み出す岸本一夫。完成に至るまでの過程には、知られざる手の仕事がありました。\n\n本展では手描きポスター原画をはじめ、アイデアをカタチにする過程で生み出された膨大なスケッチをご紹介します。\n\n \n\n日時令和年",
+    "location_ja": "名護博物館 ギャラリー ・ 名護市",
+    "first_seen": "2026-12-04"
   },
   {
     "name": "第20回南風原文化祭～文化の泉を掘り起こそう～",
@@ -1654,7 +1662,7 @@
   },
   {
     "name": "冬のうんこ宇宙の旅26-27",
-    "name_zh": "",
+    "name_zh": "冬季便便太空之旅 26-27",
     "date_start": "2026-12-03",
     "date_end": "2027-01-25",
     "url": "https://www.okinawastory.jp/event/600023604",
@@ -1741,6 +1749,24 @@
     "first_seen": "2026-11-19"
   },
   {
+    "name": "nishikawa shop デパートリウボウ店が12月4日(金)に沖縄県初の「ねむりの相談所」をオープン!",
+    "name_zh": "睡眠諮詢中心",
+    "date_start": "2026-12-04",
+    "date_end": "2027-01-03",
+    "url": "https://prtimes.jp/main/html/rd/p/000000492.000010201.html",
+    "source": "prtimes",
+    "category": "新開張",
+    "stars": 0,
+    "description": "西川店百貨Ryubo店將於12月4日（星期五）開設沖繩縣首間「睡眠諮詢中心」！",
+    "image": "https://prcdn.freetls.fastly.net/release_image/10201/492/10201-492-0c8069951da9d6a3c3da41a8b63fef8b-3781x2521.jpg",
+    "location": "西川株式会社",
+    "price": "",
+    "official_url": "",
+    "name_zh_full": "西川店百貨Ryubo店將於12月4日（星期五）開設沖繩縣首間「睡眠諮詢中心」！",
+    "description_ja": "nishikawa shop デパートリウボウ店が12月4日(金)に沖縄県初の「ねむりの相談所」をオープン!",
+    "first_seen": "2026-12-04"
+  },
+  {
     "name": "首里城復興キャラバン＜沖縄県宜野座＞",
     "name_zh": "首里城修復大篷車<沖繩縣宜野座>",
     "date_start": "2026-12-05",
@@ -1755,7 +1781,6 @@
     "price": "",
     "official_url": "https://shurijocastle.okinawa/events/9478/",
     "area": "宜野座村",
-    "description_ja": "イベント名\n首里城復興キャラバン沖縄県宜野座\n実施時期\n2026年12月5日土8日火\n場所\n道の駅ぎのざ\n主催\n沖縄県",
     "first_seen": "2026-12-03"
   },
   {
@@ -1772,7 +1797,6 @@
     "location": "首里観音堂 ・ 沖縄県那覇市首里山川町３丁目１",
     "price": "有料",
     "official_url": "https://gokanokinawa.com/",
-    "name_zh_full": "鮮花和工藝品 琉球房間儀式 鮮花派對“Aya Modoro” 在安靜的夜晚佈置鮮花和音樂",
     "first_seen": "2026-12-03"
   },
   {
@@ -2005,7 +2029,7 @@
   },
   {
     "name": "30祭1祭オオアリクイW生誕祭",
-    "name_zh": "",
+    "name_zh": "30 祭 1 祭 大食蟻獸 W 生日祭典",
     "date_start": "2026-12-05",
     "date_end": "2026-12-05",
     "url": "https://okimeguri.com/prediction-calendar/details/events/7227",
@@ -2130,7 +2154,6 @@
     "location": "沖繩美麗島財團 一般財團法人",
     "price": "",
     "official_url": "",
-    "name_zh_full": "[沖繩美麗海水族館] 12月5日（星期六）起將舉辦「沖繩美麗海冬季特別2026-2027」。這裡充滿了溫馨的展品和有趣的節目。",
     "description_ja": "【沖縄美ら海水族館】12月5日(土)より「海洋博美ら海ウィンタースペシャル2026~2027」を開催します。心温まる展示と楽しいプログラムが目白押しです。",
     "location_ja": "一般財団法人　沖縄美ら島財団",
     "first_seen": "2026-12-04"
@@ -2352,7 +2375,7 @@
   },
   {
     "name": "12/6日ウミガメまつりありがとうを込めて開催",
-    "name_zh": "",
+    "name_zh": "12月6日舉辦海龜節表達謝意",
     "date_start": "2026-12-06",
     "date_end": "2026-12-06",
     "url": "https://okimeguri.com/prediction-calendar/details/events/7237",
@@ -2361,11 +2384,12 @@
     "stars": 0,
     "description": "今年將再次舉辦海龜節\n設有海龜繁殖體驗、堅果工藝品和海龜兒童挑戰的預先登記系統。\n大量 Medama 內容\n鯊魚絞解剖課，您可以觀察鯊魚的身體內部。\n美麗海移動水族館也來自沖繩美麗海水族。\n\n此外，還有加代區、安部區等久志地區民眾的計畫。\n我們也計劃開設食品、飲料、體驗和產品銷售攤位，歡迎您來參觀。\n \n\n日期和時間\n2026年12月",
     "image": "",
-    "location": "美ら島自然学校、嘉陽地区会館 ・ 名護市",
+    "location": "美麗島自然學校、嘉代區政府/名護市",
     "price": "",
     "official_url": "https://churashima.okinawa/churashizen/news/1794482684/",
     "area": "名護市",
     "description_ja": "今年も開催しますウミガメまつり\nウミガメ飼育体験事前申込制や木の実の工作、カメにんげんからの挑戦状など、\nめだまコンテンツが盛りだくさん\nサメはかせとサメの体の中をのぞく、サメはかせの解剖教室や\n沖縄美ら海水族館から美ら海移動水族館もやってくる\n\nほかにも、嘉陽区や安部区をはじめとする久志地域の皆さまによる\n飲食・体験・物販の出店も予定していますので、ぜひお越しください\n \n\n日時\n2026年12",
+    "location_ja": "美ら島自然学校、嘉陽地区会館 ・ 名護市",
     "first_seen": "2026-12-04"
   },
   {
@@ -2431,7 +2455,6 @@
     "price": "免費",
     "official_url": "https://naha-palette.jp/gallery/event/5247",
     "area": "那覇市",
-    "description_ja": "期間\n12月8日火12月13日日\n\n時間\n10時19時最終日は17時まで\n\n会場\n第展示室\n\n入場料\n無料\n\n展示内容\n絵画",
     "first_seen": "2026-12-03"
   },
   {
@@ -2449,7 +2472,6 @@
     "price": "免費",
     "official_url": "https://naha-palette.jp/gallery/event/5263",
     "area": "那覇市",
-    "description_ja": "期間\n12/8火12/20日\n12/14月は休館日\n\n時間\n10時19時最終日は17時まで\n\n会場\n第展示室\n\n入場料\n無料\n\n展示内容\n写真",
     "first_seen": "2026-12-03"
   },
   {
@@ -2467,7 +2489,6 @@
     "price": "免費",
     "official_url": "https://naha-palette.jp/gallery/event/5268",
     "area": "那覇市",
-    "description_ja": "期間\n12/8火12/13日\n\n時間\n10時19時最終日は17時まで\n\n会場\n第展示室\n\n入場料\n無料\n\n展示内容\n型染造形作品",
     "first_seen": "2026-12-03"
   },
   {
@@ -2515,13 +2536,13 @@
     "source": "okimeguri",
     "category": "",
     "stars": 0,
-    "description": "開催日時\n12 月 10 日 木\n開場 17:30開演 18 :30\n\n入場料\n無料\n\n主催者\n富国生命 沖縄支社\n\nお問合せ \n098-866-1047 河北\n080-4135-8622 佐藤",
+    "description": "日期和時間\n12 月 10 日，星期四\n開門 17:30 開始 18:30\n\n入場費\n免費\n\n主辦單位\n富國生命沖繩店\n\n聯絡我們\n098-866-1047 河北\n080-4135-8622 佐藤",
     "image": "",
     "location": "調色盤市民劇場/那霸市",
     "price": "免費",
     "official_url": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/10/1210%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%9C%89%EF%BC%89.pdf",
     "area": "那覇市",
-    "name_zh_full": "2026年12月10日星期四 第321屆福國生命慈善音樂會",
+    "description_ja": "開催日時\n12 月 10 日 木\n開場 17:30開演 18 :30\n\n入場料\n無料\n\n主催者\n富国生命 沖縄支社\n\nお問合せ \n098-866-1047 河北\n080-4135-8622 佐藤",
     "location_ja": "パレット市民劇場 ・ 那覇市",
     "first_seen": "2026-12-04"
   },
@@ -2534,13 +2555,13 @@
     "source": "okinawastory",
     "category": "",
     "stars": 0,
-    "description": "December 12th is Nakagusuku Murashima Carrot Day\n\nIn Nakagusuku Village, the production area for island carrots, which are in full season from December, various events related to island carrots will be held.\nIsland carrot day ceremony\n島にんじんの魅力を知れる楽しいイベnto\n日時令及年12月11日金10:00\n地點 中城村役場 駐車場東口\n\n中城村島にんじんウィーク\n対象期間中に中城村內の飲食店店舗にて中城村産島にんじんを使ったメニューや加工食品が。 seasonal",
+    "description": "12月12日是中城村島胡蘿蔔日\n\n從12月開始進入旺季的海島胡蘿蔔產地中城村，將會舉辦各種與海島胡蘿蔔相關的活動。\n島胡蘿蔔日儀式\n一個有趣的活動，讓您了解島上胡蘿蔔的魅力\n日期和時間 12 月 11 日星期五 10:00\n地點 中城村公所停車場東口\n\n中城村島胡蘿蔔週\n在目標期間，中城村的餐廳和商店將提供使用中城村伊武島胡蘿蔔製成的菜單和加工食品。季節性的",
     "image": "https://kuwachii-okinawa.com/cms/wp-content/uploads/2026/11/8eb8c8f6f84d9c5e8cb98c617ba271a5-724x1024.png",
     "location": "中城村役所停車場（東口）、中城村役所多功能廳（1樓） ・沖繩縣中城郡中城村鬥真 585-1",
     "price": "",
     "official_url": "https://kuwachii-okinawa.com/event/15772/",
     "area": "中城村",
-    "description_ja": "12月12日は中城村島にんじんの日\n\n12月から本格的な旬をむかえる島にんじんの産地中城村では、島にんじんにちなんだ色んなイベントを開催します。\n島にんじんの日セレモニー\n島にんじんの魅力を知れる楽しいイベント\n日時令和年12月11日金10:00\n場所中城村役場駐車場東口\n\n中城村島にんじんウィーク\n対象期間中に中城村内の飲食店店舗にて中城村産島にんじんを使ったメニューや加工食品が楽しめます。旬な",
+    "description_ja": "December 12th is Nakagusuku Murashima Carrot Day\n\nIn Nakagusuku Village, the production area for island carrots, which are in full season from December, various events related to island carrots will be held.\nIsland carrot day ceremony\n島にんじんの魅力を知れる楽しいイベnto\n日時令及年12月11日金10:00\n地點 中城村役場 駐車場東口\n\n中城村島にんじんウィーク\n対象期間中に中城村內の飲食店店舗にて中城村産島にんじんを使ったメニューや加工食品が。 seasonal",
     "first_seen": "2026-12-03"
   },
   {
@@ -2599,7 +2620,7 @@
   },
   {
     "name": "かりゆし芸能公演 藍をかさねて",
-    "name_zh": "",
+    "name_zh": "Kariyushi 娛樂表演重疊靛藍",
     "date_start": "2026-12-11",
     "date_end": "2026-12-11",
     "url": "https://okimeguri.com/prediction-calendar/details/events/7185",
@@ -2625,12 +2646,13 @@
     "source": "okimeguri",
     "category": "",
     "stars": 0,
-    "description": "日頃より、琉球オリオンホテル 那覇国際通り 1階THE ORION BEER DININGをご利用いただき、誠にありがとうございます。\n\n2026年12月11日金、THE ORION BEER DININGにてスタンダップコメディショーStand-Up OKINAWA Beer & Comedy Vol.5を開催いたします。\n\n当日は、沖縄で活躍する4人の芸人に加え、スペシャルゲストも登場し、一夜",
+    "description": "感謝您使用那霸國際通琉球獵戶座飯店 1 樓的 THE ORION BEER DINING。\n\n單口喜劇秀 Stand-Up OKINAWA Beer & Comedy Vol.5 將於 2026 年 12 月 11 日星期五在 THE ORION BEER DINING 舉行。\n\n活動當天，除了活躍在沖繩的四位喜劇演員外，還出現了一位特別嘉賓，當晚熱鬧非凡。",
     "image": "",
     "location": "琉球獵戶座飯店那霸國際通1樓「THE ORION BEER DINING」 ・那霸市",
     "price": "有料",
     "official_url": "https://ryukyuorion.kenhotels.com/news/416",
     "area": "那覇市",
+    "description_ja": "日頃より、琉球オリオンホテル 那覇国際通り 1階THE ORION BEER DININGをご利用いただき、誠にありがとうございます。\n\n2026年12月11日金、THE ORION BEER DININGにてスタンダップコメディショーStand-Up OKINAWA Beer & Comedy Vol.5を開催いたします。\n\n当日は、沖縄で活躍する4人の芸人に加え、スペシャルゲストも登場し、一夜",
     "location_ja": "琉球オリオンホテル 那覇国際通り 1階「THE ORION BEER DINING」 ・ 那覇市",
     "first_seen": "2026-12-04"
   },
@@ -2649,7 +2671,6 @@
     "price": "有料",
     "official_url": "https://www.kukuru-itomancity.jp/event_entry1.php?eid=368348",
     "area": "糸満市",
-    "name_zh_full": "2026 年 12 月 11 日 Kukuru 絲滿娛樂公演 - 塞納哈貴子的 Yuntaku Hintaku -",
     "description_ja": "\\くくる糸満 芸能公演シリーズ第2弾/\n沖縄芝居のレジェンド 瀬名波孝子のトークショー\n\n\n長年、舞台を支えてきた 沖縄芝居のレジェンド瀬名波孝子の\n貴重な舞台裏の秘話や、沖縄芸能への思いをお届けします\n\nまた、歌劇の一場面を演じてもらえるかも・・・\n\nまるでお茶の間で語り合うような温かい雰囲気のステージをお楽しみください\n-------------------------------------",
     "location_ja": "シャボン玉石けん くくる糸満　多目的室 ・ 糸満市",
     "first_seen": "2026-12-04"
@@ -2685,7 +2706,6 @@
     "price": "",
     "official_url": "https://www.instagram.com/p/DgUPHFcIXLB/?img_index=1",
     "area": "西原町",
-    "description_ja": "12月のイベント情報です\n\n12/02(水)Christmas Market @marche___cacurega\n12/06(日)朝ヨガ・ピラティス教室 @anastyle445\n12/12(土)西原さわふじマルシェ6周年祭\n12/13(日)西原さわふじマルシェ6周年祭\n12/13(日)西原町旗頭グランプリ @nishihara_okinawa\n12/20(日)自然畑マルシェ @shizenba",
     "first_seen": "2026-12-03"
   },
   {
@@ -2703,7 +2723,6 @@
     "price": "",
     "official_url": "https://www.kunigami-forest-park.org/info/2026/11/10/4739/",
     "area": "国頭村",
-    "description_ja": "リニューアル準備中の星の広場を特別開放 \nふたご座流星群 特別観望会 開催決定\n年間三大流星群のひとつふたご座流星群の出現ピークに合わせて、現在リニューアルオープン準備中の星の広場を3日間限定で特別開放いたします\n街明かりがほとんど届かない国頭村森林公園だからこそ出会える、吸い込まれそうな夜空と降り注ぐ無数の流れ星。夜20時の開場から翌朝6時まで滞在OKですので、時間を気にせず寝転がりながらゆった",
     "first_seen": "2026-12-03"
   },
   {
@@ -2721,7 +2740,6 @@
     "price": "",
     "official_url": "https://www.okzm.jp/event/5497/",
     "area": "沖縄市",
-    "description_ja": "開催日\n2026年12月12日(土)27日(日)\n今年も6メートルのシンボルツリーが登場します。手回しオルゴールオルガニートの優しい音に包まれる空間で、ツリーに隠れたアニマルオーナメントを探したり、へんしんサンタの衣装で写真を撮ったり、絵本を読んだり、温かなひと時を\n\n開催期間2026年12月12日(土)27日(日)予定\n\n開催場所ワンダーミュージアム地下2階中央吹き抜け",
     "first_seen": "2026-12-03"
   },
   {
@@ -2739,7 +2757,6 @@
     "price": "",
     "official_url": "https://dorigin-www.ashibinaa.com/news_detail.html?code=1974",
     "area": "豊見城市",
-    "description_ja": "ワークショップお買い物手づくりを楽しめるワークショップや、ハンドメイド作品・雑貨などのお店が集まります\n大切な人への贈り物や、自分へのご褒美を探してみてくださいね\n\n キッチンカーも登場おいしいフードやドリンクを楽しみながら、ひと休み\nお買い物やワークショップとあわせて、会場でのお食事もお楽しみください\n\n開催日2026年12月12日、13日、19日、20日土・日\n開催時間10:0016:00\n開",
     "first_seen": "2026-12-03"
   },
   {
@@ -2757,7 +2774,6 @@
     "price": "",
     "official_url": "https://www.manko-mizudori.net/event/",
     "area": "豊見城市",
-    "description_ja": "| キックオフイベント |\n2026.12.12土12.13日会場イーアス沖縄豊崎F入場無料\n\nパネル&ハンズオン展示みんなで楽しく学ぶ、クロツラヘラサギのこと\n暮らしをキーワードに、衣・食・住+旅・守の5つのテーマで構成された展示エリアでは、クロツラヘラサギに出会える豊見城市内の各湿地の紹介や、クロツラヘラサギの暮らしを取り巻く課題についてみんなで考えるパネルのほか、クロツラヘラサギのフシギを楽",
     "first_seen": "2026-12-03"
   },
   {
@@ -2989,7 +3005,7 @@
   },
   {
     "name": "開催決定しまじまの芸能祭 首里城公演  よみがえる首里城、響きあう島の芸能",
-    "name_zh": "島島演藝節即將舉辦",
+    "name_zh": "島島演藝節",
     "date_start": "2026-12-12",
     "date_end": "2026-12-13",
     "url": "https://okimeguri.com/prediction-calendar/details/events/7249",
@@ -3002,7 +3018,7 @@
     "price": "免費",
     "official_url": "https://shimajima-geinou.okinawa/archives/1288",
     "area": "那覇市",
-    "name_zh_full": "島島演藝節即將舉辦 首里城演出 首里城復興，迴響島內表演藝術",
+    "name_zh_full": "島島演藝節即將舉辦",
     "description_ja": "沖縄の各地で受け継がれてきた地域芸能を紹介するしまじまの芸能祭。\n今年は、正殿の完成で新たな姿を見せる首里城公園で、2日間の公演を行います。\n\n今年は首里城正殿完成記念として開催する、琉球・沖縄の民俗芸能の祭典です。\n\n今年のテーマはよみがえる首里城、響きあう島の芸能です。\n琉球芸能の原点をたどりながら、地域に受け継がれる芸能の価値を未来へつなぎます。\n\n項目内容\n日程2026年12月12日土・1",
     "first_seen": "2026-12-04"
   },
@@ -3169,14 +3185,13 @@
     "price": "",
     "official_url": "https://nishihara-trip.jp/events/%e8%a5%bf%e5%8e%9f%e7%94%ba%e6%97%97%e9%a0%ad%e3%82%b0%e3%83%a9%e3%83%b3%e3%83%97%e3%83%aa%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bc%81/",
     "area": "西原町",
-    "name_zh_full": "西原町波多等獎的通知",
     "description_ja": "日時2026年12月13日日\n開催16001900\n場所西原さわふじマルシェ\n出演団体\n兼久旗頭保存会\n呉屋自治会\n小波津自治会\n棚原自治会\n小那覇子ども会エイサー\n我謝子ども獅子舞\n上原子ども会エイサー",
     "location_ja": "西原さわふじマルシェ ・ 西原町",
     "first_seen": "2026-12-04"
   },
   {
     "name": "12月14日 星空ピック",
-    "name_zh": "",
+    "name_zh": "12月14日星空精選",
     "date_start": "2026-12-14",
     "date_end": "2026-12-14",
     "url": "https://okimeguri.com/prediction-calendar/details/events/7226",
@@ -3223,7 +3238,6 @@
     "price": "免費",
     "official_url": "https://naha-palette.jp/gallery/event/5342",
     "area": "那覇市",
-    "description_ja": "期間\n12/15火12/20日\n\n時間\n10時19時最終日は17時まで\n\n会場\n第1展示室\n\n入場料\n無料\n\n展示内容\n映像写真",
     "first_seen": "2026-12-03"
   },
   {
@@ -3258,8 +3272,6 @@
     "price": "",
     "official_url": "https://www.town.nishihara.okinawa.jp/soshiki/12/16979.html",
     "area": "那覇市",
-    "name_zh_full": "「西原站Naka Marche」將於12月17日（星期四）和18日（星期五）舉行！",
-    "description_ja": "西原町の特産品や観光をPRし、今後の地域活性化につなげることを目的ににしはら駅ナカマルシェが開催されます。\nゆいレールおもろまち駅構内で特産品や商品の販売やアロマセラピーなどの出店やステージイベントも開催し、観光キャラクターのさわりんも登場予定です\n町内外問わず通勤利用の方、ゆいレールでお出かけされる方のご来場をお待ちしています\n\nにしはら駅ナカマルシェチラシ表面\nにしはら駅ナカマルシェチラシ裏面",
     "first_seen": "2026-12-03"
   },
   {
@@ -3346,7 +3358,6 @@
     "price": "",
     "official_url": "https://www.fksn-okinawa.jp/event/1660/",
     "area": "那覇市",
-    "name_zh_full": "福州園聖誕爵士樂現場演出通知",
     "description_ja": "福州園 クリスマス ジャズ ライブ開催のお知らせ\n\n毎回ご好評頂いております冬のジャズライブ開催が決定\n\n福州園聖夜の煌めきクリスマス BIGBAND JAZZ LIVE\n今宵はジャンルの垣根を飛び越えて、ビッグバンドの魅力をドバッと\nお届けします\n\n迫力の生演奏を、福州園の幻想的な夜に\nこの機会に、ぜひご来園ください。\n\n-\n福州園 クリスマス ジャズ ライブ\n\n日時\n12月18日金開演19:0",
     "first_seen": "2026-12-04"
   },
@@ -3380,7 +3391,6 @@
     "location": "Neo Park 沖繩本館 1F / 沖繩縣名護市名護市 4607-41",
     "price": "",
     "official_url": "https://www.neopark.co.jp/topics/35411/",
-    "location_ja": "ネオパークオキナワ　メインハウス1F ・ 沖縄県名護市名護4607-41",
     "first_seen": "2026-12-04"
   },
   {
@@ -3398,7 +3408,6 @@
     "price": "",
     "official_url": "https://www.kukuru-itomancity.jp/event_entry1.php?eid=368893",
     "area": "糸満市",
-    "description_ja": "くくるの Happy Christmas\n\n共同開催子どもふれあいイベント\n\nくくる糸満では、2026年12月19日土・20日日の2日間、くくるの Happy Christmasを開催いたします。\n\n子どもたちが楽しめるクリスマス工作体験やキッチンカー、ふわふわ遊具など、楽しいイベントが盛りだくさんです。\n\nご家族やお友達と一緒に、クリスマスの楽しい思い出を作りませんか皆さまのご来場を心よりお待ち",
     "first_seen": "2026-12-03"
   },
   {
@@ -3649,25 +3658,6 @@
     "first_seen": "2026-11-19"
   },
   {
-    "name": "大会要項 | 第9回沖縄100Kウルトラマラソン公式",
-    "name_zh": "賽事詳情 |第9屆沖繩10萬公里超級馬拉松官方",
-    "date_start": "2026-12-20",
-    "date_end": "2026-12-20",
-    "url": "https://okimeguri.com/prediction-calendar/details/events/6500",
-    "source": "okimeguri",
-    "category": "",
-    "stars": 0,
-    "description": "日期\n2026 年 12 月 20 日\n場地\n開始\n沖繩縣島尻郡與那原町米子濱公園 100km\n50公里區間 系滿市府 繫滿市\nNirai Kanairan & Walk 22.5km 部分古斯庫路公園 南城市\n完成\n米子濱公園 與那原町\n贊助商\n沖繩100K超級馬拉松執行委員會 南城市與那原町、絲滿市八重瀨町、R's B's體育財團\n共同主持\n琉球新浦社\n贊助\n調整中\n合作\nD-Land有限公司",
-    "image": "",
-    "location": "米子浜公園、絲滿市政府、古斯庫路公園/與那原町",
-    "price": "有料",
-    "official_url": "https://www.okinawa100k.jp/outline/",
-    "area": "与那原町",
-    "description_ja": "開催日\n2026年12月20日日\n会場\nスタート\n100kmの部与那古浜公園沖縄県島尻郡与那原町\n50kmの部糸満市役所糸満市\nニライカナイラン&ウォーク22.5kmの部グスクロード公園南城市\nフィニッシュ\n与那古浜公園与那原町\n主催\n沖縄100Kウルトラマラソン実行委員会 与那原町、南城市、八重瀬町、糸満市、アールビーズスポーツ財団\n共催\n琉球新報社\n協賛\n調整中\n協力\n有限会社ディーランド、さ",
-    "location_ja": "与那古浜公園、糸満市役所、グスクロード公園 ・ 与那原町",
-    "first_seen": ""
-  },
-  {
     "name": "令和8年度とみんちゅ手作り市",
     "name_zh": "2026 東民中手工市場",
     "date_start": "2026-12-20",
@@ -3687,6 +3677,25 @@
     "first_seen": ""
   },
   {
+    "name": "大会要項 | 第9回沖縄100Kウルトラマラソン公式",
+    "name_zh": "賽事詳情 |第9屆沖繩10萬公里超級馬拉松官方",
+    "date_start": "2026-12-20",
+    "date_end": "2026-12-20",
+    "url": "https://okimeguri.com/prediction-calendar/details/events/6500",
+    "source": "okimeguri",
+    "category": "",
+    "stars": 0,
+    "description": "日期\n2026 年 12 月 20 日\n場地\n開始\n沖繩縣島尻郡與那原町米子濱公園 100km\n50公里區間 系滿市府 繫滿市\nNirai Kanairan & Walk 22.5km 部分古斯庫路公園 南城市\n完成\n米子濱公園 與那原町\n贊助商\n沖繩100K超級馬拉松執行委員會 南城市與那原町、絲滿市八重瀨町、R's B's體育財團\n共同主持\n琉球新浦社\n贊助\n調整中\n合作\nD-Land有限公司",
+    "image": "",
+    "location": "米子浜公園、絲滿市政府、古斯庫路公園/與那原町",
+    "price": "有料",
+    "official_url": "https://www.okinawa100k.jp/outline/",
+    "area": "与那原町",
+    "description_ja": "開催日\n2026年12月20日日\n会場\nスタート\n100kmの部与那古浜公園沖縄県島尻郡与那原町\n50kmの部糸満市役所糸満市\nニライカナイラン&ウォーク22.5kmの部グスクロード公園南城市\nフィニッシュ\n与那古浜公園与那原町\n主催\n沖縄100Kウルトラマラソン実行委員会 与那原町、南城市、八重瀬町、糸満市、アールビーズスポーツ財団\n共催\n琉球新報社\n協賛\n調整中\n協力\n有限会社ディーランド、さ",
+    "location_ja": "与那古浜公園、糸満市役所、グスクロード公園 ・ 与那原町",
+    "first_seen": ""
+  },
+  {
     "name": "子ども伝統芸能公演 渡嘉敷本流守藝の會 踊てぃ奏でてぃ語りあしぶさ",
     "name_zh": "兒童傳統藝術表演",
     "date_start": "2026-12-20",
@@ -3701,7 +3710,6 @@
     "price": "有料",
     "official_url": "https://www.yonabaru.okinawa/event/1794745467/",
     "area": "与那原町",
-    "name_zh_full": "兒童傳統藝術表演 渡嘉敷本流 週藝會 舞蹈 茶歌 故事 蘆房",
     "description_ja": "かりゆし公演こども伝統芸能公演\n \n渡嘉敷本流守藝の會踊てぃ奏でてぃ語りあしぶさを開催いたします。\n\n出演は渡嘉敷本流守藝の會金城光子琉舞道場、町内で一緒に活動されている玉城流康舞会、比嘉千秋琉舞道場・琉球箏曲興陽会中本きよみ研究所の流派をこえての交流を深めながら、次世代を担う子ども達の一生懸命で瑞しい踊りや心に響く箏の演奏、島くとぅばなどにも挑戦し幅広い世代の皆様に楽しんでいただけるようにこども",
     "location_ja": "与那原町上の森かなちホール ・ 与那原町",
     "first_seen": "2026-12-04"
@@ -3750,8 +3758,6 @@
     "price": "",
     "official_url": "https://twin-line-hotel-yanbaru.jp/post-1883/",
     "area": "名護市",
-    "name_zh_full": "在聖誕休息室“Christmas Sparkle Night Lounge”度過一個特別的夜晚",
-    "description_ja": "期間2026 年12 月23 日(水)25 日(金)\n\nラウンジで愉しむ きらめく泡とローストチキンの心躍るクリスマス。\n\nTWIN-LINE HOTEL YANBARU OKINAWA JAPAN では、ラウンジにてシェフ特製ローストチキンと乾杯を華やかにするスパークリングワイン、お子さまにもおたのしみいただけるシャンメリーをご用意いたします。\n大切な方、ご家族とご一緒にきらめくクリスマスナイト",
     "first_seen": "2026-12-03"
   },
   {
@@ -3864,23 +3870,6 @@
     "first_seen": "2026-12-04"
   },
   {
-    "name": "【JAF沖縄】森のガラス館で「グラス作り体験」を12月26日(土)に開催",
-    "name_zh": "玻璃製作體驗",
-    "date_start": "2026-12-26",
-    "date_end": "2026-12-26",
-    "url": "https://prtimes.jp/main/html/rd/p/000007910.000010088.html",
-    "source": "prtimes",
-    "category": "",
-    "stars": 0,
-    "description": "[JAF沖繩] 將於12月26日星期六在森之玻璃博物館舉辦“玻璃製作體驗”",
-    "image": "https://prcdn.freetls.fastly.net/release_image/10088/7910/10088-7910-024b125372cceaadb27eb232037c3ab8-3900x2600.jpg",
-    "location": "JAF",
-    "price": "",
-    "official_url": "",
-    "description_ja": "【JAF沖縄】森のガラス館で「グラス作り体験」を12月26日(土)に開催",
-    "first_seen": "2026-12-03"
-  },
-  {
     "name": "沖縄インターナショナルピースカップ2026 開催のお知らせ",
     "name_zh": "2026沖繩國際和平盃",
     "date_start": "2026-12-27",
@@ -3895,7 +3884,6 @@
     "price": "",
     "official_url": "https://fcryukyu.com/news/68808/",
     "area": "沖縄市",
-    "description_ja": "FC琉球は一般社団法人沖縄県サッカー協会と共催により、12月27日日から12月29日火にかけて、沖縄インターナショナルピースカップ2026を開催することが決定しましたのでお知らせいたします。\n\n本大会は、沖縄県内とハワイ・香港の中学生年代のチームが一堂に会し、サッカー技術の向上と各チーム間の国際交流および相互理解を図ることを目的として開催されます。また、温暖な沖縄のスポーツ環境を国内外に発信すると",
     "first_seen": "2026-12-03"
   },
   {
@@ -3969,8 +3957,6 @@
     "price": "",
     "official_url": "https://junglia.jp/event/new-year-2026-2027",
     "area": "今帰仁村",
-    "description_ja": "年末年始の特別な時間を、大切な人と楽しもう\n\n7日間連続で、ナイトフェスの開催が決定!\nこれを見ずには帰れない\n一度見たら忘れられないあの感動を焼き付けよう。\n\nイベント概要\n日時\n12/28月1/3日\n注意事項\n当日の天候などに合わせて、予告なく変更となる場合がございます。\n\n7日間連続で、ナイトフェスの開催が決定!\n\nこれを見ずには帰れない\n一度見たら忘れられないあの感動を焼き付けよう。\n\n沖",
-    "location_ja": "ジャングリア沖縄 ・ 沖縄県国頭郡今帰仁村呉我山553番地１",
     "first_seen": "2026-12-03"
   },
   {
@@ -3988,7 +3974,6 @@
     "price": "",
     "official_url": "https://www.okinawa.oriental-hotels.com/news/946/",
     "area": "名護市",
-    "description_ja": "カウントダウン伝統エイサー出演団体決定\n\n\n2026年の沖縄全島エイサーまつりで大トリを務めた久保田青年会による伝統エイサー演舞\n当イベントに出演する久保田青年会は、エイサーの町を宣言する沖縄市旧コザ市久保田地区を拠点に活動しています。大太鼓のダイナミックな動きや、締め太鼓の力強いリズム、空手の型を取り入れた男踊りが特徴で、県内外に多くのファンを持つ伝統ある団体です。\n\n迫力ある伝統エイサーの演舞",
     "first_seen": "2026-12-03"
   },
   {
@@ -4034,7 +4019,6 @@
     "price": "",
     "official_url": "https://ryukyuhotel.kenhotels.com/news/122866",
     "area": "糸満市",
-    "description_ja": "大好評のスペシャルビュッフェエイサーエイサーナイトビュッフェ\n2026年12月31日・2027年1月1日の2日間限定で開催\n\n琉球ホテル自慢のシェフたちが腕によりをかけた、スペシャルディナービュッフェをご用意。\nさらに、迫力あるエイサーパフォーマンスもあり、最高にちむどんどんする時間をお届けします\n\n\n特別な夜を彩るディナービュッフェ\n\n和洋中・沖縄料理、デザートをビュッフェ形式でご用意。\n琉球ホ",
     "first_seen": "2026-12-03"
   },
   {
@@ -4052,7 +4036,6 @@
     "price": "",
     "official_url": "https://ryukyuhotel.kenhotels.com/news/122231",
     "area": "糸満市",
-    "description_ja": "平素より、琉球ホテルリゾート 名城ビーチにご愛顧を賜りまして誠にありがとうございます。\n\nビュッフェダイニングNashiroでは、2026年12月31日2027年1月3日の期間でRYUKYU GRAND LUNCH BUFFET New Year Holidayを開催いたします。\n\n期間中は大人気のランチビュッフェがグレードアップし、一年の締めくくり・新しい一年の始まりに相応しい贅沢なメニューが登",
     "first_seen": "2026-12-03"
   },
   {
@@ -4585,25 +4568,6 @@
     "first_seen": ""
   },
   {
-    "name": "1月16日・17日 琉球舞踊公演 琉球舞踊特選会(りゅうきゅうぶようこうえん りゅうきゅうぶようとくせんかい)2027/01/17 (日)",
-    "name_zh": "琉球舞蹈表演琉球舞蹈特別精選（琉球部洋光園）",
-    "date_start": "2027-01-17",
-    "date_end": "2027-01-17",
-    "url": "https://okimeguri.com/prediction-calendar/details/events/6090",
-    "source": "okimeguri",
-    "category": "",
-    "stars": 0,
-    "description": "日期和時間\n演出日期2027/01/17 (星期日)\n\n開始時間 14:00\n關門時間\n\n地點 大劇院\n入場費\n成人 5,000日圓 高中生以下 3歲以上 1,000日元 大學生 2,000日元\n\n購買門票\n性能細節\n\n節目\n\n\n相關資訊\n\n演出門票、飯店、機票等旅遊套裝行程現已在沖繩旅遊網接受預訂！欲了解詳情，請點這裡\n\nhttps://ots.digitaldmoplatform.com/lp/nt-okin",
-    "image": "",
-    "location": "國立劇場沖繩大劇場 / 浦添市",
-    "price": "有料",
-    "official_url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2818",
-    "area": "浦添市",
-    "description_ja": "日時\n公演日2027/01/17 (日)\n\n開演時間14:00\n終演時間\n\n会場大劇場\n入場料\n一般5,000円高校生以下3歳以上1,000円大学生等2,000円\n\nチケット購入\n公演内容\n\n演目\n\n\n関連情報\n\n公演チケット・ホテル・航空券付きツアープラン沖縄ツーリストにて予約受付中!詳細は、こちらから\n\nhttps://ots.digitaldmoplatform.com/lp/nt-okin",
-    "location_ja": "国立劇場おきなわ　大劇場 ・ 浦添市",
-    "first_seen": ""
-  },
-  {
     "name": "名護チャレンジRUN2027",
     "name_zh": "名護挑戰賽 RUN2027",
     "date_start": "2027-01-17",
@@ -4620,6 +4584,25 @@
     "area": "名護市",
     "description_ja": "名護市街地のひんぷんがじゅまるをスタート・フィニッシュに、オリオンビール工場から大浦に駆け抜ける、かつてないダイナミックコースにチャレンジしてみませんか\n\nハーフマラソン21.0975km、10km、3kmの3コースを設定。ゴール直前に見渡す海と市街地のコントラストは名護を象徴する風光明媚な景色。\n\n激坂コースを乗り越えた爽快感と今までに味わった事のない充実感を得られること間違いなし走った後は地元",
     "location_ja": "名護大通り（ひんぷんがじゅまる） ・ 名護市",
+    "first_seen": ""
+  },
+  {
+    "name": "1月16日・17日 琉球舞踊公演 琉球舞踊特選会(りゅうきゅうぶようこうえん りゅうきゅうぶようとくせんかい)2027/01/17 (日)",
+    "name_zh": "琉球舞蹈表演琉球舞蹈特別精選（琉球部洋光園）",
+    "date_start": "2027-01-17",
+    "date_end": "2027-01-17",
+    "url": "https://okimeguri.com/prediction-calendar/details/events/6090",
+    "source": "okimeguri",
+    "category": "",
+    "stars": 0,
+    "description": "日期和時間\n演出日期2027/01/17 (星期日)\n\n開始時間 14:00\n關門時間\n\n地點 大劇院\n入場費\n成人 5,000日圓 高中生以下 3歲以上 1,000日元 大學生 2,000日元\n\n購買門票\n性能細節\n\n節目\n\n\n相關資訊\n\n演出門票、飯店、機票等旅遊套裝行程現已在沖繩旅遊網接受預訂！欲了解詳情，請點這裡\n\nhttps://ots.digitaldmoplatform.com/lp/nt-okin",
+    "image": "",
+    "location": "國立劇場沖繩大劇場 / 浦添市",
+    "price": "有料",
+    "official_url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2818",
+    "area": "浦添市",
+    "description_ja": "日時\n公演日2027/01/17 (日)\n\n開演時間14:00\n終演時間\n\n会場大劇場\n入場料\n一般5,000円高校生以下3歳以上1,000円大学生等2,000円\n\nチケット購入\n公演内容\n\n演目\n\n\n関連情報\n\n公演チケット・ホテル・航空券付きツアープラン沖縄ツーリストにて予約受付中!詳細は、こちらから\n\nhttps://ots.digitaldmoplatform.com/lp/nt-okin",
+    "location_ja": "国立劇場おきなわ　大劇場 ・ 浦添市",
     "first_seen": ""
   },
   {
@@ -4704,6 +4687,25 @@
     "first_seen": ""
   },
   {
+    "name": "沖縄初開催!ガンダムグッズ大集合!デパートリウボウにて2027年1月22日(金)より「THE GUNDAM BASE POP-UP in OKINAWA」開催決定!",
+    "name_zh": "第一次來沖繩！高達週邊齊聚！ 「THE GUNDAM BASE POP-UP in OKINAWA」",
+    "date_start": "2027-01-22",
+    "date_end": "2027-01-22",
+    "url": "https://prtimes.jp/main/html/rd/p/000000087.000028758.html",
+    "source": "prtimes",
+    "category": "",
+    "stars": 0,
+    "description": "第一次來沖繩！高達週邊齊聚！ 「THE GUNDAM BASE POP-UP in OKINAWA」將於2027年1月22日（星期五）起在百貨公司Ryubo舉辦！",
+    "image": "https://prcdn.freetls.fastly.net/release_image/28758/87/28758-87-7a098a65517adfeb4b104a5493738313-1020x720.jpg",
+    "location": "BANDAI SPIRITS Hobby Division株式會社",
+    "price": "",
+    "official_url": "",
+    "name_zh_full": "第一次來沖繩！高達週邊齊聚！ 「THE GUNDAM BASE POP-UP in OKINAWA」將於2027年1月22日（星期五）起在百貨公司Ryubo舉辦！",
+    "description_ja": "沖縄初開催!ガンダムグッズ大集合!デパートリウボウにて2027年1月22日(金)より「THE GUNDAM BASE POP-UP in OKINAWA」開催決定!",
+    "location_ja": "株式会社BANDAI SPIRITSホビーディビジョン",
+    "first_seen": "2026-12-04"
+  },
+  {
     "name": "沖繩國際洋蘭博覽會",
     "name_zh": "沖繩國際洋蘭博覽會",
     "date_start": "2027-01-23",
@@ -4734,7 +4736,6 @@
     "price": "有料",
     "official_url": "https://aoriyae.hp.peraichi.com/",
     "area": "浦添市",
-    "description_ja": "2027年1月23日(土)、24日(日)\nてだこホール大ホールにて上演決定\n上演スケジュールはこちら\n期日1月23日(土)1800開場1700\n24日(日)1400開場1300\n会場アイム・ユニバースてだこホール大ホール\n\n\nキャスト・スタッフprofile\nキャストスタッフのプロフィールをご覧になりたい方はこちらから\n チケット\n11月1日9時\n販売開始\nチケットを購入ご希望の方は\n右の画像をク",
     "first_seen": "2026-12-03"
   },
   {
@@ -4752,7 +4753,6 @@
     "price": "",
     "official_url": "https://oki-park.jp/kaiyohaku/newsrelease/detail/11333",
     "area": "本部町",
-    "description_ja": "海洋博公園 美ら島植物園(熱帯ドリームセンター)では、沖縄国際洋蘭博覧会を令和9年1月23日(土)1月31日(日)に開催します。\n今回で39回目を迎える本博覧会は、日本で最も歴史の長い国際的なラン展であり、国内で唯一内閣総理大臣賞を授与される大賞株は必見です。\n期間中は国内外から出展された様な美しいランをご覧いただけるほか、色鮮やかなランで装飾された心華やぐフォトスポットや、ランを身近に感じること",
     "first_seen": "2026-12-03"
   },
   {
@@ -5053,7 +5053,6 @@
     "price": "",
     "official_url": "https://www.marines.co.jp/news/detail/20261118-03.html",
     "area": "石垣島",
-    "description_ja": "2027年春季キャンプ日程が下記の通り、決まりましたのでお知らせします。\n 休日等の詳細は後日、発表します。\n\nキャンプ日程\n一軍\n一次都城キャンプ\n場所\n宮崎県都城市都城運動公園コアラのマーチスタジアム\n日程\n2月1日(月)11日(木・祝)\n二次糸満キャンプ\n場所\n沖縄県糸満市西崎運動公園\n日程\n2月13日(土)23日(火・祝)\n二軍\n一次石垣キャンプ\n場所\n沖縄県石垣市中央運動公園\n日程\n2月",
     "first_seen": "2026-12-03"
   },
   {
@@ -5071,7 +5070,6 @@
     "price": "",
     "official_url": "https://www.baystars.co.jp/news/2026/11/1120_05.php",
     "area": "嘉手納町",
-    "description_ja": "横浜DeNAベイスターズは、2027年春季キャンプ2027 SPRING CAMP Supported by Umiosについてキャンプ地および実施期間を決定しましたのでお知らせいたします。\n\n2027年もA班は宜野湾で、B班は嘉手納でキャンプを実施いたします。シーズンに向けてトレーニングを重ねる選手たちへの熱いご声援をお願いいたします。\n\nA班のキャンプ地である宜野湾では、DB.スターマン、DB",
     "first_seen": "2026-12-03"
   },
   {
@@ -5089,7 +5087,6 @@
     "price": "",
     "official_url": "https://www.baystars.co.jp/news/2026/11/1120_05.php",
     "area": "宜野湾市",
-    "description_ja": "横浜DeNAベイスターズは、2027年春季キャンプ2027 SPRING CAMP Supported by Umiosについてキャンプ地および実施期間を決定しましたのでお知らせいたします。\n\n2027年もA班は宜野湾で、B班は嘉手納でキャンプを実施いたします。シーズンに向けてトレーニングを重ねる選手たちへの熱いご声援をお願いいたします。\n\nA班のキャンプ地である宜野湾では、DB.スターマン、DB",
     "first_seen": "2026-12-03"
   },
   {
@@ -5147,7 +5144,6 @@
     "price": "",
     "official_url": "https://www.marines.co.jp/news/detail/20261118-03.html",
     "area": "糸満市",
-    "description_ja": "2027年春季キャンプ日程が下記の通り、決まりましたのでお知らせします。\n 休日等の詳細は後日、発表します。\n\nキャンプ日程\n一軍\n一次都城キャンプ\n場所\n宮崎県都城市都城運動公園コアラのマーチスタジアム\n日程\n2月1日(月)11日(木・祝)\n二次糸満キャンプ\n場所\n沖縄県糸満市西崎運動公園\n日程\n2月13日(土)23日(火・祝)\n二軍\n一次石垣キャンプ\n場所\n沖縄県石垣市中央運動公園\n日程\n2月",
     "first_seen": "2026-12-03"
   },
   {
@@ -5288,7 +5284,6 @@
     "price": "",
     "official_url": "https://www.giants.jp/news/31726/",
     "area": "那覇市",
-    "description_ja": "読売巨人軍は下記の日程で春季キャンプを実施します。\n\n一軍\n宮崎キャンプ\n宮崎市・ひなた宮崎県総合運動公園ひなたサンマリンスタジアムほか\n2月1日(月)2月14日(日)\n休養日5日、10日15日は那覇移動日\n\n那覇キャンプ\n那覇市・奥武山総合運動場沖縄セルラースタジアム那覇ほか\n2月16日(火)2月28日(日)\n休養日19日、24日\n\n二軍\n都城キャンプ\n宮崎県都城市・高城運動公園野球場ほか\n2月",
     "first_seen": "2026-12-03"
   },
   {
@@ -5572,7 +5567,6 @@
     "price": "",
     "official_url": "https://okumaresort.com/info/hotel/22241",
     "area": "国頭村",
-    "name_zh_full": "2027年3月21日開幕活動公告",
     "description_ja": "毎年恒例の海開きイベントを、2027年も開催いたします。\n\n2027年の開催日は、3月21日日。\n\n沖縄の3月は最高気温が20を超え、ひとあし早く夏の訪れを感じられる季節です。\n\n青くきらめく海と爽やかな潮風に包まれて、ビーチシーズンがスタートします。\n\n \n\nー 当日のスケジュール\n\n海開き当日は、2027年の海の安全を祈願する神事の儀に始まり、ご宿泊のお客様を対象に、さまざまなイベントをご用意",
     "location_ja": "オクマプライベートビーチ＆リゾート　オクマビーチ ・ 国頭村",
     "first_seen": "2026-12-04"
@@ -5598,6 +5592,24 @@
     "category": "沖繩",
     "stars": 5,
     "description": "沖繩獨有的掃墓祭祖習俗，全家聚集在大型龜甲墓前野餐，充滿人情溫度"
+  },
+  {
+    "name": "第34回伊江島一周マラソン大会",
+    "name_zh": "第34屆伊江島馬拉松",
+    "date_start": "2027-04-10",
+    "date_end": "2027-04-10",
+    "url": "https://www.jalan.net/event/evt_366170/",
+    "source": "jalan",
+    "category": "",
+    "stars": 0,
+    "description": "將舉辦一邊眺望伊江島太中（海拔172m的石山）一邊繞著伊江島跑步的馬拉鬆活動。本次賽事有多位複賽選手，共設4條賽道：3公里、5公里、10公里、半程（21公里）。",
+    "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366170a.jpg",
+    "location": "沖縄県伊江村　ミースィ公園（スタート/フィニッシュ）",
+    "price": "",
+    "official_url": "",
+    "area": "本部・名護・国頭",
+    "description_ja": "伊江島タッチュー（海抜172mの岩山）を眺めながら、伊江島を一周するマラソン大会が開催されます。リピーターの多い大会で、3km、5km、10km、ハーフ（21km）の4コースが設定されてお...",
+    "first_seen": "2026-12-04"
   },
   {
     "name": "石垣島トライアスロン2027 海を山を街を石垣島を体感し尽くせ",
@@ -5672,7 +5684,6 @@
     "location": "日本娛樂有限公司",
     "price": "",
     "official_url": "",
-    "name_zh_full": "將於2027年4月29日上映的電影《沖繩機密》以「Jangria沖繩」為故事背景！作為拍攝地全力配合",
     "description_ja": "2027年4月29日公開 映画『沖縄コンフィデンシャル』「ジャングリア沖縄」が物語の舞台に!ロケ地として全面協力",
     "location_ja": "株式会社ジャパンエンターテイメント",
     "first_seen": "2026-12-04"

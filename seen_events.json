@@ -705,6 +705,7 @@
     "https://prtimes.jp/main/html/rd/p/000000054.000061580.html",
     "https://prtimes.jp/main/html/rd/p/000000056.000148025.html",
     "https://prtimes.jp/main/html/rd/p/000000070.000061216.html",
+    "https://prtimes.jp/main/html/rd/p/000000087.000028758.html",
     "https://prtimes.jp/main/html/rd/p/000000104.000020961.html",
     "https://prtimes.jp/main/html/rd/p/000000115.000062459.html",
     "https://prtimes.jp/main/html/rd/p/000000130.000017267.html",
@@ -722,6 +723,7 @@
     "https://prtimes.jp/main/html/rd/p/000000400.000031330.html",
     "https://prtimes.jp/main/html/rd/p/000000412.000033909.html",
     "https://prtimes.jp/main/html/rd/p/000000471.000049635.html",
+    "https://prtimes.jp/main/html/rd/p/000000492.000010201.html",
     "https://prtimes.jp/main/html/rd/p/000000499.000030012.html",
     "https://prtimes.jp/main/html/rd/p/000000693.000028006.html",
     "https://prtimes.jp/main/html/rd/p/000000730.000008255.html",
@@ -824,6 +826,7 @@
     "https://www.jalan.net/event/evt_366166/",
     "https://www.jalan.net/event/evt_366167/",
     "https://www.jalan.net/event/evt_366169/",
+    "https://www.jalan.net/event/evt_366170/",
     "https://www.jalan.net/event/evt_366172/",
     "https://www.jalan.net/event/evt_366173/",
     "https://www.jalan.net/event/evt_366175/",
@@ -1543,5 +1546,5 @@
     "prtimes",
     "visitokinawa"
   ],
-  "updated": "2026-12-03T22:07:10.009983"
+  "updated": "2026-12-04T11:29:13.116260"
 }

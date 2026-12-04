@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:11:01+09:00",
+  "generated_at": "2026-12-04T20:29:13+09:00",
   "items": [
     {
       "id": "event-860741ba",
@@ -352,6 +352,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-09"
+    },
+    {
+      "id": "event-8c6da20c",
+      "kind": "event",
+      "title": "第一次來沖繩！高達週邊齊聚！ 「THE GUNDAM BASE POP-UP in OKINAWA」",
+      "summary": "第一次來沖繩！高達週邊齊聚！ 「THE GUNDAM BASE POP-UP in OKINAWA」將於2027年1月22日（星期五）起在百貨公司Ryubo舉辦！",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000087.000028758.html",
+      "date": "2027-01-22",
+      "date_end": "2027-01-22",
+      "area": "全島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": true,
+      "first_seen": "2026-12-04"
     },
     {
       "id": "event-8abed950",
@@ -1186,22 +1202,6 @@
       "first_seen": "2026-12-04"
     },
     {
-      "id": "event-b8a6c167",
-      "kind": "event",
-      "title": "玻璃製作體驗",
-      "summary": "[JAF沖繩] 將於12月26日星期六在森之玻璃博物館舉辦“玻璃製作體驗”",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000007910.000010088.html",
-      "date": "2026-12-26",
-      "date_end": "2026-12-26",
-      "area": "全島",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-03"
-    },
-    {
       "id": "event-1854e886",
       "kind": "event",
       "title": "宮取宇瀧 Yui Akari 竹燈籠的光連接社區的紐帶",
@@ -1748,7 +1748,7 @@
     {
       "id": "event-578a046e",
       "kind": "event",
-      "title": "12月14日 星空ピック",
+      "title": "12月14日星空精選",
       "summary": "",
       "source": "okimeguri",
       "url": "https://www.kenminnomori-obsi.jp/entry.php?eid=370336",
@@ -2084,7 +2084,7 @@
     {
       "id": "event-7b249521",
       "kind": "event",
-      "title": "島島演藝節即將舉辦",
+      "title": "島島演藝節",
       "summary": "島島的表演藝術節介紹了沖繩各地代代相傳的地方表演藝術。\nThis year, a two-day performance will be held at Shurijo Castle Park, which will take on a…",
       "source": "okimeguri",
       "url": "https://shimajima-geinou.okinawa/archives/1288",
@@ -2261,7 +2261,7 @@
       "id": "event-6aa6f037",
       "kind": "event",
       "title": "中城村「島胡蘿蔔」活動舉辦中",
-      "summary": "December 12th is Nakagusuku Murashima Carrot Day\n\nIn Nakagusuku Village, the production area for island carrots, which…",
+      "summary": "12月12日是中城村島胡蘿蔔日\n\n從12月開始進入旺季的海島胡蘿蔔產地中城村，將會舉辦各種與海島胡蘿蔔相關的活動。\n島胡蘿蔔日儀式\n一個有趣的活動，讓您了解島上胡蘿蔔的魅力\n日期和時間 12 月 11 日星期五 10:00\n地點 中城村公…",
       "source": "okinawastory",
       "url": "https://kuwachii-okinawa.com/event/15772/",
       "date": "2026-12-11",
@@ -2272,22 +2272,6 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-03"
-    },
-    {
-      "id": "event-8e7a2eec",
-      "kind": "event",
-      "title": "かりゆし芸能公演 藍をかさねて",
-      "summary": "日期和時間\n演出日期2026/12/11（星期五）\n\n開始時間 19:00\n截止時間 20:35\n\n場地小劇場\n入場費\n成人：2,000日圓高中生以下：1,000日圓當日票：每件加收500日圓學齡前兒童僅在腿上觀看時免費殘障人士折扣預購價…",
-      "source": "okimeguri",
-      "url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2868",
-      "date": "2026-12-11",
-      "date_end": "2026-12-11",
-      "area": "南部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-04"
     },
     {
       "id": "event-81dcc006",
@@ -2322,10 +2306,26 @@
       "first_seen": "2026-12-04"
     },
     {
+      "id": "event-8e7a2eec",
+      "kind": "event",
+      "title": "Kariyushi 娛樂表演重疊靛藍",
+      "summary": "日期和時間\n演出日期2026/12/11（星期五）\n\n開始時間 19:00\n截止時間 20:35\n\n場地小劇場\n入場費\n成人：2,000日圓高中生以下：1,000日圓當日票：每件加收500日圓學齡前兒童僅在腿上觀看時免費殘障人士折扣預購價…",
+      "source": "okimeguri",
+      "url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2868",
+      "date": "2026-12-11",
+      "date_end": "2026-12-11",
+      "area": "南部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-04"
+    },
+    {
       "id": "event-9bfc4c2e",
       "kind": "event",
       "title": "12/11金イベントのご案内スタンダップコメディショー開催",
-      "summary": "日頃より、琉球オリオンホテル 那覇国際通り 1階THE ORION BEER DININGをご利用いただき、誠にありがとうございます。\n\n2026年12月11日金、THE ORION BEER DININGにてスタンダップコメディショーS…",
+      "summary": "感謝您使用那霸國際通琉球獵戶座飯店 1 樓的 THE ORION BEER DINING。\n\n單口喜劇秀 Stand-Up OKINAWA Beer & Comedy Vol.5 將於 2026 年 12 月 11 日星期五在 THE O…",
       "source": "okimeguri",
       "url": "https://ryukyuorion.kenhotels.com/news/416",
       "date": "2026-12-11",
@@ -2341,7 +2341,7 @@
       "id": "event-66cba6b9",
       "kind": "event",
       "title": "星期四 第321屆福國生命慈善音樂會",
-      "summary": "開催日時\n12 月 10 日 木\n開場 17:30開演 18 :30\n\n入場料\n無料\n\n主催者\n富国生命 沖縄支社\n\nお問合せ \n098-866-1047 河北\n080-4135-8622 佐藤",
+      "summary": "日期和時間\n12 月 10 日，星期四\n開門 17:30 開始 18:30\n\n入場費\n免費\n\n主辦單位\n富國生命沖繩店\n\n聯絡我們\n098-866-1047 河北\n080-4135-8622 佐藤",
       "source": "okimeguri",
       "url": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/10/1210%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%9C%89%EF%BC%89.pdf",
       "date": "2026-12-10",
@@ -2660,7 +2660,7 @@
     {
       "id": "event-e223f2bc",
       "kind": "event",
-      "title": "12/6日ウミガメまつりありがとうを込めて開催",
+      "title": "12月6日舉辦海龜節表達謝意",
       "summary": "今年將再次舉辦海龜節\n設有海龜繁殖體驗、堅果工藝品和海龜兒童挑戰的預先登記系統。\n大量 Medama 內容\n鯊魚絞解剖課，您可以觀察鯊魚的身體內部。\n美麗海移動水族館也來自沖繩美麗海水族。\n\n此外，還有加代區、安部區等久志地區民眾的計畫。…",
       "source": "okimeguri",
       "url": "https://churashima.okinawa/churashizen/news/1794482684/",
@@ -2980,7 +2980,7 @@
     {
       "id": "event-6cb0e64a",
       "kind": "event",
-      "title": "30祭1祭オオアリクイW生誕祭",
+      "title": "30 祭 1 祭 大食蟻獸 W 生日祭典",
       "summary": "日期\n2026年12月5日土\n日本最古老的巨型食蟻獸埃斯佩蘭薩（Esperanza）和今年即將慶祝一歲生日的敬平（Keihei）。我們將舉辦一場特別活動來慶祝同月出生的兩隻動物。我們將介紹大食蟻獸界的老大食蟻獸和後起之秀的魅力和故事。讓我…",
       "source": "okimeguri",
       "url": "https://www.okzm.jp/event/5475/",
@@ -3045,7 +3045,7 @@
       "id": "weather-f5c7cbc2",
       "kind": "weather",
       "title": "沖繩一週天氣",
-      "summary": "週五晴時多雲、週六晴時多雲、週日晴時多雲、週一晴時多雲、週二多雲時晴、週三多雲、週四有雨；氣溫約 21～27°C。",
+      "summary": "週五晴、週六晴時多雲、週日晴時多雲、週一晴時多雲、週二晴時多雲、週三多雲、週四有雨；氣溫約 20～28°C。",
       "source": "日本氣象廳",
       "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
       "date": "2026-12-04",
@@ -3447,6 +3447,22 @@
       "vibe": false
     },
     {
+      "id": "event-69bbb1c2",
+      "kind": "event",
+      "title": "睡眠諮詢中心",
+      "summary": "西川店百貨Ryubo店將於12月4日（星期五）開設沖繩縣首間「睡眠諮詢中心」！",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000492.000010201.html",
+      "date": "2026-12-04",
+      "date_end": "2027-01-03",
+      "area": "全島",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-04"
+    },
+    {
       "id": "event-337f962a",
       "kind": "event",
       "title": "琉球文化宴會系列第1部",
@@ -3557,7 +3573,7 @@
     {
       "id": "event-b3d2443d",
       "kind": "event",
-      "title": "冬のうんこ宇宙の旅26-27",
+      "title": "冬季便便太空之旅 26-27",
       "summary": "",
       "source": "okinawastory",
       "url": "https://unkomuseum.com/news/5413/",
@@ -4406,43 +4422,11 @@
       "first_seen": "2026-11-12"
     },
     {
-      "id": "event-8e7b22f9",
+      "id": "event-91a4fbcd",
       "kind": "event",
-      "title": "舉辦兩人攝影展「Katariyashiba」",
-      "summary": "從2026年11月27日星期五到2026年12月6日星期日，兩人攝影展Kataria Shiba將與沖繩全島攝影節同時舉辦。\n平伸美和神谷真希的攝影展以宇流麻市勝連半島和大宜味村賈那城這兩個氣候、文化不同的地方為主題，透過照片可以感受各自…",
-      "source": "okinawastory",
-      "url": "https://www.instagram.com/amawari_park/",
-      "date": "2026-11-27",
-      "date_end": "2026-12-06",
-      "area": "中部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-12"
-    },
-    {
-      "id": "event-4031ceb5",
-      "kind": "event",
-      "title": "沖繩全島攝影節",
-      "summary": "以攝影為契機，舉辦沖繩全島人民與文化交會的攝影節。\n主會場將是浦添市美術館，同時在沖繩縣各地的衛星場館也會舉辦活動。\n\n日期：2026年11月27日（星期五）～2026年12月6日（星期日）\n每週一休息\n周五至 19:00（入场截止至 1…",
-      "source": "okinawastory",
-      "url": "https://urasoe-artmuseum.jp/exhibition/okinawa-photo-festival_2026/",
-      "date": "2026-11-27",
-      "date_end": "2026-12-06",
-      "area": "南部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": true,
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "event-e45ba2cd",
-      "kind": "event",
-      "title": "「當一個想法成形時：設計師岸本一夫」",
+      "title": "設計師岸本一夫 (Kazuo Kishimoto) 創意成形活動",
       "summary": "當想法成形時，將在沖繩縣立博物館和美術館舉辦岸本一夫在名護的特別展覽。\n\n \n\nKazuo Kishimoto 為 JAGDA 日本平面設計協會和 Orion Beer 等公司創作了令人難忘的標誌。其完成過程涉及一位不知名之手的工作。…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://www.city.nago.okinawa.jp/articles/2026110400040/",
       "date": "2026-11-27",
       "date_end": "2026-12-13",
@@ -4451,7 +4435,39 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-18"
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "event-4031ceb5",
+      "kind": "event",
+      "title": "沖繩全島攝影節",
+      "summary": "以攝影為契機，舉辦沖繩全島人民與文化交會的攝影節。\n主會場將是浦添市美術館，同時在沖繩縣各地的衛星場館也會舉辦活動。\n\n日期：2026年11月27日（星期五）～2026年12月6日（星期日）\n每週一休息\n週五至 19:00（入場截止至 1…",
+      "source": "okimeguri",
+      "url": "https://urasoe-artmuseum.jp/exhibition/okinawa-photo-festival_2026/",
+      "date": "2026-11-27",
+      "date_end": "2026-12-06",
+      "area": "南部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": true,
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "event-976b7302",
+      "kind": "event",
+      "title": "Katariashiba 舉辦兩場攝影展",
+      "summary": "從2026年11月27日星期五到2026年12月6日星期日，兩人攝影展Kataria Shiba將與沖繩全島攝影節同時舉辦。\n平伸美和神谷真希的攝影展以宇流麻市勝連半島和大宜味村賈那城這兩個氣候、文化不同的地方為主題，透過照片可以感受各自…",
+      "source": "okimeguri",
+      "url": "https://www.instagram.com/amawari_park/",
+      "date": "2026-11-27",
+      "date_end": "2026-12-06",
+      "area": "中部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-04"
     },
     {
       "id": "event-dcc6a604",
