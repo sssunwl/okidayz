@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:44:26+09:00",
+  "generated_at": "2026-12-05T13:09:44+09:00",
   "items": [
     {
       "id": "today-3ce7a89c",
@@ -210,6 +210,22 @@
       "first_seen": null
     },
     {
+      "id": "event-00d1a64f",
+      "kind": "event",
+      "title": "那霸/東京 Music Lane Festival Okinawa 2027 Extra Showcase在那霸/東京舉行Music Lane Night Naha 2027",
+      "summary": "Music Lane Festival Okinawa（2027/1/22-24）是沖繩市立市國內外藝人及音樂相關人士齊聚的國際展示節。作為擴展，2027 年音樂巷之夜將在那霸和東京舉行。\n來自日本、亞洲和歐洲的嶄露頭角的藝術家將以不同的…",
+      "source": "okimeguri",
+      "url": "https://musiclaneokinawa.com/archives/57386",
+      "date": "2027-01-25",
+      "date_end": "2027-01-25",
+      "area": "那霸",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": true,
+      "first_seen": "2026-12-04"
+    },
+    {
       "id": "event-cef98c81",
       "kind": "event",
       "title": "八重瀨櫻花節",
@@ -223,22 +239,6 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-04"
-    },
-    {
-      "id": "event-00d1a64f",
-      "kind": "event",
-      "title": "Naha / Tokyo Music Lane Festival Okinawa 2027 Extra Showcase、那覇・東京で開催Music Lane Night Naha 2027",
-      "summary": "Music Lane Festival Okinawa（2027/1/22-24）是沖繩市立市國內外藝人及音樂相關人士齊聚的國際展示節。作為擴展，2027 年音樂巷之夜將在那霸和東京舉行。\n來自日本、亞洲和歐洲的嶄露頭角的藝術家將以不同的…",
-      "source": "okimeguri",
-      "url": "https://musiclaneokinawa.com/archives/57386",
-      "date": "2027-01-25",
-      "date_end": "2027-01-25",
-      "area": "那霸",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": true,
       "first_seen": "2026-12-04"
     },
     {
@@ -288,6 +288,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": null
+    },
+    {
+      "id": "event-19acf9b7",
+      "kind": "event",
+      "title": "那霸婦女中心 30 週年紀念項目",
+      "summary": "2026 年 10 月 1 日，那霸婦女中心慶祝成立 30 週年。為了紀念這一時刻，將舉行各種紀念活動。請來參觀我們。時間安排請參考【附件：那霸婦女中心30週年紀念計畫-2】。",
+      "source": "naha",
+      "url": "https://www.city.naha.okinawa.jp/kurasitetuduki/heiwa/1002663/1002689/1002701/1013380.html",
+      "date": "2027-01-23",
+      "date_end": "2027-01-29",
+      "area": "全島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-05"
     },
     {
       "id": "event-233cf56e",
@@ -2340,7 +2356,7 @@
     {
       "id": "event-9bfc4c2e",
       "kind": "event",
-      "title": "12/11金イベントのご案内スタンダップコメディショー開催",
+      "title": "12/11 星期五 活動資訊 單口喜劇表演",
       "summary": "感謝您使用那霸國際通琉球獵戶座飯店 1 樓的 THE ORION BEER DINING。\n\n單口喜劇秀 Stand-Up OKINAWA Beer & Comedy Vol.5 將於 2026 年 12 月 11 日星期五在 THE O…",
       "source": "okimeguri",
       "url": "https://ryukyuorion.kenhotels.com/news/416",
@@ -2704,6 +2720,21 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "weather-4cd9827d",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週六晴、週日晴時多雲、週一晴時多雲、週二多雲時晴、週三多雲、週四有雨、週五有雨；氣溫約 19～28°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-12-05",
+      "date_end": null,
+      "area": "全島",
+      "category": "天氣",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false
     },
     {
       "id": "news-60d44aa4",
@@ -3343,21 +3374,6 @@
       "vibe": false
     },
     {
-      "id": "weather-f5c7cbc2",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週五晴、週六晴時多雲、週日晴時多雲、週一晴時多雲、週二晴時多雲、週三多雲、週四有雨；氣溫約 20～28°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-12-04",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
-      "local_life": false,
-      "vibe": false
-    },
-    {
       "id": "news-d74c9a9b",
       "kind": "news",
       "title": "那霸機場擬新建MRO整備機庫",
@@ -3768,7 +3784,7 @@
       "kind": "event",
       "title": "慶良間藍盃 2026",
       "summary": "賽事理念\n實現環保賽事管理，普及SUP，培養年輕人\n慶良間藍盃旨在透過賽事讓更多人了解SUP這項運動，超越年齡障礙，鼓勵成人和兒童認真參與這項運動，加深地方交流，努力培養青少年。\n考慮到環境，我們正在實施環境措施，例如進行海灘清潔、重複利…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://kerama-bluecup.com/",
       "date": "2026-12-04",
       "date_end": "2026-12-05",
@@ -3777,7 +3793,23 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "event-3dbb3679",
+      "kind": "event",
+      "title": "札幌生啤酒黑標 THE DAY 2026 in OKINAWA",
+      "summary": "札幌啤酒株式會社將於12月3日（星期四）起在沖繩時代大廈1樓舉辦札幌生啤酒黑標THE DAY 2026 in OKINAWA。\n\n在本次活動中，為了讓沖繩的大家都能體驗到Black Label的原始美味，可以連續三天享受追求3C（註1）的…",
+      "source": "okimeguri",
+      "url": "https://prtimes.jp/main/html/rd/p/000003323.000012361.html",
+      "date": "2026-12-03",
+      "date_end": "2026-12-05",
+      "area": "那霸",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-05"
     },
     {
       "id": "event-b3d2443d",
@@ -3794,22 +3826,6 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-03"
-    },
-    {
-      "id": "event-520cf2a9",
-      "kind": "event",
-      "title": "「札幌生啤酒 Black Label THE DAY 2026 in OKINAWA」",
-      "summary": "札幌啤酒株式會社將於12月3日（星期四）起在沖繩時代大廈1樓舉辦札幌生啤酒黑標THE DAY 2026 in OKINAWA。\n\n在本次活動中，為了讓沖繩的大家都能體驗到Black Label的原始美味，可以連續三天享受追求3C（註1）的…",
-      "source": "okinawastory",
-      "url": "https://prtimes.jp/main/html/rd/p/000003323.000012361.html",
-      "date": "2026-12-03",
-      "date_end": "2026-12-05",
-      "area": "那霸",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-25"
     },
     {
       "id": "news-d653e661",
@@ -4390,11 +4406,11 @@
       "first_seen": "2026-12-03"
     },
     {
-      "id": "event-db12900e",
+      "id": "event-165637fc",
       "kind": "event",
-      "title": "第20屆南原文化節通知～挖文化之泉",
-      "summary": "第20屆南原文化節 挖掘文化的泉源\n南風原文化節傳單\n展覽部\n地點：南風原文化中心企劃館\n日期：2026 年 12 月 1 日星期二 12 月 6 日星期日\n9:00至18:00至最後一天17:00\n週三休息\n免費入場\n展覽內容繪畫、書法…",
-      "source": "okinawastory",
+      "title": "第20屆南原文化節的通知 讓我們挖掘文化的泉源",
+      "summary": "第20屆南原文化節 挖掘文化的泉源\n南風原文化節傳單\n展覽部\n地點：南風原文化中心企劃館\n日期：2026 年 12 月 1 日星期二 12 月 6 日星期日\n9:00至18:00至最後一天17:00\n週三休息\n免費入場\n展览内容绘画、书法…",
+      "source": "okimeguri",
       "url": "https://www.town.haebaru.lg.jp/site/kankou/12994.html",
       "date": "2026-11-28",
       "date_end": "2026-12-06",
@@ -4403,7 +4419,7 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-12"
+      "first_seen": "2026-12-05"
     },
     {
       "id": "event-91a4fbcd",
