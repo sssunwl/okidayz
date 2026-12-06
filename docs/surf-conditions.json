@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 05:03",
+  "updated": "2026-12-06 11:09",
   "source": "日本氣象廳（沖縄気象台）",
   "forecast_url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
   "warning_url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=471000",
@@ -45,6 +45,19 @@
             "zh": "1.5 公尺，伴有湧浪"
           },
           "label": "明天"
+        },
+        {
+          "date": "2026-12-08",
+          "weather": "晴轉多雲",
+          "wind": {
+            "ja": "南西の風",
+            "zh": "西南風"
+          },
+          "wave": {
+            "ja": "1.5メートル うねり を伴う",
+            "zh": "1.5 公尺，伴有湧浪"
+          },
+          "label": "後天"
         }
       ],
       "warnings": [],
@@ -138,6 +151,19 @@
             "zh": "1.5 公尺，伴有湧浪"
           },
           "label": "明天"
+        },
+        {
+          "date": "2026-12-08",
+          "weather": "晴轉多雲",
+          "wind": {
+            "ja": "南西の風",
+            "zh": "西南風"
+          },
+          "wave": {
+            "ja": "1.5メートル うねり を伴う",
+            "zh": "1.5 公尺，伴有湧浪"
+          },
+          "label": "後天"
         }
       ],
       "warnings": [],
@@ -231,6 +257,19 @@
             "zh": "1.5 公尺，伴有湧浪"
           },
           "label": "明天"
+        },
+        {
+          "date": "2026-12-08",
+          "weather": "晴轉多雲",
+          "wind": {
+            "ja": "南西の風",
+            "zh": "西南風"
+          },
+          "wave": {
+            "ja": "1.5メートル うねり を伴う",
+            "zh": "1.5 公尺，伴有湧浪"
+          },
+          "label": "後天"
         }
       ],
       "warnings": [],
