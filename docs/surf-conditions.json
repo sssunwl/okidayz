@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 11:09",
+  "updated": "2026-12-06 20:32",
   "source": "日本氣象廳（沖縄気象台）",
   "forecast_url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
   "warning_url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=471000",
@@ -22,7 +22,7 @@
       "forecast": [
         {
           "date": "2026-12-06",
-          "weather": "晴時多雲",
+          "weather": "晴轉多雲",
           "wind": {
             "ja": "南の風",
             "zh": "南風"
@@ -128,7 +128,7 @@
       "forecast": [
         {
           "date": "2026-12-06",
-          "weather": "晴時多雲",
+          "weather": "晴轉多雲",
           "wind": {
             "ja": "南の風",
             "zh": "南風"
@@ -234,7 +234,7 @@
       "forecast": [
         {
           "date": "2026-12-06",
-          "weather": "晴時多雲",
+          "weather": "晴轉多雲",
           "wind": {
             "ja": "南の風",
             "zh": "南風"
