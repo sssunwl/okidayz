@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:23:02+09:00",
+  "generated_at": "2026-12-06T12:45:14+09:00",
   "items": [
     {
       "id": "today-a426a900",
@@ -314,7 +314,7 @@
       "url": "https://www.city.naha.okinawa.jp/kurasitetuduki/heiwa/1002663/1002689/1002701/1013380.html",
       "date": "2027-01-23",
       "date_end": "2027-01-29",
-      "area": "全島",
+      "area": "那霸",
       "category": "活動",
       "tourist_impact": "low",
       "local_life": false,
@@ -1970,6 +1970,22 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "event-3cd4a07b",
+      "kind": "event",
+      "title": "運送時間的水牛車",
+      "summary": "可以在比奧斯山 (Bios Hill) 欣賞壯觀的表演的“傳送時間的水牛車”。蝴蝶蘭和丹芙蘭等色彩繽紛的蘭花裝飾著花園。沖繩自古以來就傳承著風水…",
+      "source": "jalan",
+      "url": "https://www.jalan.net/event/evt_366159/",
+      "date": "2026-12-12",
+      "date_end": "2027-01-11",
+      "area": "中部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-06"
+    },
+    {
       "id": "event-d14a69f9",
       "kind": "event",
       "title": "西原澤藤馬爾凱六週年慶典",
@@ -2514,6 +2530,21 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "weather-b24d84c9",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週日晴時多雲、週一晴時多雲、週二晴時多雲、週三多雲、週四有雨、週五有雨、週六有雨；氣溫約 19～28°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-12-06",
+      "date_end": null,
+      "area": "全島",
+      "category": "天氣",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false
+    },
+    {
       "id": "news-9f33d4b4",
       "kind": "news",
       "title": "韓軍在沖繩漢森營與美軍訓練",
@@ -2899,22 +2930,6 @@
       "first_seen": null
     },
     {
-      "id": "event-63ae7ce8",
-      "kind": "event",
-      "title": "NAHA馬拉松",
-      "summary": "您可以參與每年12月的那霸馬拉松，或在參賽者們沿著國際通經過和平紀念公園時為他們加油打氣。",
-      "source": "visitokinawa",
-      "url": "https://visitokinawajapan.com/zh-hant/discover/events/naha-marathon/",
-      "date": "2026-12-06",
-      "date_end": "2026-12-06",
-      "area": "全島",
-      "category": "活動",
-      "tourist_impact": "high",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-09"
-    },
-    {
       "id": "event-bb9a4335",
       "kind": "event",
       "title": "2026 年 Chupanja 節",
@@ -3019,21 +3034,6 @@
       "area": "離島",
       "category": "天氣警報",
       "tourist_impact": "none",
-      "local_life": false,
-      "vibe": false
-    },
-    {
-      "id": "weather-4cd9827d",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週六晴、週日晴時多雲、週一晴時多雲、週二多雲時晴、週三多雲、週四有雨、週五有雨；氣溫約 19～28°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-12-05",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
       "local_life": false,
       "vibe": false
     },
@@ -3295,27 +3295,11 @@
       "first_seen": "2026-12-03"
     },
     {
-      "id": "event-bb821202",
-      "kind": "event",
-      "title": "舉辦“Hoya Boya National Stage Caravan in 沖繩美麗海水族館”",
-      "summary": "沖繩美麗海水族位於沖繩縣國頭郡本部町，佐藤圭一館長很高興地通知您，我們將與宮城縣氣仙沼市聯合舉辦名為“Hoya Boya National Stage Caravan”的活動，在沖繩美麗海水族館舉行。\n\n舉辦本次活動的目的是進一步加深氣仙…",
-      "source": "okinawastory",
-      "url": "https://churaumi.okinawa/topics/20261105/",
-      "date": "2026-12-05",
-      "date_end": "2026-12-06",
-      "area": "北部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-18"
-    },
-    {
       "id": "event-b39845b0",
       "kind": "event",
       "title": "烏奇納希望節",
       "summary": "第4屆Uchina希望節將於12月5日（星期六）和12月6日（星期日）在沖繩縣立體育公園舉行。內容對於成人和兒童都很有趣，所以我們期待您的參與。\n\n日期\n日期和時間\n\n2026 年 12 月 5 日星期六 2026 年 12 月 6 日星…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://www.city.okinawa.okinawa.jp/k071/event/p00007.html",
       "date": "2026-12-05",
       "date_end": "2026-12-06",
@@ -3324,7 +3308,7 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": null
+      "first_seen": "2026-12-06"
     },
     {
       "id": "event-673fe22b",
@@ -3373,6 +3357,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-25"
+    },
+    {
+      "id": "event-1e0d27b6",
+      "kind": "event",
+      "title": "Hoyaboya國家舞台露營車在沖繩美麗水族箱",
+      "summary": "沖繩美麗海水族位於沖繩縣國頭郡本部町，佐藤圭一館長很高興地通知您，我們將與宮城縣氣仙沼市聯合舉辦名為“Hoya Boya National Stage Caravan”的活動，在沖繩美麗海水族館舉行。\n\n舉辦本次活動的目的是進一步加深氣仙…",
+      "source": "okimeguri",
+      "url": "https://churaumi.okinawa/topics/20261105/",
+      "date": "2026-12-05",
+      "date_end": "2026-12-06",
+      "area": "北部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-06"
     },
     {
       "id": "event-8d58f422",
