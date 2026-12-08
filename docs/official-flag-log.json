@@ -390,5 +390,14 @@
 "jma_warnings": [],
 "jma_wind": "南の風 やや強く 後 南西の風",
 "jma_wave": "1.5メートル うねり を伴う"
+},
+{
+"at": "2026-12-08 13:05",
+"spot": "cape-maeda",
+"official": "注意△",
+"our_verdict": "info",
+"jma_warnings": [],
+"jma_wind": "南西の風",
+"jma_wave": "1.5メートル うねり を伴う"
 }
 ]
