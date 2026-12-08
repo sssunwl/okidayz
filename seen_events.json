@@ -12,6 +12,8 @@
     "https://goyah.net/okinawa_event/archives/10148",
     "https://goyah.net/okinawa_event/archives/10196",
     "https://goyah.net/okinawa_event/archives/10199",
+    "https://goyah.net/okinawa_event/archives/10278",
+    "https://goyah.net/okinawa_event/archives/10286",
     "https://goyah.net/okinawa_event/archives/9188",
     "https://goyah.net/okinawa_event/archives/9221",
     "https://goyah.net/okinawa_event/archives/9227",
@@ -696,6 +698,7 @@
     "https://prtimes.jp/main/html/rd/p/000000015.000141472.html",
     "https://prtimes.jp/main/html/rd/p/000000019.000060744.html",
     "https://prtimes.jp/main/html/rd/p/000000019.000138819.html",
+    "https://prtimes.jp/main/html/rd/p/000000026.000032547.html",
     "https://prtimes.jp/main/html/rd/p/000000034.000142562.html",
     "https://prtimes.jp/main/html/rd/p/000000042.000178799.html",
     "https://prtimes.jp/main/html/rd/p/000000045.000023869.html",
@@ -742,6 +745,7 @@
     "https://visitokinawajapan.com/zh-hant/discover/events/christmas-fantasy/",
     "https://visitokinawajapan.com/zh-hant/discover/events/eisa-night/",
     "https://visitokinawajapan.com/zh-hant/discover/events/ishigaki-island-marathon/",
+    "https://visitokinawajapan.com/zh-hant/discover/events/ishigaki-island-pottery-festival/",
     "https://visitokinawajapan.com/zh-hant/discover/events/itoman-hare/",
     "https://visitokinawajapan.com/zh-hant/discover/events/karate-day/",
     "https://visitokinawajapan.com/zh-hant/discover/events/kariyushi-dream-fantasy/",
@@ -760,11 +764,15 @@
     "https://visitokinawajapan.com/zh-hant/discover/events/okinawa-zento-eisa-matsuri/",
     "https://visitokinawajapan.com/zh-hant/discover/events/orion-beerfest-koza/",
     "https://visitokinawajapan.com/zh-hant/discover/events/remote-island-fair/",
+    "https://visitokinawajapan.com/zh-hant/discover/events/ryukyu-kaiensai-fireworks/",
     "https://visitokinawajapan.com/zh-hant/discover/events/shurijo-castle-festival/",
     "https://visitokinawajapan.com/zh-hant/discover/events/southeast-botanical-gardens-illumination/",
     "https://visitokinawajapan.com/zh-hant/discover/events/tomigusuku-festival/",
     "https://visitokinawajapan.com/zh-hant/discover/events/tsuboya-pottery-festival/",
     "https://visitokinawajapan.com/zh-hant/discover/events/yaedake-cherry-blossom-festival/",
+    "https://visitokinawajapan.com/zh-hant/discover/events/yaese-cherry-blossom-festival/",
+    "https://visitokinawajapan.com/zh-hant/discover/events/yomitan-pottery-festival/",
+    "https://visitokinawajapan.com/zh-hant/discover/events/yomitan-pottery-market/",
     "https://visitokinawajapan.com/zh-hant/discover/events/yonabaru-tug-of-war-festival/",
     "https://visitokinawajapan.com/zh-hant/discover/events/zamami-island-fan-appreciation-month/",
     "https://www.city.naha.okinawa.jp/business/kigyouricchi/1003642/1013278.html",
@@ -1549,5 +1557,5 @@
     "prtimes",
     "visitokinawa"
   ],
-  "updated": "2026-12-07T04:06:03.925478"
+  "updated": "2026-12-08T08:04:23.581164"
 }
