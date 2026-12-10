@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:37:42+09:00",
+  "generated_at": "2026-12-10T20:11:12+09:00",
   "items": [
     {
       "id": "event-4221a967",
@@ -98,6 +98,22 @@
       "first_seen": "2026-12-03"
     },
     {
+      "id": "event-140dacc4",
+      "kind": "event",
+      "title": "第一屆定期音樂會 琉球交響樂團",
+      "summary": "10月26日（星期一）開始全面發售 1000\n\n日期和時間 2027 年 1500 點開門 1600 點開始\n地點：讀谷村文化中心大鳥會館\n\n歌曲列表 福原恆佑/芭蕉風琉京 的歌曲\n\n沖繩民謠/Itaanmaamakaiga 琉球歌曲…",
+      "source": "okimeguri",
+      "url": "https://www.ryukyusymphony.or.jp/%e7%ac%ac%ef%bc%95%ef%bc%96%e5%9b%9e%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a/",
+      "date": "2027-01-31",
+      "date_end": "2027-01-31",
+      "area": "中部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "event-cc5b5cdb",
       "kind": "event",
       "title": "第6屆世界琉球古武道錦標賽",
@@ -149,7 +165,7 @@
       "id": "event-7a6788e9",
       "kind": "event",
       "title": "第二屆棕櫚灘杯Intelcom杯",
-      "summary": "",
+      "summary": "賽事名稱 第二屆棕櫚灘盃 Intelcom Cup\n日期：2027年1月30日 週六、31日、週日\n會場 西原Kirakira海灘\n\n開明的錦標賽指南\n\n請查看錦標賽指南以了解詳細資訊以及如何申請。",
       "source": "okinawastory",
       "url": "https://oki-va.com/user.php?CMD=101100000002206",
       "date": "2027-01-30",
@@ -210,6 +226,22 @@
       "first_seen": null
     },
     {
+      "id": "event-db96b6c8",
+      "kind": "event",
+      "title": "今歸仁城櫻花節",
+      "summary": "今歸仁城櫻花節將在被列為世界遺產的今歸仁城堡遺址舉行。今歸仁城遺址是著名的關西櫻花勝地，被譽為日本最早開花的櫻花。夜晚的櫻花綻放出燦爛的光芒…",
+      "source": "jalan",
+      "url": "https://www.jalan.net/event/evt_366157/",
+      "date": "2027-01-30",
+      "date_end": "2027-02-07",
+      "area": "北部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "event-2b91a2a9",
       "kind": "event",
       "title": "今歸仁城櫻花祭",
@@ -256,22 +288,6 @@
       "local_life": false,
       "vibe": false,
       "first_seen": null
-    },
-    {
-      "id": "event-81172f54",
-      "kind": "event",
-      "title": "奄美沖繩食品企業商務會議",
-      "summary": "在那霸購買奄美食材。 「奄美沖繩食品企業商務會議」將於1月26日在那霸舉行，來自奄美群島的12家企業將展出短罐、黑糖燒酒、珍珠雞、馬鈴薯等產品。參與是免費的。正在尋找沖繩縣的買家。",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000026.000032547.html",
-      "date": "2027-01-26",
-      "date_end": "2027-01-26",
-      "area": "那霸",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-08"
     },
     {
       "id": "event-00d1a64f",
@@ -370,6 +386,22 @@
       "first_seen": null
     },
     {
+      "id": "event-3c1b32ac",
+      "kind": "event",
+      "title": "2027年石獅課程/工作坊",
+      "summary": "聽講師和歌山教授講述從琉球王國時代就存在的石獅子，加深對沖繩石獅子文化的了解後，您可以嘗試用鑿子和錘子雕刻一塊方形的琉球石灰石，親手製作自己的石獅子。\n由於使用鑿子和錘子，因此初中生以下應在監護人陪同下兩人一組參加。\n高中生以上可單獨參加…",
+      "source": "okimeguri",
+      "url": "https://urasoe-artmuseum.jp/event_topic/ishijishiws-20270124/",
+      "date": "2027-01-24",
+      "date_end": "2027-01-24",
+      "area": "南部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "event-19acf9b7",
       "kind": "event",
       "title": "那霸婦女中心 30 週年紀念項目",
@@ -466,6 +498,38 @@
       "first_seen": "2026-11-09"
     },
     {
+      "id": "event-34d57ae0",
+      "kind": "event",
+      "title": "恩納村產業節",
+      "summary": "匯集眾多特產的恩納村產業節將在赤間綜合運動場舉辦。除了農產品和加工品的販售，現場還會有抽獎活動、多家度假飯店主辦的咖哩節、...",
+      "source": "jalan",
+      "url": "https://www.jalan.net/event/evt_366182/",
+      "date": "2027-01-23",
+      "date_end": "2027-01-24",
+      "area": "北部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "event-cdf1f734",
+      "kind": "event",
+      "title": "稅制改革及報稅說明研討會",
+      "summary": "【那霸商工會議所】2026年稅制改革應對「稅制改革及報稅說明研討會」將於1月21日（星期四）舉行",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000043.000178799.html",
+      "date": "2027-01-21",
+      "date_end": "2027-01-21",
+      "area": "那霸",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "event-8abed950",
       "kind": "event",
       "title": "JTO 崎島列島自行車之旅",
@@ -544,6 +608,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": null
+    },
+    {
+      "id": "event-ddc17bf2",
+      "kind": "event",
+      "title": "鬥牛愛情節 鬥牛戰士Waidosho",
+      "summary": "2027 年 1 月 17 日\n2027年1月17日鬥牛愛情情節\n進入鬥牛士維多出生15週年\n舉辦第一屆館展\n\n除專題表演外，還將舉辦鬥牛講座、鬥牛知識問答、亞龜大賽、鬥牛圖片展等活動。\n\n影片播放器\n00:00\n00:33\n \n\n日期與…",
+      "source": "okimeguri",
+      "url": "https://okinawanheroes.com/event/20270117_waido/",
+      "date": "2027-01-17",
+      "date_end": "2027-01-17",
+      "area": "中部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": false,
+      "first_seen": "2026-12-10"
     },
     {
       "id": "event-875ecd5f",
@@ -757,7 +837,7 @@
       "id": "event-36c2d884",
       "kind": "event",
       "title": "ANTB 健康 / 沖繩 Bluezone 高峰會 2027",
-      "summary": "",
+      "summary": "一次國際會議，將沖繩的長壽智慧與尖端的健康和保健技術聯繫起來。來自日本和國外的公司和專家將齊聚一堂，透過會議、創業推廣和交流來探索健康和豐富的未來以及新的商業可能性。",
       "source": "okinawastory",
       "url": "https://antb.asia/",
       "date": "2027-01-13",
@@ -768,6 +848,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-09"
+    },
+    {
+      "id": "event-b3bde8e7",
+      "kind": "event",
+      "title": "舉辦第47屆新年馬拉松 舉辦首屆小金森田徑接力賽",
+      "summary": "举办第47届南原町新年马拉松 举办首届黄金森林田径接力赛\n新年馬拉松\n一年一度的南风原镇新年马拉松\n今年，小金森田径接力赛首次在第 4 区举办，以小学生 2 男 2 女、2 女 2 男为对象。\n为何不在小金森球场的热烈气氛中写下新年的第一…",
+      "source": "okimeguri",
+      "url": "https://www.town.haebaru.lg.jp/soshiki/17/20279.html",
+      "date": "2027-01-10",
+      "date_end": "2027-01-10",
+      "area": "南部",
+      "category": "活動",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
     },
     {
       "id": "event-e18f9f77",
@@ -784,6 +880,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "event-f4d9fe16",
+      "kind": "event",
+      "title": "第56屆系滿市新年馬拉松",
+      "summary": "第56屆系滿市新年馬拉松即將舉行\n\n\n活動日期：令和十月\n\n比賽地點 西崎田徑場\n\n參加費用：一般高中生以上500日元\n小學生、國中生200名\n\n如何申請參與\n\n・如果您是一般民眾或以個人身分申請的高中生，請使用此申請表進行申請。\n申請時…",
+      "source": "okimeguri",
+      "url": "https://itomantaikyo.com/user.php?CMD=101400000000171",
+      "date": "2027-01-10",
+      "date_end": "2027-01-10",
+      "area": "南部",
+      "category": "活動",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
     },
     {
       "id": "event-672a348e",
@@ -816,6 +928,54 @@
       "local_life": false,
       "vibe": false,
       "first_seen": null
+    },
+    {
+      "id": "event-e4d2b562",
+      "kind": "event",
+      "title": "繪卷琉球雜樂與神秘的琉球藝能江戶時代的舞蹈再現表演",
+      "summary": "日期和時間\n演出日期2027/01/09 (星期六)\n\n開始時間 14:00\n截止時間 16:30\n\n地點 大劇院\n入場費\n全席指定 S席 5,000日元 A席 4,000日元 当天各增加500日元 学生席免费 席数有限/需要预约\n\n內容…",
+      "source": "okimeguri",
+      "url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2871",
+      "date": "2027-01-09",
+      "date_end": "2027-01-09",
+      "area": "南部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "event-4683cc16",
+      "kind": "event",
+      "title": "世界遺産ナイトウォーク in 中城城跡第回",
+      "summary": "日期和時間\n\n2027 年 1 月 9 日星期六\n\n19302100\n\n1915 當地聚會\n\n參加費\n大人1,500日元\n\n18歲以下兒童500日元\n\n限當天現場支付現金\n\n容量\n僅限前30名\n\n位置\n\n中城城跡\n\n如何申請\n點此申請參與…",
+      "source": "okimeguri",
+      "url": "https://www.nakagusukukk.com/new/nw/",
+      "date": "2027-01-09",
+      "date_end": "2027-01-09",
+      "area": "中部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": true,
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "event-0e5242d9",
+      "kind": "event",
+      "title": "SUPER BOUSAI MASTERS",
+      "summary": "",
+      "source": "naha",
+      "url": "https://www.city.naha.okinawa.jp/safety/saigai/1001598/1001630/1009682.html",
+      "date": "2027-01-09",
+      "date_end": "2027-01-09",
+      "area": "那霸",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
     },
     {
       "id": "event-c32fc895",
@@ -1058,6 +1218,22 @@
       "first_seen": "2026-12-03"
     },
     {
+      "id": "event-f4cbea5a",
+      "kind": "event",
+      "title": "2027年元旦Eisa演出",
+      "summary": "非常感谢您一直以来对日本冲绳烟原双线酒店的惠顾。\n在我们酒店，您可以在 2027 年元旦观看传统的冲绳 Eisa 表演。\n\n請您親自體驗勇敢而有力的舞蹈。\n\n元旦Eisa表演\n日期和时间 2027年（周五/节假日）20:00~20:20…",
+      "source": "okimeguri",
+      "url": "https://twin-line-hotel-yanbaru.jp/post-1901/",
+      "date": "2027-01-01",
+      "date_end": "2027-01-01",
+      "area": "北部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "today-7a4ee3ce",
       "kind": "today",
       "title": "🎋 大晦日",
@@ -1141,7 +1317,7 @@
       "id": "event-46c8d6eb",
       "kind": "event",
       "title": "在日本最南端的島嶼海灘度假村慶祝年末和新年的「療癒」和「情緒」島嶼時光",
-      "summary": "",
+      "summary": "這是一個透過新鮮月桃的淨化力量淨化您的身心來迎接新年的計劃。\n \n月桃自古以來就被視為避邪聖草，在沖繩很受歡迎。尤其是未乾燥的生月桃，具有清爽、辛辣甜甜的香味，可以緩解壓力，具有高度放鬆的效果。它們還富含類黃酮和多酚，據說可以保持皮膚光滑…",
       "source": "okinawastory",
       "url": "https://www.haimurubushi.co.jp/news/9574",
       "date": "2026-12-31",
@@ -1266,6 +1442,22 @@
       "first_seen": "2026-12-04"
     },
     {
+      "id": "event-fd71f987",
+      "kind": "event",
+      "title": "沖繩流行音樂馬爾凱",
+      "summary": "舉辦OKINAWA POP MARCHE\n看、體驗、吃、享受\n大人小孩都可以享受的遊行即將來到沖繩工藝之森\n各種類型的商店雲集，如手工製品銷售、工作坊、廚房車、休閒等。\n此外，還將有As LIFE體育俱樂部提供的運動體驗以及支持當地俱樂部…",
+      "source": "okimeguri",
+      "url": "https://okinawa-kougeinomori.jp/event/19555",
+      "date": "2026-12-27",
+      "date_end": "2026-12-27",
+      "area": "南部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "event-f0314d74",
       "kind": "event",
       "title": "Garaman沖繩表演",
@@ -1301,7 +1493,7 @@
       "id": "event-83292bbd",
       "kind": "event",
       "title": "2025年那霸市長獎得獎商品的一日限定遊行",
-      "summary": "這是由榮獲 2025 年那霸市長獎的 7 家企業舉辦的一日限定遊行。大量各商家精心製作的產品將匯聚一堂。這將是一次真正體驗每種產品優點的寶貴機會！我們希望您能來到現場領取。我們期待您的光臨。",
+      "summary": "這是由榮獲 2025 年那霸市長獎的企業舉辦的一日限定遊行。大量各商家精心製作的產品將匯聚在一起。這將是一次真正體驗每種產品優點的寶貴機會！我們希望您能來到現場領取。我們期待在那裡見到您。 *中曾根小地屋和Shisa Kobo Mabuy…",
       "source": "naha",
       "url": "https://www.city.naha.okinawa.jp/business/kigyouricchi/1003642/1013278.html",
       "date": "2026-12-27",
@@ -1397,7 +1589,7 @@
       "id": "event-3e183255",
       "kind": "event",
       "title": "Magic & Jazz Christmas",
-      "summary": "",
+      "summary": "特別的晚餐時間活動「MagicJazz Christmas」將只舉行兩天，即 12 月 24 日星期四和 12 月 25 日星期五。魔幻爵士晚宴將點亮平安夜。\n除了廚師精心準備的特別晚餐外，您還可以同時欣賞成熟的魔術表演和喜怒無常的爵士樂…",
       "source": "okinawastory",
       "url": "https://www.southernbeach-okinawa.com/news/69/",
       "date": "2026-12-24",
@@ -1458,6 +1650,22 @@
       "first_seen": null
     },
     {
+      "id": "event-e5eb4ad7",
+      "kind": "event",
+      "title": "雲端中節",
+      "summary": "讓我們去尋找該地區的精彩事物並在這裡與它們見面。從這裡連接。\n悠印中祭是一個小型祭典，在這裡您可以認識該地區美好的人、事、事。\n\n在該地區活躍的人。\n充滿創作者思想的產品。\n體驗一些事情，你就能找到你想嘗試的東西。\n\nOsusowake…",
+      "source": "okimeguri",
+      "url": "https://home.tsuku2.jp/f/yuiyui/yuinchu/event",
+      "date": "2026-12-20",
+      "date_end": "2026-12-20",
+      "area": "中部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "event-784224ec",
       "kind": "event",
       "title": "賽事詳情 |第9屆沖繩10萬公里超級馬拉松官方",
@@ -1488,6 +1696,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "event-58fb7707",
+      "kind": "event",
+      "title": "現代版組踊オヤケアカハチ太陽てぃだの乱",
+      "summary": "2026 年 12 月 20 日\n\n \n\n石垣市民會館大禮堂\n\n \n\n指定座位銷售\n\n日期和時間：11月15日至22日上午10:00和下午2:00\n\n銷售地點：沖繩縣立石垣青年之家餐廳\n\n \n\n一般自由席銷售\n銷售開始日期 11/8\n\n銷…",
+      "source": "okimeguri",
+      "url": "https://akahachi.jimdofree.com/",
+      "date": "2026-12-20",
+      "date_end": "2026-12-20",
+      "area": "離島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": false,
+      "first_seen": "2026-12-10"
     },
     {
       "id": "event-2d1e47aa",
@@ -1554,6 +1778,22 @@
       "first_seen": "2026-12-09"
     },
     {
+      "id": "event-ae6f4bda",
+      "kind": "event",
+      "title": "令和年度首里城正殿完成記念事業首里城漫才ぐすーじさびら",
+      "summary": "2026年首里城正殿完工紀念事業 首里城萬載城寺鯖平\n讓笑聲的旗幟飄揚在首里城上空\n為了慶祝首里城正殿完工，將舉辦一場充滿歡聲笑語和沖繩文化的特別活動。\n\n它的名字是首里城萬載城寺鰹平。\n\n首裡的喜劇演員和與首裡有聯繫的人聚集在一處。 G…",
+      "source": "okimeguri",
+      "url": "https://okicul-pr.jp/200_/300_/2026-10-01-10-22.html",
+      "date": "2026-12-20",
+      "date_end": "2026-12-20",
+      "area": "那霸",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "event-68dbe9eb",
       "kind": "event",
       "title": "久米島早市",
@@ -1584,6 +1824,22 @@
       "local_life": true,
       "vibe": false,
       "first_seen": null
+    },
+    {
+      "id": "event-a4831e2a",
+      "kind": "event",
+      "title": "門票現已發售三井住友保險財團第 1113 屆吉野直子與池松博二重奏音樂會",
+      "summary": "世界著名的吉野直子和池松浩的二重奏音樂會將舉行。享受豎琴和低音提琴創造的豐富音調和美妙的和諧。\n門票在 Yurateku 發售。請與您的家人一起來。\n\n演奏會傳單表\n\n演奏會傳單背面\n\n日期和時間\n2026 年 12 月 19 日星期六…",
+      "source": "okimeguri",
+      "url": "https://www.city.uruma.lg.jp/3001007000/event/p000295.html",
+      "date": "2026-12-19",
+      "date_end": "2026-12-19",
+      "area": "中部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
     },
     {
       "id": "event-6d84b847",
@@ -1714,6 +1970,22 @@
       "first_seen": "2026-11-19"
     },
     {
+      "id": "event-0cdba157",
+      "kind": "event",
+      "title": "第29次若手田觀賞會",
+      "summary": "第29届若馆田观赏会将于12月举行。\n\n小冊子\n\n\n\n去看若手田的聚会是什么？\n相传冬至这一天，太阳重生，我们聚集在世界遗产中城城遗址，迎接和礼赞日出时的年轻太阳，祈祷中城村和北中城村的永恒发展，培养生存的力量。\n\n\n\n日期和時間\n202…",
+      "source": "okimeguri",
+      "url": "https://www.nakagusuku-jo.jp/6577.html",
+      "date": "2026-12-19",
+      "date_end": "2026-12-19",
+      "area": "中部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "event-51ee3a5e",
       "kind": "event",
       "title": "琉球豪華午餐自助餐〜假期季節〜",
@@ -1733,7 +2005,7 @@
       "id": "event-a25a8548",
       "kind": "event",
       "title": "海洋弘美留美冬季特輯 2026-2027",
-      "summary": "",
+      "summary": "海洋博公園將於2026年12月19日（週六）至2027年1月11日（週一）舉辦海洋博美麗海冬季特別活動20262027。在此期間，海洋博公園也將與秋季舉辦的廣受好評的熱門兒童讀物系列《小人圖鑑》一起舉辦額外的合作活動「海洋博公園小人節」。…",
       "source": "okinawastory",
       "url": "https://oki-park.jp/kaiyohaku/events/detail/11540",
       "date": "2026-12-19",
@@ -1808,6 +2080,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-03"
+    },
+    {
+      "id": "event-53931f9a",
+      "kind": "event",
+      "title": "SHOGUN BURGER Kokusai Dori店",
+      "summary": "【僅限2天，前10人免費&全天所有漢堡半價】和牛漢堡專賣店“SHOGUN BURGER Kokusai Dori店”於12月19日星期六開業！",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000162.000087376.html",
+      "date": "2026-12-19",
+      "date_end": "2027-01-18",
+      "area": "全島",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
     },
     {
       "id": "event-6b6dfccf",
@@ -1925,7 +2213,7 @@
       "id": "event-33217a4e",
       "kind": "event",
       "title": "國中商店聖誕市集❢",
-      "summary": "",
+      "summary": "我們商工會議所青年部將與國中商店共同主辦聖誕節活動，旨在為該地區創造活力。\n請隨時邀請您的家人和朋友加入我們。\n 活動概覽\n活動名稱 伊良部聖誕市集\n日期和時間 2026 年 12 月 18 日星期五和 12 月 19 日星期六 18:0…",
       "source": "okinawastory",
       "url": "https://r.goope.jp/m-irabu/info/7018232",
       "date": "2026-12-18",
@@ -1989,7 +2277,7 @@
       "id": "event-c45dedc9",
       "kind": "event",
       "title": "藍染工房亞人",
-      "summary": "",
+      "summary": "手工材質，色彩與大地相連\n琉球藍靛染料工坊 Ajin Ajin 是靛藍染料工坊，由早瀨泉和她的攝影師丈夫 Michio 經營，位於沖繩縣今歸仁村的山區。我們在不使用農藥和化肥的情況下種植琉球藍靛，並處理從藍靛的生產、染色到商業化的一切。他…",
       "source": "okinawastory",
       "url": "https://www.d-department.com/item/DD_EVENT_72776.html",
       "date": "2026-12-16",
@@ -2000,6 +2288,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-09"
+    },
+    {
+      "id": "event-66ff339d",
+      "kind": "event",
+      "title": "沖繩限定扭蛋玩具詳情、次世代3D照片、青二內部問候公開！ 「Aooni VR藍莓量產計畫 in Aeon Mall Okinawa Rycom」",
+      "summary": "【第二輪資訊公開】沖繩限定扭蛋玩具詳情、次世代3D照片、青二內部問候公開！ 「Aooni VR藍莓量產計畫 in Aeon Mall Okinawa Rycom」將於2026年12月16日星期三起舉辦！",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000055.000061580.html",
+      "date": "2026-12-16",
+      "date_end": "2026-12-16",
+      "area": "全島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
     },
     {
       "id": "event-f43992d1",
@@ -2162,6 +2466,22 @@
       "first_seen": "2026-12-04"
     },
     {
+      "id": "event-52e31f36",
+      "kind": "event",
+      "title": "Heartful Day Xmasコンサート2026ハートフルデイ",
+      "summary": "2026年12月13日日14:00開演13:00開場、沖縄セルラーパーク那覇で開催。\n2005年から2007年に開催されたHeartful Dayハートフルデイが、2026年に再び開催します。障がいの有無や年齢、立場を超えて、誰もが一緒に…",
+      "source": "okimeguri",
+      "url": "https://heartfulday2026.com/",
+      "date": "2026-12-13",
+      "date_end": "2026-12-13",
+      "area": "那霸",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "event-d3efe980",
       "kind": "event",
       "title": "2026 Tel 沖繩瑜珈養生節",
@@ -2197,7 +2517,7 @@
       "id": "event-aa87a25f",
       "kind": "event",
       "title": "🎄樹上有蛇！ ？沖繩世界的“略有不同的聖誕節”",
-      "summary": "",
+      "summary": "說到聖誕節...\n是的，它是一棵樹\n城市各處隨處可見裝飾著閃閃發光的燈飾和可愛裝飾品的各種樹木。\n\n但沖繩世界樹上有誰？ ？ ？\n您可以在樞紐博物館公園、琉球王國城下町和琉球玻璃王國工坊享受典型的沖繩聖誕節。\n\n蛇樹在樹上爬行\n\n在樞紐博…",
       "source": "okinawastory",
       "url": "https://www.gyokusendo.co.jp/okinawaworld/blog/?p=7511",
       "date": "2026-12-12",
@@ -2402,6 +2722,22 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "event-e6659e6c",
+      "kind": "event",
+      "title": "星空野餐冬季星座與流星雨",
+      "summary": "在大片草地上尋找冬季星座，等待流星出現。\n讓我們在雙子座流星雨期間悠閒地仰望夜空吧。\n\n日期和時間 2026 年 12 月 12 日星期六 20:0021:00\n地點 邦納公園多功能節慶廣場\n接待從集合時間19:30開始\n容量：50人\n請…",
+      "source": "okimeguri",
+      "url": "https://banna.jp/events/1866",
+      "date": "2026-12-12",
+      "date_end": "2026-12-12",
+      "area": "離島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "event-c38182db",
       "kind": "event",
       "title": "星光廣場雙子座流星雨特別觀測派對！舉行決定",
@@ -2517,7 +2853,7 @@
       "id": "event-4dfc6c60",
       "kind": "event",
       "title": "「邁向與神奇森林共存的未來」",
-      "summary": "",
+      "summary": "特展通知\n \n 邁向與神奇森林共同生活的未來。攝影師 Masakazu Hisataka 的視角\n \n 活動期間\n 2026年12月12日星期六 2027年1月10日星期日\n \n 開放時間\n 10:00~18:00（最後入場時間：17:3…",
       "source": "okinawastory",
       "url": "https://yamamizu.vill.higashi.okinawa.jp/topics/detail.jsp?id__=325",
       "date": "2026-12-12",
@@ -2720,6 +3056,21 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-04"
+    },
+    {
+      "id": "weather-1d37d226",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週四多雲、週五有雨、週六有雨、週日有雨、週一有雨、週二多雲、週三多雲時晴；氣溫約 19～25°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-12-10",
+      "date_end": null,
+      "area": "全島",
+      "category": "天氣",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false
     },
     {
       "id": "news-eceba33d",
@@ -2963,6 +3314,22 @@
       "first_seen": "2026-12-04"
     },
     {
+      "id": "event-c3864908",
+      "kind": "event",
+      "title": "巴米揚永旺七橋店",
+      "summary": "[Bamyan] 17年來首次在沖繩重新開業！ 「巴米揚永旺七橋店」將於2026年12月10日星期四盛大開幕！",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000781.000017486.html",
+      "date": "2026-12-10",
+      "date_end": "2027-01-09",
+      "area": "全島",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
+    },
+    {
       "id": "event-924255d2",
       "kind": "event",
       "title": "保險評論本舖永旺七橋店",
@@ -3035,21 +3402,6 @@
       "area": "離島",
       "category": "天氣警報",
       "tourist_impact": "none",
-      "local_life": false,
-      "vibe": false
-    },
-    {
-      "id": "weather-a36bf3fb",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週三有雨、週四有雨、週五有雨、週六有雨、週日有雨、週一有雨、週二多雲；氣溫約 19～27°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-12-09",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
       "local_life": false,
       "vibe": false
     },
@@ -3555,7 +3907,7 @@
       "id": "event-9868407e",
       "kind": "event",
       "title": "中本恭子畫展我們的驕傲",
-      "summary": "",
+      "summary": "12/8(火)12/14(月)\n2F ryubo art gallery",
       "source": "okinawastory",
       "url": "https://ryubo.jp/nakamoto-kyoko-exhibition/",
       "date": "2026-12-08",
@@ -4144,22 +4496,6 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-26"
-    },
-    {
-      "id": "event-b3d2443d",
-      "kind": "event",
-      "title": "冬季便便太空之旅 26-27",
-      "summary": "",
-      "source": "okinawastory",
-      "url": "https://unkomuseum.com/news/5413/",
-      "date": "2026-12-03",
-      "date_end": "2027-01-25",
-      "area": "中部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-03"
     },
     {
       "id": "event-f9b09404",
