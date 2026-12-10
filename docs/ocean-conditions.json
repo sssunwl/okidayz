@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 05:14",
+  "updated": "2026-12-10 18:15",
   "source": "日本氣象廳（沖縄気象台）",
   "forecast_url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
   "warning_url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=471000",
@@ -22,14 +22,14 @@
       "forecast": [
         {
           "date": "2026-12-10",
-          "weather": "多雲時雨",
+          "weather": "多雲",
           "wind": {
-            "ja": "北の風 後 やや強く",
-            "zh": "北風後轉稍強"
+            "ja": "北の風 強く 後 やや強く",
+            "zh": "北風，強後轉稍強"
           },
           "wave": {
-            "ja": "2.5メートル 後 3メートル",
-            "zh": "2.5 公尺後轉 3 公尺"
+            "ja": "3メートル",
+            "zh": "3 公尺"
           },
           "label": "今天"
         },
@@ -45,12 +45,32 @@
             "zh": "3 公尺後轉 2 公尺"
           },
           "label": "明天"
+        },
+        {
+          "date": "2026-12-12",
+          "weather": "多雲短暫雨",
+          "wind": {
+            "ja": "北東の風 やや強く 後 東の風 やや強く",
+            "zh": "東北風，稍強後轉東風，稍強"
+          },
+          "wave": {
+            "ja": "2メートル 後 2.5メートル",
+            "zh": "2 公尺後轉 2.5 公尺"
+          },
+          "label": "後天"
         }
       ],
       "warnings": [
         {
           "code": "14",
           "name": "雷注意報",
+          "level": "advisory",
+          "marine": true,
+          "status": "發布"
+        },
+        {
+          "code": "15",
+          "name": "強風注意報",
           "level": "advisory",
           "marine": true,
           "status": "發布"
@@ -116,7 +136,7 @@
       ],
       "verdict": "caution",
       "verdict_label": "注意報發布中",
-      "verdict_reason": "氣象廳今天預報　風：北風後轉稍強／浪：2.5 公尺後轉 3 公尺"
+      "verdict_reason": "氣象廳今天預報　風：北風，強後轉稍強／浪：3 公尺"
     },
     {
       "slug": "cape-maeda",
@@ -134,14 +154,14 @@
       "forecast": [
         {
           "date": "2026-12-10",
-          "weather": "多雲時雨",
+          "weather": "雨轉多雲",
           "wind": {
-            "ja": "北の風 後 やや強く",
-            "zh": "北風後轉稍強"
+            "ja": "北の風 強く 後 やや強く",
+            "zh": "北風，強後轉稍強"
           },
           "wave": {
-            "ja": "2.5メートル 後 3メートル",
-            "zh": "2.5 公尺後轉 3 公尺"
+            "ja": "3メートル",
+            "zh": "3 公尺"
           },
           "label": "今天"
         },
@@ -157,12 +177,32 @@
             "zh": "3 公尺後轉 2 公尺"
           },
           "label": "明天"
+        },
+        {
+          "date": "2026-12-12",
+          "weather": "多雲短暫雨",
+          "wind": {
+            "ja": "北東の風 やや強く 後 東の風 やや強く",
+            "zh": "東北風，稍強後轉東風，稍強"
+          },
+          "wave": {
+            "ja": "2メートル 後 2.5メートル",
+            "zh": "2 公尺後轉 2.5 公尺"
+          },
+          "label": "後天"
         }
       ],
       "warnings": [
         {
           "code": "14",
           "name": "雷注意報",
+          "level": "advisory",
+          "marine": true,
+          "status": "發布"
+        },
+        {
+          "code": "15",
+          "name": "強風注意報",
           "level": "advisory",
           "marine": true,
           "status": "發布"
@@ -228,7 +268,7 @@
       ],
       "verdict": "caution",
       "verdict_label": "注意報發布中",
-      "verdict_reason": "氣象廳今天預報　風：北風後轉稍強／浪：2.5 公尺後轉 3 公尺"
+      "verdict_reason": "氣象廳今天預報　風：北風，強後轉稍強／浪：3 公尺"
     },
     {
       "slug": "gorilla-chop",
@@ -246,14 +286,14 @@
       "forecast": [
         {
           "date": "2026-12-10",
-          "weather": "多雲時雨",
+          "weather": "雨轉多雲",
           "wind": {
-            "ja": "北の風 後 やや強く",
-            "zh": "北風後轉稍強"
+            "ja": "北の風 強く 後 やや強く",
+            "zh": "北風，強後轉稍強"
           },
           "wave": {
-            "ja": "2.5メートル 後 3メートル",
-            "zh": "2.5 公尺後轉 3 公尺"
+            "ja": "3メートル",
+            "zh": "3 公尺"
           },
           "label": "今天"
         },
@@ -269,12 +309,32 @@
             "zh": "3 公尺後轉 2 公尺"
           },
           "label": "明天"
+        },
+        {
+          "date": "2026-12-12",
+          "weather": "多雲短暫雨",
+          "wind": {
+            "ja": "北東の風 やや強く 後 東の風 やや強く",
+            "zh": "東北風，稍強後轉東風，稍強"
+          },
+          "wave": {
+            "ja": "2メートル 後 2.5メートル",
+            "zh": "2 公尺後轉 2.5 公尺"
+          },
+          "label": "後天"
         }
       ],
       "warnings": [
         {
           "code": "14",
           "name": "雷注意報",
+          "level": "advisory",
+          "marine": true,
+          "status": "發布"
+        },
+        {
+          "code": "15",
+          "name": "強風注意報",
           "level": "advisory",
           "marine": true,
           "status": "發布"
@@ -340,7 +400,7 @@
       ],
       "verdict": "caution",
       "verdict_label": "注意報發布中",
-      "verdict_reason": "氣象廳今天預報　風：北風後轉稍強／浪：2.5 公尺後轉 3 公尺"
+      "verdict_reason": "氣象廳今天預報　風：北風，強後轉稍強／浪：3 公尺"
     }
   ]
 }
