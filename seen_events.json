@@ -14,6 +14,7 @@
     "https://goyah.net/okinawa_event/archives/10199",
     "https://goyah.net/okinawa_event/archives/10278",
     "https://goyah.net/okinawa_event/archives/10286",
+    "https://goyah.net/okinawa_event/archives/10324",
     "https://goyah.net/okinawa_event/archives/9188",
     "https://goyah.net/okinawa_event/archives/9221",
     "https://goyah.net/okinawa_event/archives/9227",
@@ -722,10 +723,12 @@
     "https://prtimes.jp/main/html/rd/p/000000002.000194417.html",
     "https://prtimes.jp/main/html/rd/p/000000003.000188953.html",
     "https://prtimes.jp/main/html/rd/p/000000003.000193918.html",
+    "https://prtimes.jp/main/html/rd/p/000000006.000100616.html",
     "https://prtimes.jp/main/html/rd/p/000000007.000193459.html",
     "https://prtimes.jp/main/html/rd/p/000000008.000182054.html",
     "https://prtimes.jp/main/html/rd/p/000000010.000119932.html",
     "https://prtimes.jp/main/html/rd/p/000000010.000173749.html",
+    "https://prtimes.jp/main/html/rd/p/000000014.000101999.html",
     "https://prtimes.jp/main/html/rd/p/000000015.000141472.html",
     "https://prtimes.jp/main/html/rd/p/000000019.000060744.html",
     "https://prtimes.jp/main/html/rd/p/000000019.000138819.html",
@@ -759,6 +762,8 @@
     "https://prtimes.jp/main/html/rd/p/000000264.000035671.html",
     "https://prtimes.jp/main/html/rd/p/000000290.000090559.html",
     "https://prtimes.jp/main/html/rd/p/000000313.000044607.html",
+    "https://prtimes.jp/main/html/rd/p/000000344.000046744.html",
+    "https://prtimes.jp/main/html/rd/p/000000397.000139789.html",
     "https://prtimes.jp/main/html/rd/p/000000400.000031330.html",
     "https://prtimes.jp/main/html/rd/p/000000412.000033909.html",
     "https://prtimes.jp/main/html/rd/p/000000471.000049635.html",
@@ -771,6 +776,7 @@
     "https://prtimes.jp/main/html/rd/p/000000823.000021621.html",
     "https://prtimes.jp/main/html/rd/p/000001336.000155396.html",
     "https://prtimes.jp/main/html/rd/p/000001400.000005110.html",
+    "https://prtimes.jp/main/html/rd/p/000001429.000155396.html",
     "https://prtimes.jp/main/html/rd/p/000001546.000021580.html",
     "https://prtimes.jp/main/html/rd/p/000002179.000016207.html",
     "https://prtimes.jp/main/html/rd/p/000002209.000016207.html",
@@ -1614,5 +1620,5 @@
     "prtimes",
     "visitokinawa"
   ],
-  "updated": "2026-12-10T11:11:12.564979"
+  "updated": "2026-12-11T11:58:14.537058"
 }

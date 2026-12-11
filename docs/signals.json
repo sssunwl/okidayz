@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:41:33+09:00",
+  "generated_at": "2026-12-11T20:58:14+09:00",
   "items": [
     {
       "id": "event-4221a967",
@@ -948,7 +948,7 @@
     {
       "id": "event-4683cc16",
       "kind": "event",
-      "title": "世界遺産ナイトウォーク in 中城城跡第回",
+      "title": "世界遺產中城城跡夜行 Vol.1",
       "summary": "日期和時間\n\n2027 年 1 月 9 日星期六\n\n19302100\n\n1915 當地聚會\n\n參加費\n大人1,500日元\n\n18歲以下兒童500日元\n\n限當天現場支付現金\n\n容量\n僅限前30名\n\n位置\n\n中城城跡\n\n如何申請\n點此申請參與…",
       "source": "okimeguri",
       "url": "https://www.nakagusukukk.com/new/nw/",
@@ -1700,7 +1700,7 @@
     {
       "id": "event-58fb7707",
       "kind": "event",
-      "title": "現代版組踊オヤケアカハチ太陽てぃだの乱",
+      "title": "現代組舞禦燒八八太陽提達之亂",
       "summary": "2026 年 12 月 20 日\n\n \n\n石垣市民會館大禮堂\n\n \n\n指定座位銷售\n\n日期和時間：11月15日至22日上午10:00和下午2:00\n\n銷售地點：沖繩縣立石垣青年之家餐廳\n\n \n\n一般自由席銷售\n銷售開始日期 11/8\n\n銷…",
       "source": "okimeguri",
       "url": "https://akahachi.jimdofree.com/",
@@ -1780,7 +1780,7 @@
     {
       "id": "event-ae6f4bda",
       "kind": "event",
-      "title": "令和年度首里城正殿完成記念事業首里城漫才ぐすーじさびら",
+      "title": "令及首里城正殿完工紀念事業首里城萬載城寺鯖平",
       "summary": "2026年首里城正殿完工紀念事業 首里城萬載城寺鯖平\n讓笑聲的旗幟飄揚在首里城上空\n為了慶祝首里城正殿完工，將舉辦一場充滿歡聲笑語和沖繩文化的特別活動。\n\n它的名字是首里城萬載城寺鰹平。\n\n首裡的喜劇演員和與首裡有聯繫的人聚集在一處。 G…",
       "source": "okimeguri",
       "url": "https://okicul-pr.jp/200_/300_/2026-10-01-10-22.html",
@@ -2322,6 +2322,22 @@
       "first_seen": "2026-11-18"
     },
     {
+      "id": "event-b61710d8",
+      "kind": "event",
+      "title": "柬埔寨廚房71",
+      "summary": "【沖繩首家】獲得柬埔寨政府認證的正宗高棉餐廳「柬埔寨廚房71」將於12月16日在那霸開幕！",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000006.000100616.html",
+      "date": "2026-12-16",
+      "date_end": "2027-01-15",
+      "area": "那霸",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-11"
+    },
+    {
       "id": "event-27602484",
       "kind": "event",
       "title": "螞蟻及各類螞蟻展|石垣島昆蟲博物館",
@@ -2352,6 +2368,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-03"
+    },
+    {
+      "id": "event-96b43a21",
+      "kind": "event",
+      "title": "沖繩縣開店7週年紀念！ 《七件高級琉球泡盛殘波》將於12月14日（週一）起依序發售",
+      "summary": "【沖繩縣限定】沖繩縣開店7週年紀念！ 《七件高級琉球泡盛殘波》將於12月14日（週一）起依序發售",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000001429.000155396.html",
+      "date": "2026-12-14",
+      "date_end": "2027-01-13",
+      "area": "全島",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-11"
     },
     {
       "id": "event-578a046e",
@@ -2400,6 +2432,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "event-52e31f36",
+      "kind": "event",
+      "title": "心心相印聖誕音樂會2026心心相印",
+      "summary": "2026 年 12 月 13 日星期日，演出於 14:00 開始，13:00 開門，在那霸沖繩細胞公園舉行。\n2005年至2007年舉辦的Heartful Day將於2026年再次舉辦。這是一場無論殘疾、年齡、地位，每個人都可以一起享受的…",
+      "source": "okimeguri",
+      "url": "https://heartfulday2026.com/",
+      "date": "2026-12-13",
+      "date_end": "2026-12-13",
+      "area": "那霸",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-10"
     },
     {
       "id": "event-97d67b57",
@@ -2466,22 +2514,6 @@
       "first_seen": "2026-12-04"
     },
     {
-      "id": "event-52e31f36",
-      "kind": "event",
-      "title": "Heartful Day Xmasコンサート2026ハートフルデイ",
-      "summary": "2026年12月13日日14:00開演13:00開場、沖縄セルラーパーク那覇で開催。\n2005年から2007年に開催されたHeartful Dayハートフルデイが、2026年に再び開催します。障がいの有無や年齢、立場を超えて、誰もが一緒に…",
-      "source": "okimeguri",
-      "url": "https://heartfulday2026.com/",
-      "date": "2026-12-13",
-      "date_end": "2026-12-13",
-      "area": "那霸",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-10"
-    },
-    {
       "id": "event-d3efe980",
       "kind": "event",
       "title": "2026 Tel 沖繩瑜珈養生節",
@@ -2528,6 +2560,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-09"
+    },
+    {
+      "id": "event-2d7e80c3",
+      "kind": "event",
+      "title": "食品活動請求合作[久米島高中園藝節]",
+      "summary": "12 月 12 日，久米島高中園藝節將舉辦美食募款活動。如果家裡有剩餘的食物，請隨身攜帶。我們感謝您的合作。日期與時間：2026 年 12 月 12 日上午 11:00 開始\n食品活動請求合作的貼文[久米島高中園藝節]（12/12）首次出…",
+      "source": "goyah",
+      "url": "https://goyah.net/okinawa_event/archives/10324",
+      "date": "2026-12-12",
+      "date_end": "2026-12-12",
+      "area": "離島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": true,
+      "first_seen": "2026-12-11"
     },
     {
       "id": "event-7c82e9a4",
@@ -2946,6 +2994,21 @@
       "first_seen": "2026-12-04"
     },
     {
+      "id": "weather-1fd66812",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週五多雲、週六有雨、週日有雨、週一有雨、週二多雲、週三多雲時晴、週四多雲；氣溫約 20～26°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-12-11",
+      "date_end": null,
+      "area": "全島",
+      "category": "天氣",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false
+    },
+    {
       "id": "news-de2c0206",
       "kind": "news",
       "title": "那霸久茂地路口兩輛巴士事故",
@@ -3187,6 +3250,22 @@
       "first_seen": "2026-11-26"
     },
     {
+      "id": "event-2dc0938b",
+      "kind": "event",
+      "title": "沖繩首家店[PARCELLE JEWELRY] POP UP SHOP在百貨商店Ryubo（沖繩縣那霸市）",
+      "summary": "沖繩首家店[PARCELLE JEWELRY] POP UP SHOP在百貨商店Ryubo（沖繩縣那霸市）舉辦",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000397.000139789.html",
+      "date": "2026-12-11",
+      "date_end": "2027-01-10",
+      "area": "那霸",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-11"
+    },
+    {
       "id": "event-fa0a15f6",
       "kind": "event",
       "title": "在“烹飪”中品嚐時令草莓的“草莓節”",
@@ -3201,6 +3280,38 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-26"
+    },
+    {
+      "id": "event-a4ea2ca4",
+      "kind": "event",
+      "title": "名護21世紀森林公園「明美台森林大樓」終於開放",
+      "summary": "名護21世紀森林公園「明美台森林大樓」終於開放",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000014.000101999.html",
+      "date": "2026-12-11",
+      "date_end": "2027-01-10",
+      "area": "北部",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "event-4a575db0",
+      "kind": "event",
+      "title": "古島駅徒歩1分で朝7時から使えるコワーキングスペース&自習室「いいオフィス那覇古島 by CLASS.K」がオープン",
+      "summary": "早上 7 點開始可使用的共享辦公空間兼學習室「Ii Office Naha Furushima by CLASS.K」從古島站步行 1 分鐘開業",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000344.000046744.html",
+      "date": "2026-12-11",
+      "date_end": "2027-01-10",
+      "area": "那霸",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-11"
     },
     {
       "id": "event-8d5e13f8",
@@ -3339,21 +3450,6 @@
       "area": "離島",
       "category": "天氣警報",
       "tourist_impact": "none",
-      "local_life": false,
-      "vibe": false
-    },
-    {
-      "id": "weather-1d37d226",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週四多雲、週五有雨、週六有雨、週日有雨、週一有雨、週二多雲、週三多雲時晴；氣溫約 19～25°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-12-10",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
       "local_life": false,
       "vibe": false
     },
@@ -3597,22 +3693,6 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-10"
-    },
-    {
-      "id": "event-924255d2",
-      "kind": "event",
-      "title": "保險評論本舖永旺七橋店",
-      "summary": "<沖繩縣南原町>「保險評論本舖永旺七橋店」將於2026年12月10日（星期四）開業",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000158.000136132.html",
-      "date": "2026-12-10",
-      "date_end": "2027-01-09",
-      "area": "南部",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-09"
     },
     {
       "id": "news-7c3c917d",
