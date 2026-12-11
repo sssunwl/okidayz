@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 14:32",
+  "updated": "2026-12-12 08:01",
   "source": "日本氣象廳（沖縄気象台）",
   "forecast_url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
   "warning_url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=471000",
@@ -21,43 +21,30 @@
       "jma_area_name": "本島中南部",
       "forecast": [
         {
-          "date": "2026-12-11",
-          "weather": "多雲短暫雨",
-          "wind": {
-            "ja": "北東の風 やや強く",
-            "zh": "東北風，稍強"
-          },
-          "wave": {
-            "ja": "3メートル 後 2.5メートル",
-            "zh": "3 公尺後轉 2.5 公尺"
-          },
-          "label": "今天"
-        },
-        {
           "date": "2026-12-12",
-          "weather": "多雲轉短暫雨",
+          "weather": "多雲",
           "wind": {
-            "ja": "北東の風 後 やや強く",
-            "zh": "東北風後轉稍強"
+            "ja": "北東の風 やや強く 後 東の風 やや強く",
+            "zh": "東北風，稍強後轉東風，稍強"
           },
           "wave": {
             "ja": "2メートル 後 2.5メートル",
             "zh": "2 公尺後轉 2.5 公尺"
           },
-          "label": "明天"
+          "label": "今天"
         },
         {
           "date": "2026-12-13",
           "weather": "多雲時雨",
           "wind": {
-            "ja": "東の風 やや強く 後 南西の風 やや強く",
-            "zh": "東風，稍強後轉西南風，稍強"
+            "ja": "南東の風 やや強く",
+            "zh": "東南風，稍強"
           },
           "wave": {
             "ja": "2.5メートル 後 2メートル",
             "zh": "2.5 公尺後轉 2 公尺"
           },
-          "label": "後天"
+          "label": "明天"
         }
       ],
       "warnings": [
@@ -66,37 +53,13 @@
           "name": "波浪注意報",
           "level": "advisory",
           "marine": true,
-          "status": "持續"
+          "status": "發布"
         }
       ],
       "tide_station": "那霸",
       "tide": [
         {
           "label": "今天",
-          "date": "2026-12-11",
-          "highs": [
-            {
-              "time": "08:53",
-              "cm": 170
-            },
-            {
-              "time": "19:53",
-              "cm": 185
-            }
-          ],
-          "lows": [
-            {
-              "time": "02:12",
-              "cm": 5
-            },
-            {
-              "time": "14:14",
-              "cm": 86
-            }
-          ]
-        },
-        {
-          "label": "明天",
           "date": "2026-12-12",
           "highs": [
             {
@@ -118,11 +81,35 @@
               "cm": 87
             }
           ]
+        },
+        {
+          "label": "明天",
+          "date": "2026-12-13",
+          "highs": [
+            {
+              "time": "10:00",
+              "cm": 164
+            },
+            {
+              "time": "21:04",
+              "cm": 174
+            }
+          ],
+          "lows": [
+            {
+              "time": "03:18",
+              "cm": 15
+            },
+            {
+              "time": "15:24",
+              "cm": 88
+            }
+          ]
         }
       ],
       "verdict": "caution",
       "verdict_label": "注意報發布中",
-      "verdict_reason": "氣象廳今天預報　風：東北風，稍強／浪：3 公尺後轉 2.5 公尺"
+      "verdict_reason": "氣象廳今天預報　風：東北風，稍強後轉東風，稍強／浪：2 公尺後轉 2.5 公尺"
     },
     {
       "slug": "cape-maeda",
@@ -133,49 +120,36 @@
       "official_note": "真栄田岬官網有即時影像與旗幟（藍=可能／黃=注意，穿防護衣與救生衣／紅=禁止），以現場公告為準。",
       "official_url": "https://maedamisaki.jp/sea-status",
       "official_label": "真栄田岬official 即時海況 ↗",
-      "official_status": "禁止☓",
+      "official_status": "",
       "reference_url": "https://windy.app/forecast2/spot/8519891/Cape+Maeda+Blue+Cave",
       "jma_area": "471020",
       "jma_area_name": "本島北部",
       "forecast": [
         {
-          "date": "2026-12-11",
-          "weather": "雨轉多雲",
-          "wind": {
-            "ja": "北東の風 やや強く",
-            "zh": "東北風，稍強"
-          },
-          "wave": {
-            "ja": "3メートル 後 2.5メートル",
-            "zh": "3 公尺後轉 2.5 公尺"
-          },
-          "label": "今天"
-        },
-        {
           "date": "2026-12-12",
-          "weather": "多雲轉短暫雨",
+          "weather": "多雲",
           "wind": {
-            "ja": "北東の風 後 やや強く",
-            "zh": "東北風後轉稍強"
+            "ja": "北東の風 やや強く 後 東の風 やや強く",
+            "zh": "東北風，稍強後轉東風，稍強"
           },
           "wave": {
             "ja": "2メートル 後 2.5メートル",
             "zh": "2 公尺後轉 2.5 公尺"
           },
-          "label": "明天"
+          "label": "今天"
         },
         {
           "date": "2026-12-13",
           "weather": "多雲時雨",
           "wind": {
-            "ja": "東の風 やや強く 後 南西の風 やや強く",
-            "zh": "東風，稍強後轉西南風，稍強"
+            "ja": "南東の風 やや強く",
+            "zh": "東南風，稍強"
           },
           "wave": {
             "ja": "2.5メートル 後 2メートル",
             "zh": "2.5 公尺後轉 2 公尺"
           },
-          "label": "後天"
+          "label": "明天"
         }
       ],
       "warnings": [
@@ -184,37 +158,13 @@
           "name": "波浪注意報",
           "level": "advisory",
           "marine": true,
-          "status": "持續"
+          "status": "發布"
         }
       ],
       "tide_station": "那霸",
       "tide": [
         {
           "label": "今天",
-          "date": "2026-12-11",
-          "highs": [
-            {
-              "time": "08:53",
-              "cm": 170
-            },
-            {
-              "time": "19:53",
-              "cm": 185
-            }
-          ],
-          "lows": [
-            {
-              "time": "02:12",
-              "cm": 5
-            },
-            {
-              "time": "14:14",
-              "cm": 86
-            }
-          ]
-        },
-        {
-          "label": "明天",
           "date": "2026-12-12",
           "highs": [
             {
@@ -236,11 +186,35 @@
               "cm": 87
             }
           ]
+        },
+        {
+          "label": "明天",
+          "date": "2026-12-13",
+          "highs": [
+            {
+              "time": "10:00",
+              "cm": 164
+            },
+            {
+              "time": "21:04",
+              "cm": 174
+            }
+          ],
+          "lows": [
+            {
+              "time": "03:18",
+              "cm": 15
+            },
+            {
+              "time": "15:24",
+              "cm": 88
+            }
+          ]
         }
       ],
-      "verdict": "avoid",
-      "verdict_label": "官方禁止中",
-      "verdict_reason": "現場公告：禁止☓"
+      "verdict": "caution",
+      "verdict_label": "注意報發布中",
+      "verdict_reason": "氣象廳今天預報　風：東北風，稍強後轉東風，稍強／浪：2 公尺後轉 2.5 公尺"
     },
     {
       "slug": "gorilla-chop",
@@ -257,43 +231,30 @@
       "jma_area_name": "本島北部",
       "forecast": [
         {
-          "date": "2026-12-11",
-          "weather": "雨轉多雲",
-          "wind": {
-            "ja": "北東の風 やや強く",
-            "zh": "東北風，稍強"
-          },
-          "wave": {
-            "ja": "3メートル 後 2.5メートル",
-            "zh": "3 公尺後轉 2.5 公尺"
-          },
-          "label": "今天"
-        },
-        {
           "date": "2026-12-12",
-          "weather": "多雲轉短暫雨",
+          "weather": "多雲",
           "wind": {
-            "ja": "北東の風 後 やや強く",
-            "zh": "東北風後轉稍強"
+            "ja": "北東の風 やや強く 後 東の風 やや強く",
+            "zh": "東北風，稍強後轉東風，稍強"
           },
           "wave": {
             "ja": "2メートル 後 2.5メートル",
             "zh": "2 公尺後轉 2.5 公尺"
           },
-          "label": "明天"
+          "label": "今天"
         },
         {
           "date": "2026-12-13",
           "weather": "多雲時雨",
           "wind": {
-            "ja": "東の風 やや強く 後 南西の風 やや強く",
-            "zh": "東風，稍強後轉西南風，稍強"
+            "ja": "南東の風 やや強く",
+            "zh": "東南風，稍強"
           },
           "wave": {
             "ja": "2.5メートル 後 2メートル",
             "zh": "2.5 公尺後轉 2 公尺"
           },
-          "label": "後天"
+          "label": "明天"
         }
       ],
       "warnings": [
@@ -302,37 +263,13 @@
           "name": "波浪注意報",
           "level": "advisory",
           "marine": true,
-          "status": "持續"
+          "status": "發布"
         }
       ],
       "tide_station": "那霸",
       "tide": [
         {
           "label": "今天",
-          "date": "2026-12-11",
-          "highs": [
-            {
-              "time": "08:53",
-              "cm": 170
-            },
-            {
-              "time": "19:53",
-              "cm": 185
-            }
-          ],
-          "lows": [
-            {
-              "time": "02:12",
-              "cm": 5
-            },
-            {
-              "time": "14:14",
-              "cm": 86
-            }
-          ]
-        },
-        {
-          "label": "明天",
           "date": "2026-12-12",
           "highs": [
             {
@@ -354,11 +291,35 @@
               "cm": 87
             }
           ]
+        },
+        {
+          "label": "明天",
+          "date": "2026-12-13",
+          "highs": [
+            {
+              "time": "10:00",
+              "cm": 164
+            },
+            {
+              "time": "21:04",
+              "cm": 174
+            }
+          ],
+          "lows": [
+            {
+              "time": "03:18",
+              "cm": 15
+            },
+            {
+              "time": "15:24",
+              "cm": 88
+            }
+          ]
         }
       ],
       "verdict": "caution",
       "verdict_label": "注意報發布中",
-      "verdict_reason": "氣象廳今天預報　風：東北風，稍強／浪：3 公尺後轉 2.5 公尺"
+      "verdict_reason": "氣象廳今天預報　風：東北風，稍強後轉東風，稍強／浪：2 公尺後轉 2.5 公尺"
     }
   ]
 }
