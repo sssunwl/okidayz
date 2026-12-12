@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:55:48+09:00",
+  "generated_at": "2026-12-12T21:13:45+09:00",
   "items": [
     {
       "id": "event-4221a967",
@@ -2546,6 +2546,21 @@
       "first_seen": null
     },
     {
+      "id": "weather-7a08b6ff",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週六多雲時晴、週日有雨、週一有雨、週二多雲、週三多雲時晴、週四有雨、週五有雨；氣溫約 20～27°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-12-12",
+      "date_end": null,
+      "area": "全島",
+      "category": "天氣",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false
+    },
+    {
       "id": "news-6cfc01fe",
       "kind": "news",
       "title": "社論：自衛官私訓練後死亡 防衛省責任重大",
@@ -2947,6 +2962,22 @@
       "first_seen": "2026-12-08"
     },
     {
+      "id": "event-e59991b6",
+      "kind": "event",
+      "title": "沖繩首家店[PARCELLE JEWELRY] POP UP SHOP在百貨商店Ryubo（沖繩縣那霸市）",
+      "summary": "沖繩首家店[PARCELLE JEWELRY] POP UP SHOP在百貨商店Ryubo（沖繩縣那霸市）舉辦",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000397.000139789.html",
+      "date": "2026-12-12",
+      "date_end": "2027-01-11",
+      "area": "那霸",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-11"
+    },
+    {
       "id": "event-54ce73f3",
       "kind": "event",
       "title": "沖繩市場",
@@ -3027,6 +3058,22 @@
       "first_seen": "2026-12-03"
     },
     {
+      "id": "event-608994d4",
+      "kind": "event",
+      "title": "早上 7 點開始可使用的共享辦公空間兼學習室「Ii Office Naha Furushima by CLASS.K」從古島站步行 1 分鐘開業",
+      "summary": "早上 7 點開始可使用的共享辦公空間兼學習室「Ii Office Naha Furushima by CLASS.K」從古島站步行 1 分鐘開業",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000344.000046744.html",
+      "date": "2026-12-12",
+      "date_end": "2027-01-11",
+      "area": "那霸",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-11"
+    },
+    {
       "id": "event-e4d3366e",
       "kind": "event",
       "title": "想知道聖誕節",
@@ -3105,6 +3152,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-03"
+    },
+    {
+      "id": "event-b451277b",
+      "kind": "event",
+      "title": "名護21世紀森林公園「明美台森林大樓」終於開放",
+      "summary": "名護21世紀森林公園「明美台森林大樓」終於開放",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000014.000101999.html",
+      "date": "2026-12-12",
+      "date_end": "2027-01-11",
+      "area": "北部",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-11"
     },
     {
       "id": "event-3a183e7c",
@@ -3275,21 +3338,6 @@
       "area": "離島",
       "category": "天氣警報",
       "tourist_impact": "none",
-      "local_life": false,
-      "vibe": false
-    },
-    {
-      "id": "weather-1fd66812",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週五多雲、週六有雨、週日有雨、週一有雨、週二多雲、週三多雲時晴、週四多雲；氣溫約 20～26°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-12-11",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
       "local_life": false,
       "vibe": false
     },
@@ -3519,22 +3567,6 @@
       "vibe": true
     },
     {
-      "id": "event-2dc0938b",
-      "kind": "event",
-      "title": "沖繩首家店[PARCELLE JEWELRY] POP UP SHOP在百貨商店Ryubo（沖繩縣那霸市）",
-      "summary": "沖繩首家店[PARCELLE JEWELRY] POP UP SHOP在百貨商店Ryubo（沖繩縣那霸市）舉辦",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000397.000139789.html",
-      "date": "2026-12-11",
-      "date_end": "2027-01-10",
-      "area": "那霸",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-11"
-    },
-    {
       "id": "event-fa0a15f6",
       "kind": "event",
       "title": "在“烹飪”中品嚐時令草莓的“草莓節”",
@@ -3549,38 +3581,6 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-11-26"
-    },
-    {
-      "id": "event-a4ea2ca4",
-      "kind": "event",
-      "title": "名護21世紀森林公園「明美台森林大樓」終於開放",
-      "summary": "名護21世紀森林公園「明美台森林大樓」終於開放",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000014.000101999.html",
-      "date": "2026-12-11",
-      "date_end": "2027-01-10",
-      "area": "北部",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-11"
-    },
-    {
-      "id": "event-4a575db0",
-      "kind": "event",
-      "title": "古島駅徒歩1分で朝7時から使えるコワーキングスペース&自習室「いいオフィス那覇古島 by CLASS.K」がオープン",
-      "summary": "早上 7 點開始可使用的共享辦公空間兼學習室「Ii Office Naha Furushima by CLASS.K」從古島站步行 1 分鐘開業",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000344.000046744.html",
-      "date": "2026-12-11",
-      "date_end": "2027-01-10",
-      "area": "那霸",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-11"
     },
     {
       "id": "event-8d5e13f8",
@@ -4370,27 +4370,11 @@
       "first_seen": "2026-12-03"
     },
     {
-      "id": "event-c3982b7d",
+      "id": "event-4a7edad7",
       "kind": "event",
-      "title": "花卉與工藝琉球房間儀式畫廊講座「紅型與花卉」紅型設計中的花卉與房間儀式的靈感",
-      "summary": "",
-      "source": "okinawastory",
-      "url": "https://gokanokinawa.com/",
-      "date": "2026-12-05",
-      "date_end": "2027-01-23",
-      "area": "那霸",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "event-673fe22b",
-      "kind": "event",
-      "title": "新年快樂！令人興奮的新假期♪",
+      "title": "年末新年活動、除夕夜都是令人興奮的新節日",
       "summary": "與 Neo Distance Taiken 一起享受令人興奮的年末和新年假期\n\n今年，貫穿園區的輕軌也將變身為聖誕列車，12月5日就可以欣賞。\n\n1月2日-3日，有新溪奈青年會的Eisa表演，還有每年都很流行的鸚鵡抱臂體驗、鳥類算命體驗、…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://www.neopark.co.jp/topics/35207/",
       "date": "2026-12-05",
       "date_end": "2027-01-11",
@@ -4399,30 +4383,14 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-26"
+      "first_seen": "2026-12-12"
     },
     {
-      "id": "event-d911f597",
+      "id": "event-93b7c096",
       "kind": "event",
-      "title": "可以了解紅糖的特性並盡情享受的「黑糖住宿」",
-      "summary": "甘蔗田之旅、沖繩偏遠島嶼產的黑糖品嚐比較、以及將黑糖風味發揮到極致的黑糖晚餐等，充滿黑糖氣息的特別住宿計劃。\n・每天限定 1 組 3 天 2 晚 1 人 57,800 日元",
-      "source": "okinawastory",
-      "url": "https://hoshinoresorts.com/ja/hotels/iriomote/sp/brownsugar2026/",
-      "date": "2026-12-05",
-      "date_end": "2026-12-28",
-      "area": "離島",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "event-ad59b183",
-      "kind": "event",
-      "title": "《天堂》阿卡迪亞-繼承之光",
+      "title": "天堂阿卡迪亞 - 繼承之光",
       "summary": "活動時間：2026年12月5日星期六、2026年12月13日星期日\n\n由 ARAKAKI Collective 三位藝術家創作的名為“Arcadia - Inherited Light”的展覽將在那霸酒店二樓的 GALLERY 9.5 N…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://www.uds-hotels.com/anteroom/naha/exhibition/event/%e3%80%8c%e6%a5%bd%e5%9c%92%e3%80%8darcadia-%e3%83%bc-inherited-light/",
       "date": "2026-12-05",
       "date_end": "2026-12-13",
@@ -4431,39 +4399,23 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-25"
+      "first_seen": "2026-12-12"
     },
     {
-      "id": "event-8d58f422",
+      "id": "event-7b3ad08d",
       "kind": "event",
-      "title": "Aya Modoro",
-      "summary": "",
-      "source": "okinawastory",
-      "url": "https://gokanokinawa.com/",
+      "title": "在黑糖住宿處，您可以了解黑糖的特性並充分享受它",
+      "summary": "サトウキビ畑の見学や沖縄つの離島で作られた黒糖の食べ比べ、黒糖の風味を最大に引き出した黒糖ディナーなど、黒糖尽くしの特別滞在プログラム。\n・1日1組限定2泊3日1名57,800円",
+      "source": "okimeguri",
+      "url": "https://hoshinoresorts.com/ja/hotels/iriomote/sp/brownsugar2026/",
       "date": "2026-12-05",
-      "date_end": "2027-01-23",
-      "area": "那霸",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": true,
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "event-ad28be7e",
-      "kind": "event",
-      "title": "2026年與那原燈飾",
-      "summary": "",
-      "source": "okinawastory",
-      "url": "https://www.yonabaru.okinawa/event/illumination2026/",
-      "date": "2026-12-05",
-      "date_end": "2027-01-09",
-      "area": "南部",
+      "date_end": "2026-12-28",
+      "area": "離島",
       "category": "活動",
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-25"
+      "first_seen": "2026-12-12"
     },
     {
       "id": "event-4b5354b4",
