@@ -79,6 +79,10 @@
   "checked": "2026-11-22",
   "image": "http://localhost:3000/og.png"
  },
+ "https://gray574307.studio.site/": {
+  "checked": "2026-12-13",
+  "image": "https://storage.googleapis.com/production-os-assets/assets/b373f9f4-38c2-4c06-a486-92bf2c494e1c"
+ },
  "https://groups.oist.jp/ja/culture/event/cycle-exhibition-2026": {
   "checked": "2026-11-22",
   "image": ""
@@ -191,6 +195,14 @@
   "checked": "2026-11-29",
   "image": ""
  },
+ "https://naha-palette.jp/gallery/event/5247": {
+  "checked": "2026-12-13",
+  "image": ""
+ },
+ "https://naha-palette.jp/gallery/event/5268": {
+  "checked": "2026-12-13",
+  "image": ""
+ },
  "https://naha-palette.jp/gallery/event/5325": {
   "checked": "2026-11-22",
   "image": ""
@@ -241,6 +253,10 @@
  },
  "https://okinawa-kougeinomori.jp/event/19453": {
   "checked": "2026-11-22",
+  "image": ""
+ },
+ "https://okinawa-kougeinomori.jp/event/19493": {
+  "checked": "2026-12-13",
   "image": ""
  },
  "https://okinawa-kougeinomori.jp/event/19555": {
@@ -545,6 +561,10 @@
  },
  "https://www.instagram.com/lia_marche__okinawa?cplk=OWMyd3VyMHZ1aTFr&utm_source=qr": {
   "checked": "2026-11-22",
+  "image": ""
+ },
+ "https://www.instagram.com/okinawamarkt?xtok=MXhmcXd6ZXBmYnN6Ng==": {
+  "checked": "2026-12-13",
   "image": ""
  },
  "https://www.instagram.com/okinawasobagp/": {
