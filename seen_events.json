@@ -724,6 +724,7 @@
     "https://prtimes.jp/main/html/rd/p/000000002.000194417.html",
     "https://prtimes.jp/main/html/rd/p/000000003.000188953.html",
     "https://prtimes.jp/main/html/rd/p/000000003.000193918.html",
+    "https://prtimes.jp/main/html/rd/p/000000005.000188953.html",
     "https://prtimes.jp/main/html/rd/p/000000006.000100616.html",
     "https://prtimes.jp/main/html/rd/p/000000007.000193459.html",
     "https://prtimes.jp/main/html/rd/p/000000008.000182054.html",
@@ -764,9 +765,11 @@
     "https://prtimes.jp/main/html/rd/p/000000290.000090559.html",
     "https://prtimes.jp/main/html/rd/p/000000313.000044607.html",
     "https://prtimes.jp/main/html/rd/p/000000344.000046744.html",
+    "https://prtimes.jp/main/html/rd/p/000000376.000165726.html",
     "https://prtimes.jp/main/html/rd/p/000000397.000139789.html",
     "https://prtimes.jp/main/html/rd/p/000000400.000031330.html",
     "https://prtimes.jp/main/html/rd/p/000000412.000033909.html",
+    "https://prtimes.jp/main/html/rd/p/000000432.000134689.html",
     "https://prtimes.jp/main/html/rd/p/000000471.000049635.html",
     "https://prtimes.jp/main/html/rd/p/000000492.000010201.html",
     "https://prtimes.jp/main/html/rd/p/000000499.000030012.html",
@@ -776,9 +779,11 @@
     "https://prtimes.jp/main/html/rd/p/000000799.000031747.html",
     "https://prtimes.jp/main/html/rd/p/000000823.000021621.html",
     "https://prtimes.jp/main/html/rd/p/000001336.000155396.html",
+    "https://prtimes.jp/main/html/rd/p/000001367.000155396.html",
     "https://prtimes.jp/main/html/rd/p/000001400.000005110.html",
     "https://prtimes.jp/main/html/rd/p/000001429.000155396.html",
     "https://prtimes.jp/main/html/rd/p/000001546.000021580.html",
+    "https://prtimes.jp/main/html/rd/p/000001877.000018324.html",
     "https://prtimes.jp/main/html/rd/p/000002179.000016207.html",
     "https://prtimes.jp/main/html/rd/p/000002209.000016207.html",
     "https://prtimes.jp/main/html/rd/p/000004556.000011710.html",
@@ -810,6 +815,7 @@
     "https://visitokinawajapan.com/zh-hant/discover/events/remote-island-fair/",
     "https://visitokinawajapan.com/zh-hant/discover/events/ryukyu-kaiensai-fireworks/",
     "https://visitokinawajapan.com/zh-hant/discover/events/shurijo-castle-festival/",
+    "https://visitokinawajapan.com/zh-hant/discover/events/shurijo-castle-new-year-celebration/",
     "https://visitokinawajapan.com/zh-hant/discover/events/southeast-botanical-gardens-illumination/",
     "https://visitokinawajapan.com/zh-hant/discover/events/tomigusuku-festival/",
     "https://visitokinawajapan.com/zh-hant/discover/events/tsuboya-pottery-festival/",
@@ -1621,5 +1627,5 @@
     "prtimes",
     "visitokinawa"
   ],
-  "updated": "2026-12-14T10:33:46.171524"
+  "updated": "2026-12-15T16:31:14.652658"
 }

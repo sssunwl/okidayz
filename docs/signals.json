@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:09:40+09:00",
+  "generated_at": "2026-12-16T01:31:14+09:00",
   "items": [
     {
       "id": "today-1a455ede",
@@ -128,6 +128,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-03"
+    },
+    {
+      "id": "event-575c3a6a",
+      "kind": "event",
+      "title": "2月9日“肉類日”，石垣島烤肉倉庫將舉辦特別活動",
+      "summary": "【Nichro即將登陸日本第一個烤肉之鄉石垣市！ 】2月9日“肉類日”，石垣島烤肉倉庫將舉辦特別活動！",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000005.000188953.html",
+      "date": "2027-02-09",
+      "date_end": "2027-02-09",
+      "area": "離島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-16"
     },
     {
       "id": "event-4221a967",
@@ -1170,6 +1186,22 @@
       "first_seen": "2026-12-09"
     },
     {
+      "id": "event-09fb1cac",
+      "kind": "event",
+      "title": "首里城公園　新春之宴",
+      "summary": "享受從元旦開始在首里城宮殿廣場演出的傳統宮廷儀式。",
+      "source": "visitokinawa",
+      "url": "https://oki-park.jp/shurijo/events/detail/11583",
+      "date": "2027-01-01",
+      "date_end": "2027-01-03",
+      "area": "全島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "event-ec33a5b4",
       "kind": "event",
       "title": "海底公路第一日出",
@@ -1746,6 +1778,22 @@
       "first_seen": null
     },
     {
+      "id": "event-48198aa6",
+      "kind": "event",
+      "title": "沖繩雞烤雞肉串",
+      "summary": "【沖繩縣限定】甜甜濃鬱的濃鬱口感！ 12月22日（週二）起依序發售“沖繩雞烤雞肉串”",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000001367.000155396.html",
+      "date": "2026-12-22",
+      "date_end": "2026-12-22",
+      "area": "全島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "event-e5eb4ad7",
       "kind": "event",
       "title": "雲端中節",
@@ -2178,22 +2226,6 @@
       "first_seen": "2026-12-03"
     },
     {
-      "id": "event-53931f9a",
-      "kind": "event",
-      "title": "SHOGUN BURGER Kokusai Dori店",
-      "summary": "【僅限2天，前10人免費&全天所有漢堡半價】和牛漢堡專賣店“SHOGUN BURGER Kokusai Dori店”於12月19日星期六開業！",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000162.000087376.html",
-      "date": "2026-12-19",
-      "date_end": "2027-01-18",
-      "area": "全島",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-10"
-    },
-    {
       "id": "event-6aca824a",
       "kind": "event",
       "title": "26-27 Season_主場比賽資訊 26/12/19, 26/12/20 (神戶) |琉球金王",
@@ -2354,6 +2386,22 @@
       "first_seen": "2026-11-25"
     },
     {
+      "id": "event-e5d983a6",
+      "kind": "event",
+      "title": "12月18日開業！新成立的健身房 LAGUNA GARDEN 運動與放鬆|沖繩拉古納花園酒店",
+      "summary": "12月18日開業！新成立的健身房 LAGUNA GARDEN 運動與放鬆|沖繩拉古納花園酒店",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000376.000165726.html",
+      "date": "2026-12-18",
+      "date_end": "2027-01-17",
+      "area": "全島",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-16"
+    },
+    {
       "id": "event-1d80165e",
       "kind": "event",
       "title": "第27回浦添市中小學生美術展",
@@ -2370,7 +2418,7 @@
       "first_seen": "2026-12-09"
     },
     {
-      "id": "event-e1c44137",
+      "id": "event-ed74b54e",
       "kind": "event",
       "title": "「西原站Naka Marche」",
       "summary": "舉辦西原站中市場活動的目的是宣傳西原町的特產和旅遊業，引領未來的地區振興。\n單軌電車歌町站內也將舉辦特產、特產、香薰療法等的攤位和舞台活動，旅遊人物佐瓦林也將登場。\n無論您是在城內還是城外、上班通勤還是搭乘 Yui Rail 出行，我們都…",
@@ -2490,6 +2538,21 @@
       "area": "離島",
       "category": "天氣警報",
       "tourist_impact": "none",
+      "local_life": false,
+      "vibe": false
+    },
+    {
+      "id": "weather-da891da8",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週二多雲時晴、週三多雲時晴、週四有雨、週五有雨、週六有雨、週日有雨、週一有雨；氣溫約 17～26°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-12-15",
+      "date_end": null,
+      "area": "全島",
+      "category": "天氣",
+      "tourist_impact": "high",
       "local_life": false,
       "vibe": false
     },
@@ -2751,19 +2814,52 @@
       "first_seen": "2026-12-03"
     },
     {
-      "id": "weather-93a4a438",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週一多雲、週二多雲、週三多雲時晴、週四有雨、週五有雨、週六有雨、週日有雨；氣溫約 19～26°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-12-14",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
+      "id": "event-7493a512",
+      "kind": "event",
+      "title": "沖繩首家店[PARCELLE JEWELRY] POP UP SHOP在百貨商店Ryubo（沖繩縣那霸市）",
+      "summary": "沖繩首家店[PARCELLE JEWELRY] POP UP SHOP在百貨商店Ryubo（沖繩縣那霸市）舉辦",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000397.000139789.html",
+      "date": "2026-12-15",
+      "date_end": "2027-01-14",
+      "area": "那霸",
+      "category": "新開張",
+      "tourist_impact": "low",
       "local_life": false,
-      "vibe": false
+      "vibe": false,
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "event-de9541d8",
+      "kind": "event",
+      "title": "名護21世紀森林公園「明美台森林大樓」終於開放",
+      "summary": "名護21世紀森林公園「明美台森林大樓」終於開放",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000014.000101999.html",
+      "date": "2026-12-15",
+      "date_end": "2027-01-14",
+      "area": "北部",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-11"
+    },
+    {
+      "id": "event-2e093911",
+      "kind": "event",
+      "title": "Anytime Fitness 永旺七橋店（沖繩縣島尻郡） 2026 年 12 月 15 日星期二 <健身館每週 7 天、每天 24 小時營業>",
+      "summary": "[盛大開幕] Anytime Fitness 永旺七橋店（沖繩縣島尻郡） 2026 年 12 月 15 日星期二 <健身館每週 7 天、每天 24 小時營業>",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000432.000134689.html",
+      "date": "2026-12-15",
+      "date_end": "2027-01-14",
+      "area": "全島",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-16"
     },
     {
       "id": "news-a8edf145",
@@ -2991,22 +3087,6 @@
       "vibe": false
     },
     {
-      "id": "event-08e688da",
-      "kind": "event",
-      "title": "沖繩首家店[PARCELLE JEWELRY] POP UP SHOP在百貨商店Ryubo（沖繩縣那霸市）",
-      "summary": "沖繩首家店[PARCELLE JEWELRY] POP UP SHOP在百貨商店Ryubo（沖繩縣那霸市）舉辦",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000397.000139789.html",
-      "date": "2026-12-14",
-      "date_end": "2027-01-13",
-      "area": "那霸",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-11"
-    },
-    {
       "id": "event-96b43a21",
       "kind": "event",
       "title": "沖繩縣開店7週年紀念！ 《七件高級琉球泡盛殘波》將於12月14日（週一）起依序發售",
@@ -3016,38 +3096,6 @@
       "date": "2026-12-14",
       "date_end": "2027-01-13",
       "area": "全島",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-11"
-    },
-    {
-      "id": "event-27d95109",
-      "kind": "event",
-      "title": "早上 7 點開始可使用的共享辦公空間兼學習室「Ii Office Naha Furushima by CLASS.K」從古島站步行 1 分鐘開業",
-      "summary": "早上 7 點開始可使用的共享辦公空間兼學習室「Ii Office Naha Furushima by CLASS.K」從古島站步行 1 分鐘開業",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000344.000046744.html",
-      "date": "2026-12-14",
-      "date_end": "2027-01-13",
-      "area": "那霸",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-11"
-    },
-    {
-      "id": "event-a08a4160",
-      "kind": "event",
-      "title": "名護21世紀森林公園「明美台森林大樓」終於開放",
-      "summary": "名護21世紀森林公園「明美台森林大樓」終於開放",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000014.000101999.html",
-      "date": "2026-12-14",
-      "date_end": "2027-01-13",
-      "area": "北部",
       "category": "新開張",
       "tourist_impact": "low",
       "local_life": false,
@@ -3649,11 +3697,11 @@
       "first_seen": "2026-12-03"
     },
     {
-      "id": "event-74cf908f",
+      "id": "event-39b84d8b",
       "kind": "event",
       "title": "攝影展之內/之外攝影表達的極限與超越",
-      "summary": "期間\n12/8 星期二 12/20 星期日\n十二月/四月關閉\n\n時間\n最後一天上午 10 點至晚上 7 點至下午 5 點\n\n場地\n展覽室\n\n入場費\n免費\n\n展覽內容\n照片",
-      "source": "okinawastory",
+      "summary": "時期\n12/8 星期二 12/20 星期日\n12/14 月關閉\n\n時間\n最後一天上午 10 點至晚上 7 點至下午 5 點\n\n場地\n展覽室\n\n入場費\n免費\n\n展覽內容\n照片",
+      "source": "okimeguri",
       "url": "https://naha-palette.jp/gallery/event/5263",
       "date": "2026-12-08",
       "date_end": "2026-12-20",
@@ -3662,7 +3710,7 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-16"
     },
     {
       "id": "event-4a7edad7",
