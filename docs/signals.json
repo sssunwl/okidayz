@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:40:40+09:00",
+  "generated_at": "2026-12-17T12:06:22+09:00",
   "items": [
     {
       "id": "today-1a455ede",
@@ -1124,7 +1124,7 @@
     {
       "id": "event-03f8fefc",
       "kind": "event",
-      "title": "第22回琉球競馬ンマハラシー",
+      "title": "第22屆琉球賽馬恩瑪原海",
       "summary": "日期\n2027 年 1 月 16 日至 17 日，星期六和星期日\n活動詳情將不時更新。\n\n這次，琉球賽馬比賽將首次舉辦為期兩天的比賽。\n第一天，有可以親眼目睹、觸摸、了解沖繩本土牲畜的體驗活動。騎馬體驗、挑戰本土牲畜能力的節目、聊天會等內…",
       "source": "okinawastory",
       "url": "https://www.okzm.jp/event/5507/",
@@ -1186,22 +1186,6 @@
       "first_seen": null
     },
     {
-      "id": "event-750d5b74",
-      "kind": "event",
-      "title": "2027エナジックオープンU-22",
-      "summary": "成為專業人士的道路從這裡開始\n對 Enagic Open U-22 的思考\nEnagic Open U-22前青少年公開賽是在沖繩縣名護市Enagic Sedaka鄉村俱樂部舉行的業餘高爾夫球手錦標賽，旨在培養年輕球員。主辦單位Enagi…",
-      "source": "okinawastory",
-      "url": "https://www.enagic-junioropen.com/",
-      "date": "2027-01-16",
-      "date_end": "2027-01-17",
-      "area": "北部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-16"
-    },
-    {
       "id": "event-22e1799d",
       "kind": "event",
       "title": "2027 沖繩賞鯨活動行程",
@@ -1216,6 +1200,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-03"
+    },
+    {
+      "id": "event-750d5b74",
+      "kind": "event",
+      "title": "2027 Enagic 公開賽 U-22",
+      "summary": "成為專業人士的道路從這裡開始\n對 Enagic Open U-22 的思考\nEnagic Open U-22前青少年公開賽是在沖繩縣名護市Enagic Sedaka鄉村俱樂部舉行的業餘高爾夫球手錦標賽，旨在培養年輕球員。主辦單位Enagi…",
+      "source": "okinawastory",
+      "url": "https://www.enagic-junioropen.com/",
+      "date": "2027-01-16",
+      "date_end": "2027-01-17",
+      "area": "北部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-16"
     },
     {
       "id": "event-c53fa83e",
@@ -2594,22 +2594,6 @@
       "first_seen": "2026-12-10"
     },
     {
-      "id": "event-68dbe9eb",
-      "kind": "event",
-      "title": "久米島早市",
-      "summary": "",
-      "source": "okinawastory",
-      "url": "https://kumejima-dmo.or.jp/asaichi/",
-      "date": "2026-12-20",
-      "date_end": "2027-02-21",
-      "area": "離島",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": true,
-      "vibe": false,
-      "first_seen": "2026-12-03"
-    },
-    {
       "id": "event-1a4fae55",
       "kind": "event",
       "title": "2026年水麥跑公告 12/20",
@@ -2656,6 +2640,22 @@
       "local_life": true,
       "vibe": false,
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "event-659fbf39",
+      "kind": "event",
+      "title": "12月20日日くめじま朝市が開催されます",
+      "summary": "久米島新的周日讓你想早點起床\n從新鮮出爐的麵包香氣到新鮮採摘的島上蔬菜，再到令人興奮的體驗攤位，充滿了島上所有魅力的女島早市終於開始了。\n您可以以任何您想要的方式享受它，例如享用美味的早餐，玩摩勒庫和工藝品，或享受按摩放鬆。何不邀請您的家…",
+      "source": "okimeguri",
+      "url": "https://shimagurashi.net/howtoijyus/20261220_kumejimaasaichi/",
+      "date": "2026-12-20",
+      "date_end": "2026-12-20",
+      "area": "離島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": false,
+      "first_seen": "2026-12-17"
     },
     {
       "id": "event-0ebcb980",
@@ -3154,20 +3154,19 @@
       "first_seen": "2026-11-25"
     },
     {
-      "id": "event-e5d983a6",
-      "kind": "event",
-      "title": "12月18日開業！新成立的健身房 LAGUNA GARDEN 運動與放鬆|沖繩拉古納花園酒店",
-      "summary": "12月18日開業！新成立的健身房 LAGUNA GARDEN 運動與放鬆|沖繩拉古納花園酒店",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000376.000165726.html",
-      "date": "2026-12-18",
-      "date_end": "2027-01-17",
+      "id": "weather-7fcdcb50",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週四晴時多雲、週五有雨、週六有雨、週日有雨、週一有雨、週二多雲、週三多雲時晴；氣溫約 16～26°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-12-17",
+      "date_end": null,
       "area": "全島",
-      "category": "新開張",
-      "tourist_impact": "low",
+      "category": "天氣",
+      "tourist_impact": "high",
       "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-16"
+      "vibe": false
     },
     {
       "id": "news-12a93be2",
@@ -3483,21 +3482,6 @@
       "area": "離島",
       "category": "天氣警報",
       "tourist_impact": "none",
-      "local_life": false,
-      "vibe": false
-    },
-    {
-      "id": "weather-d169f980",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週三多雲時晴、週四多雲、週五有雨、週六有雨、週日有雨、週一有雨、週二多雲；氣溫約 16～26°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-12-16",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
       "local_life": false,
       "vibe": false
     },
@@ -3999,22 +3983,6 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-03"
-    },
-    {
-      "id": "event-2e093911",
-      "kind": "event",
-      "title": "Anytime Fitness 永旺七橋店（沖繩縣島尻郡） 2026 年 12 月 15 日星期二 <健身館每週 7 天、每天 24 小時營業>",
-      "summary": "[盛大開幕] Anytime Fitness 永旺七橋店（沖繩縣島尻郡） 2026 年 12 月 15 日星期二 <健身館每週 7 天、每天 24 小時營業>",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000432.000134689.html",
-      "date": "2026-12-15",
-      "date_end": "2027-01-14",
-      "area": "全島",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-16"
     },
     {
       "id": "news-a8edf145",
@@ -4641,6 +4609,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-03"
+    },
+    {
+      "id": "event-ac41021e",
+      "kind": "event",
+      "title": "沖繩第3家店開幕！ 「永旺七橋店」將於2026年12月8日星期二開業",
+      "summary": "[Shabuha]沖繩第3家店開幕！ 「永旺七橋店」將於2026年12月8日星期二開業",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000826.000017486.html",
+      "date": "2026-12-08",
+      "date_end": "2027-01-07",
+      "area": "全島",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-17"
     },
     {
       "id": "event-39b84d8b",
