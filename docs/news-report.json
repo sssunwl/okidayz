@@ -1,6 +1,11 @@
 {
-  "generated": "2026-12-17 11:39",
+  "generated": "2026-12-18 10:38",
   "fetched": 19,
-  "summarized": 19,
-  "skipped": []
+  "summarized": 18,
+  "skipped": [
+    {
+      "item": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+      "reason": "RSS 抓取失敗（403 Client Error: Forbidden for url: https://www3.nhk.or.jp/rss/news/cat0.xml）"
+    }
+  ]
 }
