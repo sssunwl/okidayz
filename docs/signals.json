@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:39:30+09:00",
+  "generated_at": "2026-12-18T11:00:22+09:00",
   "items": [
     {
       "id": "event-77188111",
@@ -171,22 +171,6 @@
       "date": "2027-02-11",
       "date_end": "2027-02-11",
       "area": "南部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "event-575c3a6a",
-      "kind": "event",
-      "title": "2月9日“肉類日”，石垣島烤肉倉庫將舉辦特別活動",
-      "summary": "【Nichro即將登陸日本第一個烤肉之鄉石垣市！ 】2月9日“肉類日”，石垣島烤肉倉庫將舉辦特別活動！",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000005.000188953.html",
-      "date": "2027-02-09",
-      "date_end": "2027-02-09",
-      "area": "離島",
       "category": "活動",
       "tourist_impact": "low",
       "local_life": false,
@@ -1232,6 +1216,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "event-a63a8aa7",
+      "kind": "event",
+      "title": "沖縄黒糖オブ・ザ・イヤー2年連続No.1!(※) 「バターのいとこ 波照間黒糖味」2027年1月15日(金)期間限定発売開始",
+      "summary": "連續兩年沖繩年度黑糖第一名！ (*)「奶油的表哥波照間黑糖口味」將於2027年1月15日星期五限時發售",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000106.000086049.html",
+      "date": "2027-01-15",
+      "date_end": "2027-01-15",
+      "area": "離島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-18"
     },
     {
       "id": "event-c53fa83e",
@@ -2402,22 +2402,6 @@
       "first_seen": null
     },
     {
-      "id": "event-48198aa6",
-      "kind": "event",
-      "title": "沖繩雞烤雞肉串",
-      "summary": "【沖繩縣限定】甜甜濃鬱的濃鬱口感！ 12月22日（週二）起依序發售“沖繩雞烤雞肉串”",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000001367.000155396.html",
-      "date": "2026-12-22",
-      "date_end": "2026-12-22",
-      "area": "全島",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-16"
-    },
-    {
       "id": "event-31a14fa7",
       "kind": "event",
       "title": "台灣酒泉溫泉沖繩古座泉",
@@ -2610,6 +2594,22 @@
       "first_seen": "2026-12-10"
     },
     {
+      "id": "event-68dbe9eb",
+      "kind": "event",
+      "title": "久米島早市",
+      "summary": "久米岛新的周日让你想早点起床\n從新鮮出爐的麵包香氣到新鮮採摘的島上蔬菜，再到令人興奮的體驗攤位，充滿了島上所有魅力的女島早市終於開始了。\n您可以以任何您想要的方式享受它，例如享用美味的早餐、玩摩勒庫和工藝品、或享受按摩放鬆身心。何不邀請您…",
+      "source": "okinawastory",
+      "url": "https://kumejima-dmo.or.jp/asaichi/",
+      "date": "2026-12-20",
+      "date_end": "2027-02-21",
+      "area": "離島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": false,
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "event-1a4fae55",
       "kind": "event",
       "title": "2026年水麥跑公告 12/20",
@@ -2656,22 +2656,6 @@
       "local_life": true,
       "vibe": false,
       "first_seen": "2026-12-16"
-    },
-    {
-      "id": "event-659fbf39",
-      "kind": "event",
-      "title": "12月20日日くめじま朝市が開催されます",
-      "summary": "久米島新的周日讓你想早點起床\n從新鮮出爐的麵包香氣到新鮮採摘的島上蔬菜，再到令人興奮的體驗攤位，充滿了島上所有魅力的女島早市終於開始了。\n您可以以任何您想要的方式享受它，例如享用美味的早餐，玩摩勒庫和工藝品，或享受按摩放鬆。何不邀請您的家…",
-      "source": "okimeguri",
-      "url": "https://shimagurashi.net/howtoijyus/20261220_kumejimaasaichi/",
-      "date": "2026-12-20",
-      "date_end": "2026-12-20",
-      "area": "離島",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": true,
-      "vibe": false,
-      "first_seen": "2026-12-17"
     },
     {
       "id": "event-0ebcb980",
@@ -3074,6 +3058,21 @@
       "first_seen": "2026-11-30"
     },
     {
+      "id": "weather-3fe5bf37",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週五有雨、週六有雨、週日有雨、週一多雲、週二多雲、週三有雨、週四多雲時晴；氣溫約 16～26°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-12-18",
+      "date_end": null,
+      "area": "全島",
+      "category": "天氣",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false
+    },
+    {
       "id": "news-ef088d2f",
       "kind": "news",
       "title": "防衛省擬用奄美石材建設邊野古護岸",
@@ -3440,21 +3439,6 @@
       "vibe": false
     },
     {
-      "id": "weather-7fcdcb50",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週四晴時多雲、週五有雨、週六有雨、週日有雨、週一有雨、週二多雲、週三多雲時晴；氣溫約 16～26°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-12-17",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
-      "local_life": false,
-      "vibe": false
-    },
-    {
       "id": "news-12a93be2",
       "kind": "news",
       "title": "那霸繁華街附近美兵疑闖入民宅陽台",
@@ -3680,6 +3664,22 @@
       "vibe": false
     },
     {
+      "id": "event-cd92f9bd",
+      "kind": "event",
+      "title": "西原站Naka Marche",
+      "summary": "舉辦西原站中市場活動的目的是宣傳西原町的特產和旅遊業，引領未來的地區振興。\n單軌電車歌町站內也將舉辦特產、特產、香薰療法等的攤位和舞台活動，旅遊人物佐瓦林也將登場。\n無論您是在城內還是城外、上班通勤還是搭乘 Yui Rail 出行，我們都…",
+      "source": "okimeguri",
+      "url": "https://www.town.nishihara.okinawa.jp/soshiki/12/16979.html",
+      "date": "2026-12-17",
+      "date_end": "2026-12-18",
+      "area": "那霸",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": true,
+      "vibe": false,
+      "first_seen": "2026-12-18"
+    },
+    {
       "id": "event-1d80165e",
       "kind": "event",
       "title": "第27回浦添市中小學生美術展",
@@ -3694,22 +3694,6 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-09"
-    },
-    {
-      "id": "event-ed74b54e",
-      "kind": "event",
-      "title": "「西原站Naka Marche」",
-      "summary": "舉辦西原站中市場活動的目的是宣傳西原町的特產和旅遊業，引領未來的地區振興。\n單軌電車歌町站內也將舉辦特產、特產、香薰療法等的攤位和舞台活動，旅遊人物佐瓦林也將登場。\n無論您是在城內還是城外、上班通勤還是搭乘 Yui Rail 出行，我們都…",
-      "source": "okinawastory",
-      "url": "https://www.town.nishihara.okinawa.jp/soshiki/12/16979.html",
-      "date": "2026-12-17",
-      "date_end": "2026-12-18",
-      "area": "那霸",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": true,
-      "vibe": false,
-      "first_seen": "2026-12-03"
     },
     {
       "id": "news-9f7df265",
@@ -4580,27 +4564,11 @@
       "first_seen": "2026-12-03"
     },
     {
-      "id": "event-fa0a15f6",
+      "id": "event-39a55f89",
       "kind": "event",
-      "title": "在“烹飪”中品嚐時令草莓的“草莓節”",
-      "summary": "",
-      "source": "okinawastory",
-      "url": "https://www.okinawa.oriental-hotels.com/restaurant/menu/290/",
-      "date": "2026-12-11",
-      "date_end": "2027-03-11",
-      "area": "北部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-26"
-    },
-    {
-      "id": "event-8d5e13f8",
-      "kind": "event",
-      "title": "中城村「島胡蘿蔔」活動舉辦中",
-      "summary": "12月12日是中城村島胡蘿蔔日\n\n從12月開始進入旺季的海島胡蘿蔔產地中城村，將會舉辦各種與海島胡蘿蔔相關的活動。\n島胡蘿蔔日儀式\n一個有趣的活動，讓您了解島上胡蘿蔔的魅力\n日期和時間 12 月 11 日星期五 10:00\n地點 中城村公…",
-      "source": "okinawastory",
+      "title": "中城村島胡蘿蔔活動",
+      "summary": "12月12日是中城村島胡蘿蔔日\n\n從12月開始進入旺季的海島胡蘿蔔產地中城村，將會舉辦各種與海島胡蘿蔔相關的活動。\n島胡蘿蔔日儀式\n了解島上胡蘿蔔魅力的有趣活動\n日期：2020年12月11日星期五 10:00\n地點 中城村公所停車場東口…",
+      "source": "okimeguri",
       "url": "https://kuwachii-okinawa.com/event/15772/",
       "date": "2026-12-11",
       "date_end": "2026-12-31",
@@ -4609,7 +4577,7 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-18"
     },
     {
       "id": "event-ac41021e",
