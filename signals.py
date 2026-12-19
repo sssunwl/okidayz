@@ -238,6 +238,19 @@ def event_photos(items):
     return out
 
 
+TIME_RE = re.compile(r"(\d{1,2})[:：](\d{2})\s*(?:[〜～~\-－–—]|から)?\s*(?:(\d{1,2})[:：](\d{2}))?")
+
+
+def event_time(item):
+    # 描述入面第一個時間(或時段);寫到 17:0017:30 冇波浪號都認得
+    for key in ("description_ja", "description"):
+        m = TIME_RE.search(text(item.get(key)))
+        if m and int(m.group(1)) < 30:
+            start = "{}:{}".format(int(m.group(1)), m.group(2))
+            return start + ("–{}:{}".format(int(m.group(3)), m.group(4)) if m.group(3) else "")
+    return ""
+
+
 def event_signals(items, today=None):
     today = today or datetime.now(JST).date()
     photos = event_photos(items)
@@ -296,6 +309,16 @@ def event_signals(items, today=None):
         if kind == "event" and id(item) in photos:
             image, credit, credit_url = photos[id(item)]
             results[-1].update(image=image, image_credit=credit, image_credit_url=credit_url)
+        if kind == "event":
+            # 輪播活動頁要地點/時間/費用;原文名俾人對返現場招牌
+            extra = {
+                "name_ja": text(item.get("name")) if text(item.get("name")) != title else "",
+                "location": text(item.get("location")),
+                "location_ja": text(item.get("location_ja")),
+                "price": text(item.get("price")),
+                "time": event_time(item),
+            }
+            results[-1].update({k: v for k, v in extra.items() if v})
     return results
 
 
