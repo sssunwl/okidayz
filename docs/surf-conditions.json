@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 05:59",
+  "updated": "2026-12-20 08:49",
   "source": "日本氣象廳（沖縄気象台）",
   "forecast_url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
   "warning_url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=471000",
@@ -48,13 +48,6 @@
         }
       ],
       "warnings": [
-        {
-          "code": "03",
-          "name": "大雨警報",
-          "level": "warning",
-          "marine": false,
-          "status": "持續"
-        },
         {
           "code": "14",
           "name": "雷注意報",
@@ -128,8 +121,8 @@
           ]
         }
       ],
-      "verdict": "avoid",
-      "verdict_label": "警報發布中",
+      "verdict": "caution",
+      "verdict_label": "注意報發布中",
       "verdict_reason": "氣象廳今天預報　風：北風，非常強後轉強／浪：5 公尺，伴有湧浪"
     },
     {
@@ -193,20 +186,6 @@
           "name": "波浪注意報",
           "level": "advisory",
           "marine": true,
-          "status": "持續"
-        },
-        {
-          "code": "10",
-          "name": "大雨注意報",
-          "level": "advisory",
-          "marine": false,
-          "status": "持續"
-        },
-        {
-          "code": "29",
-          "name": "土石災害相關資訊",
-          "level": "advisory",
-          "marine": false,
           "status": "持續"
         }
       ],
