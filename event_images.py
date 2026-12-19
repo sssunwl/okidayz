@@ -19,6 +19,9 @@ from bs4 import BeautifulSoup
 from event_sources import HEADERS, _safe_url
 
 CACHE_FILE = "docs/event-images.json"
+# 來源直接給的候選圖(おきめぐり EventImages)試過能不能開:{圖網址: {"ok": bool, "checked": 日期}}
+CHECK_FILE = "docs/image-checks.json"
+RECHECK_FAILED_DAYS = 14
 JST = timezone(timedelta(hours=9))
 RECHECK_DAYS = 30
 # Instagram／Facebook 的圖網址帶簽章、幾天後就失效，不收
@@ -80,6 +83,60 @@ def refresh_official_images(events, limit=60):
         json.dump(cache, f, ensure_ascii=False, indent=1, sort_keys=True)
     print(f"🖼️ 官網預覽圖：查 {min(len(todo), limit)} 個官網，找到 {found} 張（待查 {max(0, len(todo) - limit)}）")
     return cache
+
+
+def _load(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def image_ok(url):
+    """真的開得到、而且是圖片才算(很多 S3 圖 403,HEAD 有些站不接受,所以用 GET stream)。"""
+    try:
+        with requests.get(url, headers=HEADERS, timeout=10, stream=True) as res:
+            return res.status_code == 200 and res.headers.get("content-type", "").startswith("image/")
+    except Exception:
+        return False
+
+
+def resolve_candidate_images(events, limit=400):
+    """把 event["image_candidates"] 換成第一張開得到的圖,放進 event["image"]。
+    結果快取在 CHECK_FILE:開得到的 RECHECK_DAYS 天、開不到的 RECHECK_FAILED_DAYS 天內不重試。"""
+    checks = _load(CHECK_FILE)
+    today = datetime.now(JST).date()
+    tried = found = 0
+    for event in events:
+        candidates = event.pop("image_candidates", None) or []
+        if _safe_url(event.get("image")):
+            continue
+        for url in candidates:
+            if any(w in url.lower() for w in SKIP_WORDS + SKIP_HOSTS):
+                continue
+            hit = checks.get(url) or {}
+            fresh = False
+            try:
+                age = (today - datetime.strptime(hit.get("checked", ""), "%Y-%m-%d").date()).days
+                fresh = age < (RECHECK_DAYS if hit.get("ok") else RECHECK_FAILED_DAYS)
+            except ValueError:
+                pass
+            if not fresh:
+                if tried >= limit:
+                    continue
+                tried += 1
+                hit = {"ok": image_ok(url), "checked": today.isoformat()}
+                checks[url] = hit
+            if hit.get("ok"):
+                event["image"] = url
+                found += 1
+                break
+    os.makedirs(os.path.dirname(CHECK_FILE), exist_ok=True)
+    with open(CHECK_FILE, "w", encoding="utf-8") as f:
+        json.dump(checks, f, ensure_ascii=False, indent=1, sort_keys=True)
+    print(f"🖼️ 來源候選圖：新試 {tried} 張，{found} 個活動用上來源附圖")
+    return found
 
 
 if __name__ == "__main__":

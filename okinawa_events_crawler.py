@@ -8,7 +8,7 @@ import time
 
 import jma
 from build import build_site
-from event_images import refresh_official_images
+from event_images import refresh_official_images, resolve_candidate_images
 from event_sources import (
     WINDOW_DAYS, get_okimeguri_events, get_jalan_events, get_goyah_events, dedupe_across_sources,
     get_civic_events, get_prtimes_events,
@@ -752,6 +752,7 @@ def main():
     # merge() 會依日期排序;去重時要讓舊來源(已有中文與詳情)排前面
     source_rank = {s: i for i, s in enumerate(["visitokinawa", "okinawastory", "okimeguri", "jalan", "goyah", "pref", "naha", "prtimes"])}
     raw_scraped.sort(key=lambda e: source_rank.get(e["source"], 99))
+    resolve_candidate_images(raw_scraped)  # おきめぐり附圖:試過開得到才用(去重前做,圖才能補給同一活動的其他來源)
     scraped = dedupe_across_sources(raw_scraped)
     scraped.sort(key=lambda e: e["date_start"])
     all_urls = {e["url"] for e in raw_scraped if e.get("url")}

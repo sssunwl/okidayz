@@ -12,6 +12,7 @@ import html
 import re
 import time
 import unicodedata
+from urllib.parse import quote
 from datetime import datetime, timedelta
 
 import requests
@@ -63,6 +64,19 @@ def _plain(text):
 
 OKIMEGURI_API = "https://backend.okimeguri.com/v1/prediction-calendar/schedules"
 OKIMEGURI_CATEGORIES = (1, 2)  # 1=イベントスケジュール 2=大型イベント早見表(3=MICE 不要)
+
+
+def _okimeguri_images(row):
+    """API 的 EventImages:主辦方上傳的活動圖。約四成連不上(403/404),
+    所以只當候選,由 event_images.resolve_candidate_images() 試過能開才用。"""
+    images = row.get("EventImages") or []
+    images = sorted(images, key=lambda im: (im or {}).get("order") or 0)
+    out = []
+    for im in images:
+        url = _safe_url((im or {}).get("image"))
+        if url:
+            out.append(quote(url, safe=":/?=&%"))
+    return out[:3]
 
 
 def get_okimeguri_events(now=None):
@@ -121,6 +135,7 @@ def get_okimeguri_events(now=None):
             official_url=_safe_url(row.get("official_url")),
             description=_plain(row.get("introductory_text"))[:200],
             category="大型活動" if row["_big"] else "",
+            image_candidates=_okimeguri_images(row),
         ))
     print(f"✅ okimeguri: {len(events)} 筆")
     return events
