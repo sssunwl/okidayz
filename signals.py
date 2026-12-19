@@ -217,8 +217,30 @@ def event_flags(item, title):
     return local_life, vibe, impact
 
 
+def event_photos(items):
+    """活動照片給 Sona 輪播用:跟網站同一套補圖(來源附圖>官網預覽圖>地點照片),插畫不算。
+    回傳 {id(item): (image, credit, credit_url)}。"""
+    try:
+        from build import fill_event_images, load_places
+        copies = [dict(item) for item in items if isinstance(item, dict)]
+        fill_event_images(copies, load_places())
+    except Exception as error:  # 補圖失敗不影響 signals
+        print(f"⚠️ 活動照片補不到:{error}")
+        return {}
+    out = {}
+    for original, copy in zip([i for i in items if isinstance(i, dict)], copies):
+        image = text(copy.get("image"))
+        if image.startswith("https://"):
+            credit = text(copy.get("image_credit"))
+            if not credit and original.get("url"):
+                credit = "圖：" + re.sub(r"^https?://(www\.)?", "", text(original.get("official_url") or original.get("url"))).split("/")[0]
+            out[id(original)] = (image, credit, text(copy.get("image_credit_url")) or text(original.get("official_url")))
+    return out
+
+
 def event_signals(items, today=None):
     today = today or datetime.now(JST).date()
+    photos = event_photos(items)
     last_day = today + timedelta(days=WINDOW_DAYS)
     results = []
 
@@ -271,6 +293,9 @@ def event_signals(items, today=None):
             "vibe": vibe,
             "first_seen": text(item.get("first_seen")) or None,
         })
+        if kind == "event" and id(item) in photos:
+            image, credit, credit_url = photos[id(item)]
+            results[-1].update(image=image, image_credit=credit, image_credit_url=credit_url)
     return results
 
 
