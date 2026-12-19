@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:19:02+09:00",
+  "generated_at": "2026-12-20T05:30:59+09:00",
   "items": [
     {
       "id": "event-77188111",
@@ -1212,8 +1212,7 @@
       "image_credit_url": "https://okinawanheroes.com/event/20270117_waido/",
       "name_ja": "闘牛大好きまつり闘牛戦士ワイドーショー",
       "location": "宇流麻市石川會館 / 宇流麻市",
-      "location_ja": "うるま市石川会館 ・ うるま市",
-      "time": "0:00–0:33"
+      "location_ja": "うるま市石川会館 ・ うるま市"
     },
     {
       "id": "event-875ecd5f",
@@ -2923,7 +2922,7 @@
       "name_ja": "みやとり御嶽 結いあかり 竹灯籠の灯りがつなぐ、地域の絆",
       "location": "宮鳥御嶽　駐車場 ・ 石垣島",
       "price": "免費",
-      "time": "6:00"
+      "time": "18:00–21:00"
     },
     {
       "id": "event-db252920",
@@ -5558,8 +5557,7 @@
       "name_ja": "かりゆしサンタが海から登場アイランドクリスマス",
       "location": "RISONARE 小濱島/小濱島",
       "location_ja": "リゾナーレ小浜島 ・ 小浜島",
-      "price": "免費",
-      "time": "17:00–17:30"
+      "price": "免費"
     },
     {
       "id": "event-f64f1d4d",
