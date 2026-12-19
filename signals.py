@@ -238,16 +238,18 @@ def event_photos(items):
     return out
 
 
-TIME_RE = re.compile(r"(\d{1,2})[:：](\d{2})\s*(?:[〜～~\-－–—]|から)?\s*(?:(\d{1,2})[:：](\d{2}))?")
+TIME_RE = re.compile(r"(?<![\d:：])(午前|午後)?(\d{1,2})[:：](\d{2})\s*(?:[〜～~\-－–—]|から)?\s*(?:(午前|午後)?(\d{1,2})[:：](\d{2}))?")
 
 
 def event_time(item):
     # 描述入面第一個時間(或時段);寫到 17:0017:30 冇波浪號都認得
     for key in ("description_ja", "description"):
         m = TIME_RE.search(text(item.get(key)))
-        if m and int(m.group(1)) < 30:
-            start = "{}:{}".format(int(m.group(1)), m.group(2))
-            return start + ("–{}:{}".format(int(m.group(3)), m.group(4)) if m.group(3) else "")
+        if m and 0 < int(m.group(2)) < 30:
+            def hour(ampm, h):
+                return int(h) + 12 if ampm == "午後" and int(h) < 12 else int(h)
+            start = "{}:{}".format(hour(m.group(1), m.group(2)), m.group(3))
+            return start + ("–{}:{}".format(hour(m.group(4) or m.group(1), m.group(5)), m.group(6)) if m.group(5) else "")
     return ""
 
 
