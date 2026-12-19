@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:52:54+09:00",
+  "generated_at": "2026-12-20T05:19:02+09:00",
   "items": [
     {
       "id": "event-77188111",
@@ -15,7 +15,9 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "name_ja": "2027年春季キャンプ日程について　那覇キャンプ　読売ジャイアンツ",
+      "location": "奧野山綜合運動場「沖繩蜂窩體育場那霸」等・沖繩縣那霸市奧野山町52"
     },
     {
       "id": "today-1a455ede",
@@ -50,7 +52,11 @@
       "first_seen": null,
       "image": "https://www.vill.nakagusuku.okinawa.jp/image/ogp.png",
       "image_credit": "圖：vill.nakagusuku.okinawa.jp 官網",
-      "image_credit_url": "https://www.vill.nakagusuku.okinawa.jp/kosodate/sports/1793592514/"
+      "image_credit_url": "https://www.vill.nakagusuku.okinawa.jp/kosodate/sports/1793592514/",
+      "name_ja": "第54回ごさまるトリムマラソン",
+      "location": "護佐丸田徑場/中城村",
+      "location_ja": "ごさまる陸上競技場 ・ 中城村",
+      "price": "有料"
     },
     {
       "id": "event-dabd2035",
@@ -66,7 +72,12 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "name_ja": "2月13日・14日 沖縄芝居公演 史劇大新城忠勇伝(おきなわしばいこうえん しげきうふあらぐしくちゅうゆうでん)2027/02/14 (日)",
+      "location": "國立劇場沖繩大劇場 / 浦添市",
+      "location_ja": "国立劇場おきなわ　大劇場 ・ 浦添市",
+      "price": "有料",
+      "time": "14:00"
     },
     {
       "id": "event-b06ddb6c",
@@ -85,7 +96,9 @@
       "first_seen": null,
       "image": "https://miyakojima-ekiden.com/assets/img/common/ogp_image.jpg?=20261122",
       "image_credit": "圖：miyakojima-ekiden.com 官網",
-      "image_credit_url": "https://miyakojima-ekiden.com/guideline/"
+      "image_credit_url": "https://miyakojima-ekiden.com/guideline/",
+      "name_ja": "宮古島大学駅伝 ワイドー・ズミ2027",
+      "location": "宮古島市陸上競技場 ・ 宮古島"
     },
     {
       "id": "event-6b6856d3",
@@ -104,7 +117,10 @@
       "first_seen": null,
       "image": "https://www.town.taketomi.lg.jp/userfiles/images/yamaneko/2026/poster.jpg",
       "image_credit": "圖：town.taketomi.lg.jp",
-      "image_credit_url": "https://www.town.taketomi.lg.jp/yamanekomarathon/"
+      "image_credit_url": "https://www.town.taketomi.lg.jp/yamanekomarathon/",
+      "name_ja": "第32回竹富町やまねこマラソン大会",
+      "location": "竹富町立上原小学校 ・ 西表島",
+      "price": "有料"
     },
     {
       "id": "event-8d3e342a",
@@ -123,7 +139,10 @@
       "first_seen": "2026-12-10",
       "image": "https://www.city.urasoe.lg.jp/doc/2026052900097/file_contents/hyoshi.png",
       "image_credit": "圖：city.urasoe.lg.jp",
-      "image_credit_url": "https://www.city.urasoe.lg.jp/doc/2026052900097/"
+      "image_credit_url": "https://www.city.urasoe.lg.jp/doc/2026052900097/",
+      "name_ja": "随時更新第24回てだこウォーク 公式ホームページ",
+      "location": "浦添文化公園內的手田子廣場/浦添市",
+      "location_ja": "浦添カルチャーパーク内　てだこ広場 ・ 浦添市"
     },
     {
       "id": "event-3aeedf09",
@@ -139,7 +158,12 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "name_ja": "2月13日・14日 沖縄芝居公演 史劇大新城忠勇伝(おきなわしばいこうえん しげきうふあらぐしくちゅうゆうでん)2027/02/13 (土)",
+      "location": "國立劇場沖繩大劇場 / 浦添市",
+      "location_ja": "国立劇場おきなわ　大劇場 ・ 浦添市",
+      "price": "有料",
+      "time": "14:00"
     },
     {
       "id": "event-a980b45c",
@@ -158,7 +182,10 @@
       "first_seen": "2026-12-16",
       "image": "https://image.jimcdn.com/app/cms/image/transf/dimension=960x10000:format=png/path/s0791e270691b930c/image/i73bdf4fd28207190/version/1749699665/image.png",
       "image_credit": "圖：nakagusukukk.com",
-      "image_credit_url": "https://www.nakagusukukk.com/new/nw/"
+      "image_credit_url": "https://www.nakagusukukk.com/new/nw/",
+      "name_ja": "世界遺産ナイトウォーク in 中城城跡第回",
+      "location": "世界遺産中城城跡 ・ 中城村",
+      "price": "有料"
     },
     {
       "id": "event-5a5d9694",
@@ -174,7 +201,9 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "name_ja": "2027年春季キャンプ日程について　一軍　二次糸満キャンプ　千葉ロッテマリーンズ",
+      "location": "西崎運動公園 ・ 沖縄県糸満市西崎町３丁目１"
     },
     {
       "id": "event-cd94a883",
@@ -193,7 +222,10 @@
       "first_seen": "2026-12-16",
       "image": "https://static.infomotion.app/erf/1797243007241_%E3%81%B2%E3%81%AA%E6%AE%B5%E9%A3%BE%E3%82%8A%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86%EF%BC%81.png",
       "image_credit": "圖：urasoe-artmuseum.jp",
-      "image_credit_url": "https://urasoe-artmuseum.jp"
+      "image_credit_url": "https://urasoe-artmuseum.jp",
+      "name_ja": "ワークショップひな段飾りを作ろう",
+      "location": "浦添市美術館 ・ 浦添市",
+      "price": "有料"
     },
     {
       "id": "event-4221a967",
@@ -209,7 +241,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "name_ja": "第回 とかしきマラソン",
+      "location": "臨港道路、渡嘉敷小中学校運動場 ・ 渡嘉敷島",
+      "price": "有料"
     },
     {
       "id": "today-a426a900",
@@ -241,7 +276,12 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "name_ja": "宝くじまちの音楽会南こうせつwithウーファン心のうたコンサート in 宮古島市",
+      "location": "宮古島市文化會館/宮古島",
+      "location_ja": "宮古島市文化ホール ・ 宮古島",
+      "price": "有料",
+      "time": "17:00"
     },
     {
       "id": "today-3ce7a89c",
@@ -276,7 +316,9 @@
       "first_seen": "2026-12-16",
       "image": "https://dragons.jp/image/chunichidragons-ogimg.jpg",
       "image_credit": "圖：dragons.jp 官網",
-      "image_credit_url": "https://dragons.jp/news/2026/26120802.php"
+      "image_credit_url": "https://dragons.jp/news/2026/26120802.php",
+      "name_ja": "2027年春季キャンプ日程について　読谷組　中日ドラゴンズ",
+      "location": "沖繩讀谷平和之森球場 ・沖繩縣中頭郡讀谷村座喜見 2901-1"
     },
     {
       "id": "event-d3a1c292",
@@ -295,7 +337,9 @@
       "first_seen": "2026-12-16",
       "image": "https://dragons.jp/image/chunichidragons-ogimg.jpg",
       "image_credit": "圖：dragons.jp 官網",
-      "image_credit_url": "https://dragons.jp/news/2026/26120802.php"
+      "image_credit_url": "https://dragons.jp/news/2026/26120802.php",
+      "name_ja": "2027年春季キャンプ日程について　北谷組　中日ドラゴンズ",
+      "location": "沖繩縣中頭郡北谷町 Agre Stadium Chatan / Mihama 2"
     },
     {
       "id": "event-860741ba",
@@ -311,7 +355,9 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "name_ja": "2027年春季キャンプ日程について　二軍　一次石垣キャンプ　千葉ロッテマリーンズ",
+      "location": "石垣市　中央運動公園 ・ 沖縄県石垣市登野城１４０９"
     },
     {
       "id": "event-c866c90c",
@@ -330,7 +376,9 @@
       "first_seen": "2026-12-03",
       "image": "https://asset.baystars.co.jp/images/news/2026/img/11/261120_05_02.png",
       "image_credit": "圖：baystars.co.jp",
-      "image_credit_url": "https://www.baystars.co.jp/news/2026/11/1120_05.php"
+      "image_credit_url": "https://www.baystars.co.jp/news/2026/11/1120_05.php",
+      "name_ja": "2027年春季キャンプについて　B班　横浜DeNAベイスターズ",
+      "location": "嘉手納野球場 ・ 沖縄県中頭郡嘉手納町屋良８７５"
     },
     {
       "id": "event-a7cc44ed",
@@ -349,7 +397,9 @@
       "first_seen": "2026-12-03",
       "image": "https://asset.baystars.co.jp/images/news/2026/img/11/261120_05_01.png",
       "image_credit": "圖：baystars.co.jp",
-      "image_credit_url": "https://www.baystars.co.jp/news/2026/11/1120_05.php"
+      "image_credit_url": "https://www.baystars.co.jp/news/2026/11/1120_05.php",
+      "name_ja": "2027年春季キャンプについて　A班　横浜DeNAベイスターズ",
+      "location": "宜野灣聯合體育場 - 沖繩縣宜野灣市益木 4-2-1"
     },
     {
       "id": "event-140dacc4",
@@ -368,7 +418,11 @@
       "first_seen": "2026-12-10",
       "image": "https://www.ryukyusymphony.or.jp/wp-content/uploads/2026/10/3586b84ae17d4981ca54c14f3346e372-640x905.jpg",
       "image_credit": "圖：ryukyusymphony.or.jp",
-      "image_credit_url": "https://www.ryukyusymphony.or.jp/%e7%ac%ac%ef%bc%95%ef%bc%96%e5%9b%9e%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a/"
+      "image_credit_url": "https://www.ryukyusymphony.or.jp/%e7%ac%ac%ef%bc%95%ef%bc%96%e5%9b%9e%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a/",
+      "name_ja": "第回定期演奏会琉球交響楽団",
+      "location": "讀谷村文化中心大鳥館/讀谷村",
+      "location_ja": "読谷村文化センター鳳ホール ・ 読谷村",
+      "price": "有料"
     },
     {
       "id": "event-cc5b5cdb",
@@ -387,7 +441,9 @@
       "first_seen": null,
       "image": "https://wrkcokinawa.jp/wp-content/themes/twentynineteen/images/lp-mv_jp-pc_6th.png",
       "image_credit": "圖：wrkcokinawa.jp",
-      "image_credit_url": "https://wrkcokinawa.jp/"
+      "image_credit_url": "https://wrkcokinawa.jp/",
+      "name_ja": "第6回ワールド琉球古武道チャンピオンシップ",
+      "location": "沖縄空手会館 ・ 豊見城市"
     },
     {
       "id": "event-9f9bd728",
@@ -406,7 +462,10 @@
       "first_seen": null,
       "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366180a.jpg",
       "image_credit": "圖：jalan.net",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "しまくとぅば語やびら大会",
+      "location": "沖繩縣浦添市 我是宇宙 Tedako Hall 大禮堂",
+      "location_ja": "沖縄県浦添市　アイム・ユニバースてだこホール　大ホール"
     },
     {
       "id": "event-5aa46907",
@@ -425,7 +484,11 @@
       "first_seen": "2026-11-19",
       "image": "https://static.infomotion.app/erf/1794548108047_Image_2026-11-1314_33_19.png",
       "image_credit": "圖：amawari.com",
-      "image_credit_url": "https://www.amawari.com/%E5%85%AC%E6%BC%94%E6%83%85%E5%A0%B1/2027-%E5%8A%87%E5%A0%B4%E7%89%88-kimutaka-ryujin-mix-1%E6%9C%88%E5%85%AC%E6%BC%94/"
+      "image_credit_url": "https://www.amawari.com/%E5%85%AC%E6%BC%94%E6%83%85%E5%A0%B1/2027-%E5%8A%87%E5%A0%B4%E7%89%88-kimutaka-ryujin-mix-1%E6%9C%88%E5%85%AC%E6%BC%94/",
+      "name_ja": "劇場版KIMUTAKA-RYUJINmix",
+      "location": "宇流麻市石川會館 / 宇流麻市",
+      "location_ja": "うるま市石川会館 ・ うるま市",
+      "price": "有料"
     },
     {
       "id": "event-7a6788e9",
@@ -444,7 +507,9 @@
       "first_seen": "2026-12-09",
       "image": "https://oki-va.com/Portal_Weblog/hamapinid/000009/images/IMG_0319.JPG",
       "image_credit": "圖：oki-va.com",
-      "image_credit_url": "https://oki-va.com/user.php?CMD=101100000002206"
+      "image_credit_url": "https://oki-va.com/user.php?CMD=101100000002206",
+      "name_ja": "第2回 Palm Beach CUP インテルコム杯について",
+      "location": "西原Kirakira海灘 ・沖繩縣中神郡西原町東崎15-1"
     },
     {
       "id": "event-c47f59dd",
@@ -463,7 +528,9 @@
       "first_seen": "2026-12-16",
       "image": "https://nagomun.or.jp/wp-content/uploads/2025/09/dea7e2aea16633f63de071c9ba31d87c-1087x1536.jpg",
       "image_credit": "圖：nagomun.or.jp",
-      "image_credit_url": "https://nagomun.or.jp/recommend/18205/"
+      "image_credit_url": "https://nagomun.or.jp/recommend/18205/",
+      "name_ja": "第64回名護さくら祭り開催について🌸",
+      "location": "名護城公園、節慶廣場特別舞台（櫻花公園）、名護十字路口大道 ・沖繩縣名護市名護市 5511"
     },
     {
       "id": "event-e84b46fa",
@@ -482,7 +549,9 @@
       "first_seen": "2026-12-16",
       "image": "https://www.town.kadena.okinawa.jp/events/assets_c/2026/12/71dd3d4bf7d7a25cd6102add3eae0c9f303c72ac-thumb-722x1018-27695.png",
       "image_credit": "圖：town.kadena.okinawa.jp 官網",
-      "image_credit_url": "https://www.town.kadena.okinawa.jp/events/eve9195.html"
+      "image_credit_url": "https://www.town.kadena.okinawa.jp/events/eve9195.html",
+      "name_ja": "第２１回嘉手納町産業まつり・第８回JAおきなわ嘉手納支店まつりについて",
+      "location": "道之驛嘉手納 ・沖繩縣中神郡嘉手納町雅良 1026-3"
     },
     {
       "id": "event-8add3868",
@@ -501,7 +570,9 @@
       "first_seen": "2026-12-16",
       "image": "https://www.nakijinson.jp/upload/news_img/news_332_0.jpg",
       "image_credit": "圖：nakijinson.jp",
-      "image_credit_url": "https://www.nakijinson.jp/news.php?recommendation=1"
+      "image_credit_url": "https://www.nakijinson.jp/news.php?recommendation=1",
+      "name_ja": "第20回今帰仁グスク桜まつり",
+      "location": "今帰仁城跡 ・ 沖縄県国頭郡今帰仁村今泊５１０１"
     },
     {
       "id": "event-04aa6957",
@@ -520,7 +591,10 @@
       "first_seen": "2026-12-16",
       "image": "https://www.town.kadena.okinawa.jp/events/71dd3d4bf7d7a25cd6102add3eae0c9f303c72ac.png",
       "image_credit": "圖：town.kadena.okinawa.jp",
-      "image_credit_url": "https://www.town.kadena.okinawa.jp/events/eve9195.html"
+      "image_credit_url": "https://www.town.kadena.okinawa.jp/events/eve9195.html",
+      "name_ja": "第回嘉手納町産業まつり・第回JAおきなわ嘉手納支店まつりについて",
+      "location": "道之驛嘉手納 / 嘉手納町",
+      "location_ja": "道の駅かでな ・ 嘉手納町"
     },
     {
       "id": "event-ca2dba0d",
@@ -539,7 +613,11 @@
       "first_seen": "2026-12-16",
       "image": "https://d1p2uq0qolfq98.cloudfront.net/prod/news/%E7%AC%AC11%E5%9B%9E%E4%BC%8A%E5%B9%B3%E5%B1%8BVT%E8%A1%A8A4.jpg",
       "image_credit": "圖：iheya-villagetrail.com",
-      "image_credit_url": "https://iheya-villagetrail.com/"
+      "image_credit_url": "https://iheya-villagetrail.com/",
+      "name_ja": "第11回伊平屋ヴィレッジトレイル ランウォーク",
+      "location": "伊平屋島友誼健康廣場/伊平屋島",
+      "location_ja": "伊平屋島　友愛と健康の広場 ・ 伊平屋島",
+      "price": "有料"
     },
     {
       "id": "event-751226a6",
@@ -555,7 +633,11 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "name_ja": "琉球の響 2027",
+      "location": "OIST Auditorium ・ 恩納村",
+      "price": "免費",
+      "time": "14:00–16:30"
     },
     {
       "id": "event-40265802",
@@ -574,7 +656,9 @@
       "first_seen": "2026-12-03",
       "image": "https://visitokinawajapan.com/wp-content/uploads/2022/02/ev183_01_flower-and-food-festival.webp",
       "image_credit": "圖：visitokinawajapan.com",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "location": "奧武山公園",
+      "price": "免費"
     },
     {
       "id": "event-9c161a68",
@@ -593,7 +677,9 @@
       "first_seen": "2026-12-16",
       "image": "https://storage.googleapis.com/studio-design-asset-files/projects/9YWy7vRjqM/s-558x501_webp_1e2af7e6-6e23-497c-9e4c-1de6b1b6d15e.webp",
       "image_credit": "圖：hana-shoku.okinawa",
-      "image_credit_url": "https://hana-shoku.okinawa/"
+      "image_credit_url": "https://hana-shoku.okinawa/",
+      "name_ja": "おきなわ花と食のフェスティバル2027",
+      "location": "沖繩蜂窩體育場 那霸地區（外圍）、沖繩縣立武道館訓練道場、奧野山公園社區中心 ・沖繩縣那霸市奧武山町 42-1"
     },
     {
       "id": "event-e9f29561",
@@ -612,7 +698,9 @@
       "first_seen": "2026-11-27",
       "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev176_01_nago-cherry-blossom-festival.webp",
       "image_credit": "圖：travel.japanvoyage.jp",
-      "image_credit_url": "https://travel.japanvoyage.jp/zh_TW/festivals/nago-sakura-matsuri"
+      "image_credit_url": "https://travel.japanvoyage.jp/zh_TW/festivals/nago-sakura-matsuri",
+      "location": "名護中央公園、祭典廣場特設舞台（櫻花公園）、名護十字路大通、名護漁港設施內",
+      "price": "免費"
     },
     {
       "id": "event-2b91a2a9",
@@ -631,7 +719,9 @@
       "first_seen": "2026-11-10",
       "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev181_01_nakijin-cherry-blossom-festival.webp",
       "image_credit": "圖：nakijingusuku.axizlight.com",
-      "image_credit_url": "https://nakijingusuku.axizlight.com/"
+      "image_credit_url": "https://nakijingusuku.axizlight.com/",
+      "location": "今歸仁城跡",
+      "price": "須購買門票"
     },
     {
       "id": "event-a8ae0b11",
@@ -650,7 +740,9 @@
       "first_seen": "2026-12-16",
       "image": "https://oki-park.jp/userfiles/images/IMG_7923.JPG",
       "image_credit": "圖：oki-park.jp",
-      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11548"
+      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11548",
+      "name_ja": "一足早い春を満喫！チューリップが色鮮やかに咲き誇る 県内最大級「チューリップフェア」",
+      "location": "熱帶夢想中心沖繩縣國頭郡本部町石川424"
     },
     {
       "id": "event-39761681",
@@ -669,7 +761,9 @@
       "first_seen": "2026-11-27",
       "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366152.jpg",
       "image_credit": "圖：jalan.net",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "花の里ガーデンフェスタ",
+      "location": "沖縄県名護市　名護漁港内会場"
     },
     {
       "id": "event-141bd10a",
@@ -688,7 +782,9 @@
       "first_seen": "2026-12-16",
       "image": "https://animefes.okinawa/wp-content/themes/animefes2027/img/front-page/logo2027.svg",
       "image_credit": "圖：animefes.okinawa",
-      "image_credit_url": "https://animefes.okinawa/"
+      "image_credit_url": "https://animefes.okinawa/",
+      "name_ja": "沖縄アニメーションフェスティバル2027",
+      "location": "琉球新寶館、Palette Kumoji/百貨商店Ryubo ・沖繩縣那霸市泉崎1-10-3"
     },
     {
       "id": "event-1a0c4b72",
@@ -704,7 +800,9 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "name_ja": "ＪＴＯ 沖縄一周 自転車旅　２０２７　Round Okinawa bicycle journey",
+      "location": "那霸市，伊江島，國頭村，東村，沖繩縣那霸市"
     },
     {
       "id": "event-44439ce2",
@@ -723,7 +821,10 @@
       "first_seen": "2026-12-16",
       "image": "https://yaese-kankou.com/wp/wp-content/uploads/2023/12/LINE_ALBUM_20230120_%E6%A1%9C%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%97_231222-1024x768.jpg",
       "image_credit": "圖：yaese-kankou.com",
-      "image_credit_url": "https://yaese-kankou.com/%EF%BC%BC%EF%BC%BC%E7%AC%AC20%E5%9B%9E%E3%82%84%E3%81%88%E3%81%9B%E6%A1%9C%E3%81%BE%E3%81%A4%E3%82%8A%EF%BC%8F%EF%BC%8F/"
+      "image_credit_url": "https://yaese-kankou.com/%EF%BC%BC%EF%BC%BC%E7%AC%AC20%E5%9B%9E%E3%82%84%E3%81%88%E3%81%9B%E6%A1%9C%E3%81%BE%E3%81%A4%E3%82%8A%EF%BC%8F%EF%BC%8F/",
+      "name_ja": "🌸🌸🌸第20回やえせ桜まつり🌸🌸🌸",
+      "location": "八重瀬公園 ・ 沖縄県島尻郡八重瀬町富盛",
+      "time": "8:30–21:00"
     },
     {
       "id": "event-00d1a64f",
@@ -742,7 +843,10 @@
       "first_seen": "2026-12-04",
       "image": "https://musiclaneokinawa.com/wp-content/uploads/2026/11/7f3f77acac879a53d244a348f711bae3-1.png",
       "image_credit": "圖：musiclaneokinawa.com",
-      "image_credit_url": "https://musiclaneokinawa.com/archives/57386"
+      "image_credit_url": "https://musiclaneokinawa.com/archives/57386",
+      "name_ja": "Naha / Tokyo Music Lane Festival Okinawa 2027 Extra Showcase、那覇・東京で開催Music Lane Night Naha 2027",
+      "location": "那覇Output ・ 那覇市",
+      "price": "有料"
     },
     {
       "id": "event-27313d9b",
@@ -761,7 +865,9 @@
       "first_seen": "2026-12-08",
       "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev214_02_yaese-cherry-blossom-festival.webp",
       "image_credit": "圖：yaese-kankou.com",
-      "image_credit_url": "https://yaese-kankou.com/%ef%bc%bc%ef%bc%bc%e7%ac%ac19%e5%9b%9e%e3%82%84%e3%81%88%e3%81%9b%e6%a1%9c%e3%81%be%e3%81%a4%e3%82%8a%ef%bc%8f%ef%bc%8f/"
+      "image_credit_url": "https://yaese-kankou.com/%ef%bc%bc%ef%bc%bc%e7%ac%ac19%e5%9b%9e%e3%82%84%e3%81%88%e3%81%9b%e6%a1%9c%e3%81%be%e3%81%a4%e3%82%8a%ef%bc%8f%ef%bc%8f/",
+      "location": "八重瀨公園",
+      "price": "免費"
     },
     {
       "id": "event-35ad408e",
@@ -777,7 +883,12 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "name_ja": "民俗芸能公演 うるま市 島の芸能(みんぞくげいのうこうえん うるまし しまじまのげいのう)",
+      "location": "國立劇場沖繩大劇場 / 浦添市",
+      "location_ja": "国立劇場おきなわ　大劇場 ・ 浦添市",
+      "price": "有料",
+      "time": "14:00"
     },
     {
       "id": "event-11f11421",
@@ -796,7 +907,12 @@
       "first_seen": null,
       "image": "https://www.city.uruma.lg.jp/images/10296/posuta-.jpg",
       "image_credit": "圖：city.uruma.lg.jp",
-      "image_credit_url": "https://www.city.uruma.lg.jp/1007003000/event/p000038.html"
+      "image_credit_url": "https://www.city.uruma.lg.jp/1007003000/event/p000038.html",
+      "name_ja": "第25回あやはし海中ロードレース大会2027 in OKINAWA URUMA",
+      "location": "宇流麻市與那城綜合公園/宇流麻市",
+      "location_ja": "うるま市与那城総合公園 ・ うるま市",
+      "price": "有料",
+      "time": "9:00"
     },
     {
       "id": "event-3c1b32ac",
@@ -815,7 +931,11 @@
       "first_seen": "2026-12-10",
       "image": "https://static.infomotion.app/erf/1796369735424_kanseichirashiihijishi.png",
       "image_credit": "圖：urasoe-artmuseum.jp",
-      "image_credit_url": "https://urasoe-artmuseum.jp/event_topic/ishijishiws-20270124/"
+      "image_credit_url": "https://urasoe-artmuseum.jp/event_topic/ishijishiws-20270124/",
+      "name_ja": "2027 石獅子講座・ワークショップ",
+      "location": "浦添市美術館 ・ 浦添市",
+      "price": "有料",
+      "time": "9:00–12:30"
     },
     {
       "id": "event-19acf9b7",
@@ -831,7 +951,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-05"
+      "first_seen": "2026-12-05",
+      "name_ja": "なは女性センター開設30周年記念事業",
+      "location": "那霸婦女中心/那霸市民活動支援中心",
+      "location_ja": "なは女性センター・なは市民活動支援センター"
     },
     {
       "id": "event-233cf56e",
@@ -850,7 +973,9 @@
       "first_seen": "2026-11-25",
       "image": "https://www.city.okinawa.okinawa.jp/images/1312/keihin.png",
       "image_credit": "圖：city.okinawa.okinawa.jp",
-      "image_credit_url": "https://www.city.okinawa.okinawa.jp/k031/sangyou/shinkou/shoukougyou/9649.html"
+      "image_credit_url": "https://www.city.okinawa.okinawa.jp/k031/sangyou/shinkou/shoukougyou/9649.html",
+      "name_ja": "第５０回沖縄市産業まつり",
+      "location": "古座運動公園（沖繩市體育館、綜合運動場、週邊停車場） ・沖繩縣沖繩市諸羅裡2-1-1"
     },
     {
       "id": "event-a29c6598",
@@ -869,7 +994,10 @@
       "first_seen": "2026-12-16",
       "image": "https://www.vill.onna.okinawa.jp/userfiles/images/shokokanko/maturitaitoru.jpg?var=2026",
       "image_credit": "圖：vill.onna.okinawa.jp",
-      "image_credit_url": "https://www.vill.onna.okinawa.jp/organize/section/1484816767/shoukougakari/1793064960/"
+      "image_credit_url": "https://www.vill.onna.okinawa.jp/organize/section/1484816767/shoukougakari/1793064960/",
+      "name_ja": "第29回恩納村産業まつり（令和8年度）",
+      "location": "赤間綜合運動場（圓頂） ・沖繩縣國頭郡恩納村恩納7441",
+      "time": "11:00–16:00"
     },
     {
       "id": "event-c1e2b53f",
@@ -888,7 +1016,10 @@
       "first_seen": "2026-12-03",
       "image": "https://cdn.peraichi.com/userData/612dbdf3-77bc-43a7-ba02-03780a001429/img/4f87cbf6-5daf-40a4-a67a-5f9d61e10c7b/2701_________.png",
       "image_credit": "圖：aoriyae.hp.peraichi.com",
-      "image_credit_url": "https://aoriyae.hp.peraichi.com/"
+      "image_credit_url": "https://aoriyae.hp.peraichi.com/",
+      "name_ja": "琉球オペラ「アオリヤエ～ようどれに眠る愛～」再び！",
+      "location": "I'm Universe Tedako Hall 大禮堂 沖繩縣浦添市仲間1-9-3",
+      "price": "有料"
     },
     {
       "id": "event-1c1c6b70",
@@ -907,7 +1038,11 @@
       "first_seen": null,
       "image": "https://storage.googleapis.com/studio-design-asset-files/projects/ogO0mEjyq2/s-1920x920_v-frms_webp_1add7ce5-fd8f-4e98-a12f-68fc483b0115_middle.webp",
       "image_credit": "圖：okinawamotorshow.com",
-      "image_credit_url": "https://okinawamotorshow.com/"
+      "image_credit_url": "https://okinawamotorshow.com/",
+      "name_ja": "OKINAWA MOTOR SHOW",
+      "location": "沖繩三得利競技場‧古座運動公園 ・沖繩縣沖繩市山內1-16-1",
+      "price": "免費",
+      "time": "23:59"
     },
     {
       "id": "event-ffc69c9f",
@@ -926,7 +1061,9 @@
       "first_seen": "2026-12-03",
       "image": "https://oki-park.jp/userfiles/images/Slideshow/kaiyohaku/1789795450-OIOS2027.png",
       "image_credit": "圖：oki-park.jp",
-      "image_credit_url": "https://oki-park.jp/kaiyohaku/newsrelease/detail/11333"
+      "image_credit_url": "https://oki-park.jp/kaiyohaku/newsrelease/detail/11333",
+      "name_ja": "世界のランが集う 日本一歴史の長いランの祭典「沖縄国際洋蘭博覧会」開催決定！",
+      "location": "海洋博公園美麗島植物園（熱帶夢想中心） 沖繩縣國頭郡本部町石川 424"
     },
     {
       "id": "event-cd4706a3",
@@ -945,7 +1082,9 @@
       "first_seen": "2026-11-09",
       "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev187_01_okinawa-orchid-show.webp",
       "image_credit": "圖：oki-park.jp",
-      "image_credit_url": "https://oki-park.jp/oios/en/"
+      "image_credit_url": "https://oki-park.jp/oios/en/",
+      "location": "熱帶夢幻中心",
+      "price": "須購買門票"
     },
     {
       "id": "event-e8ce03bf",
@@ -964,7 +1103,9 @@
       "first_seen": "2026-12-16",
       "image": "https://static.wixstatic.com/media/ec9d6b_4b2b3b2947414c6896f3ba3377115c7c~mv2.jpg/v1/fill/w_290,h_404,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_6674.jpg",
       "image_credit": "圖：musiclanefestival.com",
-      "image_credit_url": "https://www.musiclanefestival.com/"
+      "image_credit_url": "https://www.musiclanefestival.com/",
+      "name_ja": "Music Lane Festival Okinawa 2027 / Trans Asia Music Meeting 2027sia Music Meeting",
+      "location": "沖繩市 (Koza) / 沖繩縣沖繩市上地 1-1-1"
     },
     {
       "id": "event-8abed950",
@@ -980,7 +1121,9 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "name_ja": "ＪＴＯ先島諸島 自転車旅　宮古島～石垣島～西表島　２０２７　Sakishima islands Miyako Ishigaki Iriomote round bicycle journey",
+      "location": "沖繩縣宮古島市宮古島、石垣島、西表島"
     },
     {
       "id": "today-e11af0c8",
@@ -1012,7 +1155,8 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "name_ja": "宜野湾市民会館　ピアノ開放デー|宜野湾市"
     },
     {
       "id": "event-4d04ac15",
@@ -1028,7 +1172,9 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-25"
+      "first_seen": "2026-11-25",
+      "name_ja": "2026/27シーズン トップチーム春季キャンプのご案内　水戸ホーリーホック",
+      "location": "豊見城総合公園陸上競技場 ・ 沖縄県豊見城市平良５３６"
     },
     {
       "id": "today-0d7eefe1",
@@ -1063,7 +1209,11 @@
       "first_seen": "2026-12-10",
       "image": "https://okinawanheroes.com/cms/wp-content/uploads/2026/12/%E9%97%98%E7%89%9B%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%81%BE%E3%81%A4%E3%82%8A_%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BCs.jpg",
       "image_credit": "圖：okinawanheroes.com",
-      "image_credit_url": "https://okinawanheroes.com/event/20270117_waido/"
+      "image_credit_url": "https://okinawanheroes.com/event/20270117_waido/",
+      "name_ja": "闘牛大好きまつり闘牛戦士ワイドーショー",
+      "location": "宇流麻市石川會館 / 宇流麻市",
+      "location_ja": "うるま市石川会館 ・ うるま市",
+      "time": "0:00–0:33"
     },
     {
       "id": "event-875ecd5f",
@@ -1079,7 +1229,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-11-07"
+      "first_seen": "2026-11-07",
+      "name_ja": "子どもフェスタinなは",
+      "location": "那霸市牧會前星空社區中心（室內）、牧會前交通廣場（室外）",
+      "location_ja": "那覇市牧志駅前ほしぞら公民館（屋内）および牧志駅前交通広場（屋外）"
     },
     {
       "id": "event-6831eb76",
@@ -1098,7 +1251,10 @@
       "first_seen": null,
       "image": "https://www.ishigakijima-marathon.jp/2027/wp-content/uploads/2026/08/header-right01.png",
       "image_credit": "圖：ishigakijima-marathon.jp",
-      "image_credit_url": "https://www.ishigakijima-marathon.jp/"
+      "image_credit_url": "https://www.ishigakijima-marathon.jp/",
+      "name_ja": "第24回石垣島マラソン",
+      "location": "石垣市中央運動公園 ・ 石垣島",
+      "price": "有料"
     },
     {
       "id": "event-8efecb55",
@@ -1117,7 +1273,10 @@
       "first_seen": null,
       "image": "https://okinawa-dai9.jp/12th/topimg-1.jpg",
       "image_credit": "圖：okinawa-dai9.jp",
-      "image_credit_url": "https://okinawa-dai9.jp/"
+      "image_credit_url": "https://okinawa-dai9.jp/",
+      "name_ja": "第12回沖縄国際音楽祭第九  NAHA",
+      "location": "那霸文化藝術劇場Nahaart（大劇場）/那霸市",
+      "location_ja": "那覇文化芸術劇場 なはーと(大劇場) ・ 那覇市"
     },
     {
       "id": "event-62f33f5a",
@@ -1136,7 +1295,11 @@
       "first_seen": "2026-12-16",
       "image": "https://static.infomotion.app/erf/1796807036099_%E7%AC%AC10%E5%9B%9E%E3%83%81%E3%83%A9%E3%82%B7_%E8%A1%A8.jpg",
       "image_credit": "圖：yanbaru-fes.com",
-      "image_credit_url": "https://yanbaru-fes.com/"
+      "image_credit_url": "https://yanbaru-fes.com/",
+      "name_ja": "第10回やんばるの食文化フェスティバル100年先を見つめる100年ごはん",
+      "location": "宜野座村文化中心/宜野座村",
+      "location_ja": "宜野座村文化センター ・ 宜野座村",
+      "price": "免費"
     },
     {
       "id": "event-e47f28cb",
@@ -1155,7 +1318,9 @@
       "first_seen": "2026-11-09",
       "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev161_01_ishigaki-island-marathon.webp",
       "image_credit": "圖：visitokinawajapan.com",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "location": "石垣市中央運動公園體育場",
+      "price": "須購買門票"
     },
     {
       "id": "event-020cf311",
@@ -1171,7 +1336,12 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "name_ja": "1月16日・17日 琉球舞踊公演 琉球舞踊特選会(りゅうきゅうぶようこうえん りゅうきゅうぶようとくせんかい)2027/01/17 (日)",
+      "location": "國立劇場沖繩大劇場 / 浦添市",
+      "location_ja": "国立劇場おきなわ　大劇場 ・ 浦添市",
+      "price": "有料",
+      "time": "14:00"
     },
     {
       "id": "event-40192b14",
@@ -1190,7 +1360,10 @@
       "first_seen": null,
       "image": "https://oki-park.jp/userfiles/images/2027EM_main.png",
       "image_credit": "圖：oki-park.jp",
-      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11359"
+      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11359",
+      "name_ja": "海洋博公園エンジョイマラソン2027",
+      "location": "海洋博公園 ・ 本部町",
+      "time": "8:30"
     },
     {
       "id": "event-467c0c98",
@@ -1209,7 +1382,11 @@
       "first_seen": null,
       "image": "https://cdn.jalan.jp/ou/d/cs/common/image/img_228_nophoto.jpg",
       "image_credit": "圖：nagocityrun.com",
-      "image_credit_url": "https://nagocityrun.com/"
+      "image_credit_url": "https://nagocityrun.com/",
+      "name_ja": "名護チャレンジRUN2027",
+      "location": "名護大道 (Hinpungajumaru) / 名護市",
+      "location_ja": "名護大通り（ひんぷんがじゅまる） ・ 名護市",
+      "price": "有料"
     },
     {
       "id": "event-3ef0c9a0",
@@ -1228,7 +1405,9 @@
       "first_seen": "2026-12-16",
       "image": "https://oki-park.jp/userfiles/images/20270116_hanasaku.png",
       "image_credit": "圖：oki-park.jp",
-      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11365"
+      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11365",
+      "name_ja": "花咲く春の北部街道巡り2027",
+      "location": "八重岳櫻之森公園、蜜柑之裡、本部放魚市場、櫻之樹公園、綜合資訊中心海賽廣場 ・沖繩縣國頭郡本部町波里 921"
     },
     {
       "id": "event-d663dee4",
@@ -1244,7 +1423,11 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "name_ja": "第52回豊見城市新春健康マラソン・ウォーキング大会開催について",
+      "location": "豊崎海浜公園 ・ 豊見城市",
+      "price": "有料",
+      "time": "9:00"
     },
     {
       "id": "event-fea7bd33",
@@ -1263,7 +1446,9 @@
       "first_seen": "2026-12-03",
       "image": "https://www.motobu-ka.com/new2019/wp-content/uploads/2026/11/052da01ff5518c01e919716d62abfdd5-722x1024.jpeg",
       "image_credit": "圖：motobu-ka.com",
-      "image_credit_url": "https://www.motobu-ka.com/event_info/event_info-post-3312/"
+      "image_credit_url": "https://www.motobu-ka.com/event_info/event_info-post-3312/",
+      "name_ja": "第4９回もとぶ八重岳桜まつり",
+      "location": "八重岳櫻之森公園 / 沖繩縣國頭郡本部町波里 921"
     },
     {
       "id": "event-03f8fefc",
@@ -1282,7 +1467,9 @@
       "first_seen": "2026-12-16",
       "image": "https://www.okzm.jp/cms/wp-content/uploads/2026/12/nmaharasi-724x1024.png",
       "image_credit": "圖：okzm.jp",
-      "image_credit_url": "https://www.okzm.jp/event/5507/"
+      "image_credit_url": "https://www.okzm.jp/event/5507/",
+      "name_ja": "第22回琉球競馬ンマハラシー",
+      "location": "沖繩兒童王國 ・沖繩縣沖繩市古屋5-7-1"
     },
     {
       "id": "event-863f3e2b",
@@ -1298,7 +1485,12 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "name_ja": "1月16日・17日 琉球舞踊公演 琉球舞踊特選会(りゅうきゅうぶようこうえん りゅうきゅうぶようとくせんかい)2027/01/16 (土)",
+      "location": "國立劇場沖繩大劇場 / 浦添市",
+      "location_ja": "国立劇場おきなわ　大劇場 ・ 浦添市",
+      "price": "有料",
+      "time": "14:00"
     },
     {
       "id": "event-ad79fb85",
@@ -1317,7 +1509,9 @@
       "first_seen": "2026-11-27",
       "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev175_01_motobu-cherry-blossom-festival.webp",
       "image_credit": "圖：town.motobu.okinawa.jp",
-      "image_credit_url": "https://www.town.motobu.okinawa.jp/doc/2026111700026/"
+      "image_credit_url": "https://www.town.motobu.okinawa.jp/doc/2026111700026/",
+      "location": "八重岳櫻之森公園",
+      "price": "免費"
     },
     {
       "id": "event-f32ac096",
@@ -1336,7 +1530,11 @@
       "first_seen": null,
       "image": "https://contents.perfect.ne.jp/media/gVCB1m/skmlk6zvfm.jpg",
       "image_credit": "圖：princeiceworld.com",
-      "image_credit_url": "https://www.princeiceworld.com/posts/iceshow/zdfrhi"
+      "image_credit_url": "https://www.princeiceworld.com/posts/iceshow/zdfrhi",
+      "name_ja": "プリンスアイスワールド2026-2027 THE REVUE ON ICE 沖縄公演",
+      "location": "沖繩三得利競技場 ・沖繩縣沖繩市山內 1-16-1",
+      "price": "有料",
+      "time": "10:15"
     },
     {
       "id": "event-22e1799d",
@@ -1355,7 +1553,10 @@
       "first_seen": "2026-12-03",
       "image": "https://www.d-spulse.com/wp-content/uploads/2026/02/6ihDJAew-1024x768.jpeg",
       "image_credit": "圖：d-spulse.com",
-      "image_credit_url": "https://www.d-spulse.com/topics/%e3%83%9b%e3%82%a8%e3%83%bc%e3%83%ab%e3%82%b9%e3%82%a4%e3%83%a0%e6%b2%96%e7%b8%84%e3%80%802027%e5%b9%b4%e9%96%8b%e5%82%ac%e6%97%a5%e7%a8%8b/"
+      "image_credit_url": "https://www.d-spulse.com/topics/%e3%83%9b%e3%82%a8%e3%83%bc%e3%83%ab%e3%82%b9%e3%82%a4%e3%83%a0%e6%b2%96%e7%b8%84%e3%80%802027%e5%b9%b4%e9%96%8b%e5%82%ac%e6%97%a5%e7%a8%8b/",
+      "name_ja": "ホエールスイム沖縄 2027年開催日程",
+      "location": "三重城港 ・ 沖縄県那覇市西３丁目２０",
+      "price": "有料"
     },
     {
       "id": "event-750d5b74",
@@ -1374,7 +1575,10 @@
       "first_seen": "2026-12-16",
       "image": "https://www.enagic-junioropen.com/images/tournament/EOU-2027.webp",
       "image_credit": "圖：enagic-junioropen.com",
-      "image_credit_url": "https://www.enagic-junioropen.com/"
+      "image_credit_url": "https://www.enagic-junioropen.com/",
+      "name_ja": "2027エナジックオープンU-22",
+      "location": "Enagic Sedaka 鄉村俱樂部 沖繩縣名護市 Sedaka 463-3",
+      "price": "有料"
     },
     {
       "id": "event-a63a8aa7",
@@ -1393,7 +1597,9 @@
       "first_seen": "2026-12-18",
       "image": "https://prcdn.freetls.fastly.net/release_image/86049/106/86049-106-23396faa48b8a94c8f0fec2292740795-3900x2600.jpg",
       "image_credit": "圖：prtimes.jp",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "沖縄黒糖オブ・ザ・イヤー2年連続No.1!(※) 「バターのいとこ 波照間黒糖味」2027年1月15日(金)期間限定発売開始",
+      "location": "株式会社GOODNEWS"
     },
     {
       "id": "event-c53fa83e",
@@ -1412,7 +1618,9 @@
       "first_seen": "2026-12-16",
       "image": "https://ryubo.jp/wp-content/uploads/2026/12/bungu-exposition27__800.jpg",
       "image_credit": "圖：ryubo.jp",
-      "image_credit_url": "https://ryubo.jp/stationery-exhibiton-mini2027/"
+      "image_credit_url": "https://ryubo.jp/stationery-exhibiton-mini2027/",
+      "name_ja": "おきなわ文具の博覧会mini",
+      "location": "百貨公司 Ryubo 6F 活動空間 ・沖繩縣那霸市久茂地 1-1-1"
     },
     {
       "id": "event-36c2d884",
@@ -1431,7 +1639,10 @@
       "first_seen": "2026-12-09",
       "image": "https://static.infomotion.app/erf/1796715325364_Okinawa_Travel_Longevity.png",
       "image_credit": "圖：antb.asia",
-      "image_credit_url": "https://antb.asia/"
+      "image_credit_url": "https://antb.asia/",
+      "name_ja": "ANTB Wellness / Okinawa Bluezone Summit 2027",
+      "location": "Koza創業商店街 / 沖繩縣沖繩市中央1-7-8",
+      "price": "有料"
     },
     {
       "id": "event-b3bde8e7",
@@ -1450,7 +1661,11 @@
       "first_seen": "2026-12-10",
       "image": "https://www.town.haebaru.lg.jp/uploaded/life/20550_35968_img.jpg",
       "image_credit": "圖：town.haebaru.lg.jp",
-      "image_credit_url": "https://www.town.haebaru.lg.jp/soshiki/17/20279.html"
+      "image_credit_url": "https://www.town.haebaru.lg.jp/soshiki/17/20279.html",
+      "name_ja": "第47回新春マラソン大会開催黄金森トラック駅伝初開催",
+      "location": "小金森公園田徑場及公園內步行場/南風原町",
+      "location_ja": "黄金森公園陸上競技場及び公園内ウォーキングコース ・ 南風原町",
+      "price": "免費"
     },
     {
       "id": "event-e18f9f77",
@@ -1466,7 +1681,11 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-26"
+      "first_seen": "2026-11-26",
+      "name_ja": "第回新春てだこ駅伝競走大会",
+      "location": "浦添碼頭東綠地（San-A Parco City旁） ・浦添市",
+      "location_ja": "浦添埠頭東緑地（サンエーパルコシティとなり） ・ 浦添市",
+      "price": "有料"
     },
     {
       "id": "event-f4d9fe16",
@@ -1482,7 +1701,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "name_ja": "第56回 糸満市新春マラソン大会開催決定",
+      "location": "西崎陸上競技場 ・ 糸満市",
+      "price": "有料"
     },
     {
       "id": "event-0eb93f60",
@@ -1501,7 +1723,12 @@
       "first_seen": "2026-12-16",
       "image": "https://www.nt-okinawa.or.jp/images/performance/1.10_%E5%B3%B6%E5%B0%BB%E7%B4%80%E5%B8%8C%E3%81%AE%E4%BC%9A%EF%BC%88%E8%A1%A8%EF%BC%89.jpg",
       "image_credit": "圖：nt-okinawa.or.jp",
-      "image_credit_url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2882"
+      "image_credit_url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2882",
+      "name_ja": "第一回 玉城流翔節鵲音会 島尻紀希の会",
+      "location": "國立劇場沖繩小劇場 / 浦添市",
+      "location_ja": "国立劇場おきなわ　小劇場 ・ 浦添市",
+      "price": "有料",
+      "time": "17:00"
     },
     {
       "id": "event-672a348e",
@@ -1520,7 +1747,11 @@
       "first_seen": null,
       "image": "https://s3.ap-northeast-1.amazonaws.com/jp.nnear.upload/1793260744420_raden01.png",
       "image_credit": "圖：urasoe-artmuseum.jp",
-      "image_credit_url": "https://urasoe-artmuseum.jp/event_topic/radenclass_4nd/"
+      "image_credit_url": "https://urasoe-artmuseum.jp/event_topic/radenclass_4nd/",
+      "name_ja": "R8 螺鈿教室",
+      "location": "浦添市美術館 / 沖繩縣浦添市仲間 1-9-2",
+      "price": "有料",
+      "time": "14:00"
     },
     {
       "id": "event-81681ce8",
@@ -1536,7 +1767,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "name_ja": "第7回ちゅらうみ海道サイクリン グ2027",
+      "location": "谷茶公園・谷茶公民館　沖縄県北部地域（本部町、今帰仁村、名護市、大宜味村） ・ 本部町",
+      "price": "有料"
     },
     {
       "id": "event-31ec4b01",
@@ -1552,7 +1786,11 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "name_ja": "DISTANT ECHOES  遠い土地の響き  二つの世界に耳を澄ます",
+      "location": "宜野座村文化中心加拉曼會館/宜野座村",
+      "location_ja": "宜野座村文化センターがらまんホール ・ 宜野座村",
+      "price": "有料"
     },
     {
       "id": "event-e4d2b562",
@@ -1571,7 +1809,11 @@
       "first_seen": "2026-12-10",
       "image": "https://www.nt-okinawa.or.jp/images/performance/20261005135251_00001.jpg",
       "image_credit": "圖：nt-okinawa.or.jp",
-      "image_credit_url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2871"
+      "image_credit_url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2871",
+      "name_ja": "絵巻琉球人坐楽并躍之図再現公演 幻の琉球芸能 江戸上り",
+      "location": "國立劇場沖繩大劇場 / 浦添市",
+      "location_ja": "国立劇場おきなわ　大劇場 ・ 浦添市",
+      "time": "14:00"
     },
     {
       "id": "event-4683cc16",
@@ -1590,7 +1832,10 @@
       "first_seen": "2026-12-10",
       "image": "https://image.jimcdn.com/app/cms/image/transf/dimension=960x10000:format=png/path/s0791e270691b930c/image/i73bdf4fd28207190/version/1749699665/image.png",
       "image_credit": "圖：nakagusukukk.com",
-      "image_credit_url": "https://www.nakagusukukk.com/new/nw/"
+      "image_credit_url": "https://www.nakagusukukk.com/new/nw/",
+      "name_ja": "世界遺産ナイトウォーク in 中城城跡第回",
+      "location": "中城城跡 ・ 中城村",
+      "price": "有料"
     },
     {
       "id": "event-0e5242d9",
@@ -1606,7 +1851,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "name_ja": "リアル防災体験ゲーム「SUPER BOUSAI MASTERS」開催!",
+      "location": "沖繩蜂窩公園那霸（奧野山町 50-1 1-1）",
+      "location_ja": "沖縄セルラーパーク那覇（奥武山町50番地1地先1）"
     },
     {
       "id": "event-0695cac3",
@@ -1625,7 +1873,10 @@
       "first_seen": "2026-12-16",
       "image": "https://static.infomotion.app/erf/1797049435306_沖縄国際洋蘭博覧会2026大賞受賞株.png",
       "image_credit": "圖：bios-hill.co.jp",
-      "image_credit_url": "https://www.bios-hill.co.jp/19711/"
+      "image_credit_url": "https://www.bios-hill.co.jp/19711/",
+      "name_ja": "沖縄国際洋蘭博覧会2026 大賞受賞株「HANABI」特別展示",
+      "location": "Bios Hill ・沖繩縣宇流麻市石川嘉成961 30",
+      "price": "免費"
     },
     {
       "id": "event-c32fc895",
@@ -1644,7 +1895,9 @@
       "first_seen": "2026-11-08",
       "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366167a.jpg",
       "image_credit": "圖：jalan.net",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "座間味村ホエールウォッチング",
+      "location": "沖縄県座間味村　座間味港（出航）"
     },
     {
       "id": "today-c24afbf4",
@@ -1676,7 +1929,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "name_ja": "第19回なは市民芸術展",
+      "location": "那霸市民畫廊（Palette久茂地6樓）沖繩縣那霸市久茂地1-1-1",
+      "price": "免費"
     },
     {
       "id": "event-2dcc7924",
@@ -1692,7 +1948,11 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-26"
+      "first_seen": "2026-11-26",
+      "name_ja": "今帰仁村体育協会からの情報提供 新春ロードレース大会の申込受付がスタートしています",
+      "location": "今帰仁村総合運動公園 ・ 今帰仁村",
+      "price": "有料",
+      "time": "9:00"
     },
     {
       "id": "event-8570e23d",
@@ -1711,7 +1971,10 @@
       "first_seen": null,
       "image": "https://www.city.nanjo.okinawa.jp/userfiles/images/run_head_2027.png",
       "image_credit": "圖：city.nanjo.okinawa.jp",
-      "image_credit_url": "https://www.city.nanjo.okinawa.jp/topics/1791877753/"
+      "image_credit_url": "https://www.city.nanjo.okinawa.jp/topics/1791877753/",
+      "name_ja": "2027年 南城市新春マラソン大会の開催について",
+      "location": "南城市役所公共駐車場周辺 ・ 南城市",
+      "price": "有料"
     },
     {
       "id": "today-880e3aad",
@@ -1746,7 +2009,9 @@
       "first_seen": "2026-12-09",
       "image": "https://nagannu.com/wp/wp-content/uploads/2026/03/plan05.jpg",
       "image_credit": "圖：nagannu.com",
-      "image_credit_url": "https://nagannu.com/plan/whale-watching/"
+      "image_credit_url": "https://nagannu.com/plan/whale-watching/",
+      "name_ja": "（2027年1月〜2月）ナガンヌ島プチ上陸付き ホエールウォッチングツアー",
+      "location": "三重城港 ・ 沖縄県那覇市西３丁目２０"
     },
     {
       "id": "event-09fb1cac",
@@ -1765,7 +2030,9 @@
       "first_seen": "2026-12-16",
       "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev205_01_shurijo-castle-new-years.webp",
       "image_credit": "圖：oki-park.jp",
-      "image_credit_url": "https://oki-park.jp/shurijo/events/detail/11583"
+      "image_credit_url": "https://oki-park.jp/shurijo/events/detail/11583",
+      "location": "首里城公園",
+      "price": "須購買門票"
     },
     {
       "id": "event-ec33a5b4",
@@ -1784,7 +2051,10 @@
       "first_seen": null,
       "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366162.jpg",
       "image_credit": "圖：jalan.net",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "海中道路 初日の出",
+      "location": "沖繩縣宇流麻市海底道路",
+      "location_ja": "沖縄県うるま市　海中道路"
     },
     {
       "id": "event-5d62fa56",
@@ -1803,7 +2073,11 @@
       "first_seen": "2026-12-16",
       "image": "https://www.seawoodhotel.com/iidasangyo_2023/wp-content/uploads/2026/11/newyear_event_2027.jpg",
       "image_credit": "圖：seawoodhotel.com 官網",
-      "image_credit_url": "https://www.seawoodhotel.com/2026/11/info_20261130_01.html"
+      "image_credit_url": "https://www.seawoodhotel.com/2026/11/info_20261130_01.html",
+      "name_ja": "SEAWOOD HOTEL NEW YEARS DAY 2027 開催のお知らせ",
+      "location": "宮古島栗馬度假村海伍德宮古島飯店",
+      "location_ja": "宮古島来間リゾート シーウッドホテル ・ 宮古島",
+      "price": "免費"
     },
     {
       "id": "event-4eb1813b",
@@ -1822,7 +2096,11 @@
       "first_seen": "2026-11-26",
       "image": "https://www.kozapa-osi.jp/datas/news/images/1_020261116121143_0X24x.jpg",
       "image_credit": "圖：kozapa-osi.jp",
-      "image_credit_url": "https://www.kozapa-osi.jp/news/detail.php?id=610"
+      "image_credit_url": "https://www.kozapa-osi.jp/news/detail.php?id=610",
+      "name_ja": "おきなわ初日の出ヨガ 2027開催お申込み受付中",
+      "location": "古座信用金圓頂 / 沖繩市",
+      "location_ja": "コザしんきんドーム ・ 沖縄市",
+      "price": "有料"
     },
     {
       "id": "event-426e56ce",
@@ -1841,7 +2119,9 @@
       "first_seen": "2026-11-14",
       "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366163.jpg",
       "image_credit": "圖：jalan.net",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "沖縄県護国神社 初詣",
+      "location": "那覇市　沖縄県護国神社"
     },
     {
       "id": "event-e23b0634",
@@ -1857,7 +2137,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-26"
+      "first_seen": "2026-11-26",
+      "name_ja": "第9回 初日の出ヨガ 浦添のていだを浴びながら開催決定",
+      "location": "ANA BALL PARK 浦添 ・ 浦添市",
+      "price": "有料"
     },
     {
       "id": "event-671a7975",
@@ -1876,7 +2159,10 @@
       "first_seen": "2026-12-03",
       "image": "https://twin-line-hotel-yanbaru.jp/wp/wp-content/uploads/2026/02/TWIN-LINE-HOTEL-YANBARU-OKINAWA-JAPAN-Takibi-Bar-1024x770.jpg",
       "image_credit": "圖：twin-line-hotel-yanbaru.jp",
-      "image_credit_url": "https://twin-line-hotel-yanbaru.jp/post-1977/"
+      "image_credit_url": "https://twin-line-hotel-yanbaru.jp/post-1977/",
+      "name_ja": "桜と星座が彩る ガーデンの焚火ラウンジ",
+      "location": "TWIN-LINE HOTEL YANBARU OKINAWA JAPAN　GARDEN AREA ・ 沖縄県名護市幸喜１０８",
+      "price": "有料"
     },
     {
       "id": "event-6a348751",
@@ -1895,7 +2181,9 @@
       "first_seen": null,
       "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366166a.jpg",
       "image_credit": "圖：jalan.net",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "東崎 初日の出",
+      "location": "沖縄県与那国町　東崎"
     },
     {
       "id": "event-e73b27e0",
@@ -1914,7 +2202,9 @@
       "first_seen": "2026-11-15",
       "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366172a.jpg",
       "image_credit": "圖：jalan.net",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "普天満宮　初詣",
+      "location": "沖縄県宜野湾市　普天満宮"
     },
     {
       "id": "event-ace6ac05",
@@ -1933,7 +2223,9 @@
       "first_seen": "2026-11-19",
       "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366161a.jpg",
       "image_credit": "圖：jalan.net",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "波上宮 初詣",
+      "location": "那覇市　波上宮"
     },
     {
       "id": "event-20764b55",
@@ -1952,7 +2244,9 @@
       "first_seen": "2026-12-03",
       "image": "https://sesoko.hiltonjapan.co.jp/img/plans/up_img/restaurants/20261019085548_img_l.jpg",
       "image_credit": "圖：sesoko.hiltonjapan.co.jp",
-      "image_credit_url": "https://sesoko.hiltonjapan.co.jp/plans/restaurants/event/winter-sake-event"
+      "image_credit_url": "https://sesoko.hiltonjapan.co.jp/plans/restaurants/event/winter-sake-event",
+      "name_ja": "獺祭×Hilton Okinawa Sesoko Resort",
+      "location": "希爾頓沖繩瀨底度假村 - 沖繩縣國頭郡本部町 5750 Sesoko"
     },
     {
       "id": "event-f4cbea5a",
@@ -1968,7 +2262,11 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "name_ja": "2027元日エイサー演舞のご案内",
+      "location": "TWIN-LINE HOTEL YANBARU OKINAWA JAPAN 別館「花園區」 ・名護市",
+      "location_ja": "TWIN-LINE HOTEL YANBARU OKINAWA JAPAN　アネックス棟前「ガーデンエリア」 ・ 名護市",
+      "time": "20:00–20:20"
     },
     {
       "id": "today-7a4ee3ce",
@@ -2003,7 +2301,9 @@
       "first_seen": "2026-12-03",
       "image": "https://www.okinawakyoukai.jp/files/libs/1100/s/201812311622188758.jpg?1658888468",
       "image_credit": "圖：okinawakyoukai.jp",
-      "image_credit_url": "https://www.okinawakyoukai.jp/pages/21/"
+      "image_credit_url": "https://www.okinawakyoukai.jp/pages/21/",
+      "name_ja": "摩文仁・火と鐘のまつり",
+      "location": "沖縄平和祈念堂 ・ 沖縄県糸満市摩文仁４４８"
     },
     {
       "id": "event-5bdc3ced",
@@ -2022,7 +2322,9 @@
       "first_seen": "2026-12-03",
       "image": "https://ryukyuhotel.kenhotels.com/wp/wp-content/uploads/2026/07/8ee50fc61a594544e35c3e3c0af56338.jpg",
       "image_credit": "圖：ryukyuhotel.kenhotels.com",
-      "image_credit_url": "https://ryukyuhotel.kenhotels.com/news/122866"
+      "image_credit_url": "https://ryukyuhotel.kenhotels.com/news/122866",
+      "name_ja": "エイサーナイトビュッフェ",
+      "location": "琉球酒店及度假村名城海灘北翼 2F 大宴會廳 ・沖繩縣絲滿市名城 963"
     },
     {
       "id": "event-fa4f1124",
@@ -2041,7 +2343,9 @@
       "first_seen": "2026-12-03",
       "image": "https://ryukyuhotel.kenhotels.com/wp/wp-content/uploads/2026/10/6084bae5884c7884853a6bdda759ade9-1280x850.png",
       "image_credit": "圖：ryukyuhotel.kenhotels.com",
-      "image_credit_url": "https://ryukyuhotel.kenhotels.com/news/122231"
+      "image_credit_url": "https://ryukyuhotel.kenhotels.com/news/122231",
+      "name_ja": "RYUKYU GRAND LUNCH BUFFET ～New Year Holiday～",
+      "location": "琉球酒店度假村名城海灘自助餐廳「Nashiro」 沖繩縣絲滿市名城 963"
     },
     {
       "id": "event-c8185475",
@@ -2060,7 +2364,11 @@
       "first_seen": "2026-12-16",
       "image": "https://static.infomotion.app/erf/1796806640100_flyer-front.jpg",
       "image_credit": "圖：instagram.com",
-      "image_credit_url": "https://www.instagram.com/estinate_hotel_naha/reel/DgCwXslv1U5/"
+      "image_credit_url": "https://www.instagram.com/estinate_hotel_naha/reel/DgCwXslv1U5/",
+      "name_ja": "ISLAND CHAMPURU 2026-2027 COUNTDOWN",
+      "location": "沖繩那霸ESTINATE飯店（ESTINATE那霸飯店） ・那霸市",
+      "location_ja": "ESTINATE HOTEL沖縄那覇（エスティネートホテル那覇） ・ 那覇市",
+      "price": "有料"
     },
     {
       "id": "event-885c5270",
@@ -2079,7 +2387,10 @@
       "first_seen": null,
       "image": "https://cdn.jalan.jp/ou/d/cs/common/image/img_228_nophoto.jpg",
       "image_credit": "圖：jalan.net",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "桃林寺　除夜の鐘",
+      "location": "沖縄県石垣市　桃林寺",
+      "time": "24:00"
     },
     {
       "id": "event-46c8d6eb",
@@ -2098,7 +2409,9 @@
       "first_seen": "2026-12-09",
       "image": "https://prcdn.freetls.fastly.net/release_image/91059/53/91059-53-b95d31fd3a37cbbb88a1583278fdefbe-1920x1280.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
       "image_credit": "圖：haimurubushi.co.jp",
-      "image_credit_url": "https://www.haimurubushi.co.jp/news/9574"
+      "image_credit_url": "https://www.haimurubushi.co.jp/news/9574",
+      "name_ja": "日本最南端のアイランドビーチリゾートでイヤーエンド＆ニューイヤーを祝福する“癒やし”と“感動”の島時間",
+      "location": "Haimurubushi ・沖繩縣八重山郡竹富町小濱2930"
     },
     {
       "id": "event-f6c07e07",
@@ -2117,7 +2430,9 @@
       "first_seen": "2026-12-09",
       "image": "https://www.loisir-naha.com/datas/images/2026/12/03/0376f2c74a70003e2e9df80ac6ac01a0a587b7df.jpg",
       "image_credit": "圖：loisir-naha.com",
-      "image_credit_url": "https://www.loisir-naha.com/news/557/"
+      "image_credit_url": "https://www.loisir-naha.com/news/557/",
+      "name_ja": "ロワジールで過ごす、特別な年越し。カウントダウンパーティー＆新春イベント開催",
+      "location": "那霸羅伊斯飯店 1 樓大廳 / 沖繩縣那霸市西 3-2-1"
     },
     {
       "id": "event-3a24f483",
@@ -2136,7 +2451,10 @@
       "first_seen": "2026-12-16",
       "image": "https://www.kanucha.jp/document/uploads/2026/12/CD_non-balloon01.jpg",
       "image_credit": "圖：kanucha.jp",
-      "image_credit_url": "https://www.kanucha.jp/information/1716651"
+      "image_credit_url": "https://www.kanucha.jp/information/1716651",
+      "name_ja": "カウントダウンイベントNew Year Countdown 2026-2027開催決定",
+      "location": "卡努查度假村 卡努查灣飯店及別墅/卡努查高爾夫球場海濱游泳池 ・名護市",
+      "location_ja": "カヌチャリゾート　カヌチャベイホテル＆ヴィラズ／カヌチャゴルフコース　ビーチサイドプール ・ 名護市"
     },
     {
       "id": "event-aa4c6da8",
@@ -2155,7 +2473,10 @@
       "first_seen": null,
       "image": "https://www.terrace.co.jp/busena/archives/images/news/event/2025_newyear/2024_2025_b_ryukyu_utage_720_480_03.jpg",
       "image_credit": "圖：terrace.co.jp",
-      "image_credit_url": "https://www.terrace.co.jp/busena/news/post_55648.php"
+      "image_credit_url": "https://www.terrace.co.jp/busena/news/post_55648.php",
+      "name_ja": "琉球の宴 in 万国津梁館",
+      "location": "部瀨名露台萬國新旅館高峰會大廳 ・沖繩縣名護市喜瀨 1792",
+      "price": "有料"
     },
     {
       "id": "event-94e8f897",
@@ -2174,7 +2495,11 @@
       "first_seen": "2026-12-04",
       "image": "https://www.seawoodhotel.com/iidasangyo_2023/wp-content/uploads/2026/09/seawood_countdown_2027.jpg",
       "image_credit": "圖：seawoodhotel.com",
-      "image_credit_url": "https://www.seawoodhotel.com/2026/09/info_20260915.html"
+      "image_credit_url": "https://www.seawoodhotel.com/2026/09/info_20260915.html",
+      "name_ja": "SEAWOOD COUNTDOWN 20262027の詳細が決定しました",
+      "location": "龍宮屋水露台海伍德酒店/宮古島",
+      "location_ja": "SEAWOOD HOTEL　竜宮ハウス前 ウォーターテラス ・ 宮古島",
+      "price": "免費"
     },
     {
       "id": "event-b7ea358d",
@@ -2193,7 +2518,10 @@
       "first_seen": "2026-12-16",
       "image": "https://static.infomotion.app/erf/1796873228601_1028photo-001.jpg",
       "image_credit": "圖：ryukyuorion.kenhotels.com",
-      "image_credit_url": "https://ryukyuorion.kenhotels.com/news/434"
+      "image_credit_url": "https://ryukyuorion.kenhotels.com/news/434",
+      "name_ja": "ゆく寿司くる寿司★年末年始スペシャルランチビュッフェ",
+      "location": "THE ORION BEER DINING ・ 沖縄県那覇市安里１丁目２−２１ 1階",
+      "price": "有料"
     },
     {
       "id": "event-6a735b59",
@@ -2212,7 +2540,9 @@
       "first_seen": "2026-12-03",
       "image": "https://www.okinawa.oriental-hotels.com//datas/cache/images/2023/11/08/800x533_ea1e9d427fb5664c32c517a73e421e58_f3873747a132651fc21ca6736ab95887bfc4ef29.jpg",
       "image_credit": "圖：okinawa.oriental-hotels.com",
-      "image_credit_url": "https://www.okinawa.oriental-hotels.com/news/946/"
+      "image_credit_url": "https://www.okinawa.oriental-hotels.com/news/946/",
+      "name_ja": "年末年始イベント 2026-2027",
+      "location": "沖繩東方度假酒店及水療中心 ・沖繩縣名護市喜瀨 1490-1"
     },
     {
       "id": "event-7bd976fa",
@@ -2231,7 +2561,11 @@
       "first_seen": "2026-12-16",
       "image": "https://static.infomotion.app/erf/1797049163993_%E6%98%9F%E7%A9%BA%E3%81%AB%E3%81%8E%E3%82%8F%E3%81%86%E3%83%93%E3%82%AA%E3%82%B9%E3%81%AE%E4%B8%98.png",
       "image_credit": "圖：bios-hill.co.jp",
-      "image_credit_url": "https://www.bios-hill.co.jp/19605/"
+      "image_credit_url": "https://www.bios-hill.co.jp/19605/",
+      "name_ja": "星あそび in ビオスの丘夜空にぎわう星納め",
+      "location": "比奧斯山/宇流麻市",
+      "location_ja": "ビオスの丘 ・ うるま市",
+      "price": "有料"
     },
     {
       "id": "event-1751aca0",
@@ -2250,7 +2584,10 @@
       "first_seen": "2026-12-09",
       "image": "https://cdn.web.junglia.jp/media/file/c0ef8aa0-8f11-4d7b-99c9-4dce65b03f2b/nightfes_2MB.jpg",
       "image_credit": "圖：junglia.jp",
-      "image_credit_url": "https://junglia.jp/event/new-year-2026-2027"
+      "image_credit_url": "https://junglia.jp/event/new-year-2026-2027",
+      "name_ja": "年末年始の特別な時間を、大切な人と楽しもう  7日間連続で、ナイトフェスの開催が決定!",
+      "location": "Jungria沖繩/今歸仁村",
+      "location_ja": "ジャングリア沖縄 ・ 今帰仁村"
     },
     {
       "id": "event-e6cbffdd",
@@ -2269,7 +2606,9 @@
       "first_seen": "2026-12-03",
       "image": "https://cdn.web.junglia.jp/media/file/c0ef8aa0-8f11-4d7b-99c9-4dce65b03f2b/nightfes_2MB.jpg",
       "image_credit": "圖：junglia.jp",
-      "image_credit_url": "https://junglia.jp/event/new-year-2026-2027"
+      "image_credit_url": "https://junglia.jp/event/new-year-2026-2027",
+      "name_ja": "年末年始の特別な時間を、大切な人と楽しもう！ 7日間連続ナイトフェス",
+      "location": "Jungria沖繩 ・沖繩縣國頭郡今歸仁村Kuregayama 553-1"
     },
     {
       "id": "event-fb51be1b",
@@ -2288,7 +2627,11 @@
       "first_seen": "2026-12-16",
       "image": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/10/1228_%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E7%94%BB%E5%83%8F%E7%94%A8-1024x434.jpg",
       "image_credit": "圖：naha-palette.jp",
-      "image_credit_url": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/10/1228%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%9C%89%EF%BC%89.pdf"
+      "image_credit_url": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/10/1228%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%9C%89%EF%BC%89.pdf",
+      "name_ja": "2026 年 12 月 28 日月 琉球サクソンフォンアンサンブル 4th コンサート",
+      "location": "調色盤市民劇場/那霸市",
+      "location_ja": "パレット市民劇場 ・ 那覇市",
+      "price": "有料"
     },
     {
       "id": "event-5ecb2a18",
@@ -2307,7 +2650,10 @@
       "first_seen": "2026-12-16",
       "image": "https://ryukyushimpo.jp/tachyon/2026/11/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-11-14-163646_edit.png?fit=700%2C467",
       "image_credit": "圖：ryukyushimpo.jp",
-      "image_credit_url": "https://ryukyushimpo.jp/national/entry-5600746.html"
+      "image_credit_url": "https://ryukyushimpo.jp/national/entry-5600746.html",
+      "name_ja": "第11回おきなわ伝統芸能若衆芸術祭12月27日日琉球新報ホール",
+      "location": "琉球新寶館/那霸市",
+      "location_ja": "琉球新報ホール ・ 那覇市"
     },
     {
       "id": "event-983ef8fc",
@@ -2326,7 +2672,11 @@
       "first_seen": "2026-12-04",
       "image": "https://www.nahart.jp/userfiles/images/2026jisyukyosai/2612opera.JPG",
       "image_credit": "圖：nahart.jp",
-      "image_credit_url": "https://www.nahart.jp/stage/operaokinawastory/"
+      "image_credit_url": "https://www.nahart.jp/stage/operaokinawastory/",
+      "name_ja": "特別協賛35th沖縄セルラー電話株式会社金井喜久子生誕120年記念オペラ沖縄物語",
+      "location": "那霸文化藝術劇場 那霸大劇場 / 那霸市",
+      "location_ja": "那覇文化芸術劇場なはーと　大劇場 ・ 那覇市",
+      "price": "有料"
     },
     {
       "id": "event-fd71f987",
@@ -2345,7 +2695,11 @@
       "first_seen": "2026-12-10",
       "image": "https://i0.wp.com/api.okinawa-kougeinomori.jp/wp-content/uploads/2026/12/1000010062.png?resize=600%2C800&ssl=1",
       "image_credit": "圖：okinawa-kougeinomori.jp",
-      "image_credit_url": "https://okinawa-kougeinomori.jp/event/19555"
+      "image_credit_url": "https://okinawa-kougeinomori.jp/event/19555",
+      "name_ja": "おきなわポップマルシェ",
+      "location": "沖繩工藝之森入口館・豐見城市",
+      "location_ja": "おきなわ工芸の杜　エントランスホール ・ 豊見城市",
+      "price": "免費"
     },
     {
       "id": "event-83f1ea54",
@@ -2364,7 +2718,11 @@
       "first_seen": "2026-12-16",
       "image": "https://dorigin-www.ashibinaa.com/uploads/202611/a13d0246753dc44947f1a68fd1bf3c22.jpg",
       "image_credit": "圖：dorigin-www.ashibinaa.com",
-      "image_credit_url": "https://dorigin-www.ashibinaa.com/news_detail.html?code=1968"
+      "image_credit_url": "https://dorigin-www.ashibinaa.com/news_detail.html?code=1968",
+      "name_ja": "音を奏で、歴史を繋ぐ路次楽",
+      "location": "豐見城市沖繩奧特萊斯購物中心 Ashibinaa 大樓",
+      "location_ja": "沖縄アウトレットモール あしびなー館内 ・ 豊見城市",
+      "price": "免費"
     },
     {
       "id": "event-f0314d74",
@@ -2380,7 +2738,12 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "name_ja": "がらまん沖縄芝居公演",
+      "location": "宜野座村文化中心加拉曼會館/宜野座村",
+      "location_ja": "宜野座村文化センターがらまんホール ・ 宜野座村",
+      "price": "有料",
+      "time": "10:00"
     },
     {
       "id": "event-6589619d",
@@ -2399,7 +2762,9 @@
       "first_seen": "2026-12-03",
       "image": "https://fcryukyu.com/wp-content/uploads/2026/10/1027peacecupKV2.jpg",
       "image_credit": "圖：fcryukyu.com",
-      "image_credit_url": "https://fcryukyu.com/news/68808/"
+      "image_credit_url": "https://fcryukyu.com/news/68808/",
+      "name_ja": "沖縄インターナショナルピースカップ2026",
+      "location": "沖繩縣立體育公園 田徑場、足球場、金武町足球中心、沖繩縣內的各種設施・沖繩縣沖繩市檜根5-3-1"
     },
     {
       "id": "event-83292bbd",
@@ -2415,7 +2780,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-11-17"
+      "first_seen": "2026-11-17",
+      "name_ja": "令和7年度那覇市長賞受賞商品による1日限定マルシェ",
+      "location": "（Palette久茂地前交通廣場）",
+      "location_ja": "(パレットくもじ前交通広場)"
     },
     {
       "id": "event-755560f6",
@@ -2434,7 +2802,12 @@
       "first_seen": "2026-11-19",
       "image": "https://static.infomotion.app/erf/1794645320266_IMG_3854.jpeg",
       "image_credit": "圖：yume-music.rgr.jp",
-      "image_credit_url": "https://yume-music.rgr.jp/"
+      "image_credit_url": "https://yume-music.rgr.jp/",
+      "name_ja": "コンサートクリスマス・オラトリオバッハ作曲より",
+      "location": "那霸新都心基督教會/那霸市",
+      "location_ja": "那覇新都心キリスト教会 ・ 那覇市",
+      "price": "有料",
+      "time": "18:30"
     },
     {
       "id": "event-0f526c30",
@@ -2453,7 +2826,10 @@
       "first_seen": null,
       "image": "https://musical-toukenranbu.jp/s3/skiyaki/uploads/ckeditor/pictures/880961/content_TR_SRS26_MV_nocr.jpg",
       "image_credit": "圖：musical-toukenranbu.jp",
-      "image_credit_url": "https://musical-toukenranbu.jp/pages/shinkenranbusai2026"
+      "image_credit_url": "https://musical-toukenranbu.jp/pages/shinkenranbusai2026",
+      "name_ja": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～",
+      "location": "沖繩三得利競技場 ・沖繩縣沖繩市山內 1-16-1",
+      "price": "有料"
     },
     {
       "id": "event-423f8d55",
@@ -2472,7 +2848,12 @@
       "first_seen": "2026-12-16",
       "image": "https://www.nohgaku.or.jp/hubfs/LP/kata2026_winter/kata2026_winter_1.png",
       "image_credit": "圖：nohgaku.or.jp",
-      "image_credit_url": "https://www.nohgaku.or.jp/performance/kata2026_winter"
+      "image_credit_url": "https://www.nohgaku.or.jp/performance/kata2026_winter",
+      "name_ja": "能楽・空手・組踊 身体技法の型から紐解く日本文化の精神性 能楽特別公演",
+      "location": "國立劇場沖繩大劇場 / 浦添市",
+      "location_ja": "国立劇場おきなわ 大劇場 ・ 浦添市",
+      "price": "有料",
+      "time": "14:00"
     },
     {
       "id": "event-0a05167b",
@@ -2491,7 +2872,12 @@
       "first_seen": "2026-12-04",
       "image": "https://www.nt-okinawa.or.jp/images/performance/20261101105444_00001.jpg",
       "image_credit": "圖：nt-okinawa.or.jp",
-      "image_credit_url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2879"
+      "image_credit_url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2879",
+      "name_ja": "第一回 琉球古典音楽 喜納吏一 独演会",
+      "location": "國立劇場沖繩小劇場 / 浦添市",
+      "location_ja": "国立劇場おきなわ　小劇場 ・ 浦添市",
+      "price": "有料",
+      "time": "14:00"
     },
     {
       "id": "event-9e219a6d",
@@ -2510,7 +2896,11 @@
       "first_seen": "2026-12-04",
       "image": "https://www.motobu-ka.com/new2019/wp-content/uploads/2026/11/8074147dceb00de4fe2e544a1dc292b0-718x1024.jpeg",
       "image_credit": "圖：motobu-ka.com",
-      "image_credit_url": "https://www.motobu-ka.com/event_info/event_info-post-3315/"
+      "image_credit_url": "https://www.motobu-ka.com/event_info/event_info-post-3315/",
+      "name_ja": "第26回もとぶ観光文化フェスタ むとぅぶの伝統芸能祭",
+      "location": "本部文化交流中心/本部町",
+      "location_ja": "もとぶ文化交流センター ・ 本部町",
+      "time": "17:00"
     },
     {
       "id": "event-1854e886",
@@ -2529,7 +2919,11 @@
       "first_seen": "2026-12-04",
       "image": "https://oflp.jp/wp-content/uploads/2026/11/image1-725x1024.jpeg",
       "image_credit": "圖：oflp.jp",
-      "image_credit_url": "https://oflp.jp/event_info/3942.html"
+      "image_credit_url": "https://oflp.jp/event_info/3942.html",
+      "name_ja": "みやとり御嶽 結いあかり 竹灯籠の灯りがつなぐ、地域の絆",
+      "location": "宮鳥御嶽　駐車場 ・ 石垣島",
+      "price": "免費",
+      "time": "6:00"
     },
     {
       "id": "event-db252920",
@@ -2548,7 +2942,9 @@
       "first_seen": "2026-12-16",
       "image": "https://shurijocastle.okinawa/wp-content/uploads/2026/11/%E9%A6%96%E9%87%8C%E5%9F%8E%E5%BE%A9%E8%88%88%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%90%E3%83%B3%EF%BC%88%E7%9F%B3%E5%9E%A3%EF%BC%89-1095x1536.jpg",
       "image_credit": "圖：shurijocastle.okinawa",
-      "image_credit_url": "https://shurijocastle.okinawa/events/9593/"
+      "image_credit_url": "https://shurijocastle.okinawa/events/9593/",
+      "name_ja": "首里城復興キャラバン＜石垣島＞",
+      "location": "石垣市健康福祉中心 ・沖繩縣石垣市東野城 1357-1"
     },
     {
       "id": "event-33926008",
@@ -2567,7 +2963,9 @@
       "first_seen": "2026-12-19",
       "image": "https://prcdn.freetls.fastly.net/release_image/76018/34/76018-34-0502887955559bc17d28083945d584cc-2576x1449.jpg",
       "image_credit": "圖：prtimes.jp",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "冬限定のプラントベース白味噌シチューとクリームパスタに沖縄の藻「うま藻」 大泉工場「1110 CAFE/BAKERY」で12月25日まで",
+      "location": "株式会社AlgaleX"
     },
     {
       "id": "event-09236a7c",
@@ -2586,7 +2984,11 @@
       "first_seen": "2026-12-16",
       "image": "https://image-cdn.aeonmall.jp/uploads/2a943c5e-0dfc-4f64-86dd-c6ba787580c0.jpg?width=1200&amp",
       "image_credit": "圖：okinawarycom.aeonmall.jp",
-      "image_credit_url": "https://okinawarycom.aeonmall.jp/event/0ff4759f-9681-4471-8827-ce110316fbbf"
+      "image_credit_url": "https://okinawarycom.aeonmall.jp/event/0ff4759f-9681-4471-8827-ce110316fbbf",
+      "name_ja": "星空観賞12月24日(木) 聖夜の夜空 スーパームーンをたのしもう",
+      "location": "永旺夢樂城沖繩來客夢 5F Stage Sky / 北中城村",
+      "location_ja": "イオンモール沖縄ライカム　5F ステージスカイ ・ 北中城村",
+      "time": "19:30–20:30"
     },
     {
       "id": "event-f07a96a2",
@@ -2602,7 +3004,9 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "name_ja": "クリスマスナイトガーデン",
+      "location": "K's Fun Garden ・ 沖縄県国頭郡今帰仁村勢理客３０６−３"
     },
     {
       "id": "event-5953c2b5",
@@ -2618,7 +3022,9 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "name_ja": "セラーレ アイランドビュッフェ",
+      "location": "沖繩瀨良垣島凱悅酒店 ・沖繩縣國頭郡恩納村瀨良垣 1108"
     },
     {
       "id": "event-3e183255",
@@ -2637,7 +3043,11 @@
       "first_seen": "2026-12-09",
       "image": "https://static.infomotion.app/erf/1796471469060_Magic＆Jazz-Christmas～-聖夜を彩るマジック＆ジャズディナー～チラシ.jpg",
       "image_credit": "圖：southernbeach-okinawa.com",
-      "image_credit_url": "https://www.southernbeach-okinawa.com/news/69/"
+      "image_credit_url": "https://www.southernbeach-okinawa.com/news/69/",
+      "name_ja": "【12/24・25の2日間限定】Magic＆Jazz Christmas～ 聖夜を彩るマジック＆ジャズディナー～",
+      "location": "海景餐廳「Rail」沖繩縣絲滿市西崎町1-6-1",
+      "price": "有料",
+      "time": "18:00"
     },
     {
       "id": "event-9b934c48",
@@ -2656,7 +3066,9 @@
       "first_seen": "2026-12-16",
       "image": "https://haraiso.gallery/wp-content/uploads/2026/12/680-390_syogatsu2026.jpg",
       "image_credit": "圖：haraiso.gallery",
-      "image_credit_url": "https://haraiso.gallery/exhibition/%e3%80%90gallery%e3%81%af%e3%82%89%e3%81%84%e3%81%9d%e8%ad%98%e5%90%8d%e5%9c%92%e3%80%91%e3%81%8a%e6%ad%a3%e6%9c%88%e3%81%ae%e6%ba%96%e5%82%99%e5%b8%82-2026/"
+      "image_credit_url": "https://haraiso.gallery/exhibition/%e3%80%90gallery%e3%81%af%e3%82%89%e3%81%84%e3%81%9d%e8%ad%98%e5%90%8d%e5%9c%92%e3%80%91%e3%81%8a%e6%ad%a3%e6%9c%88%e3%81%ae%e6%ba%96%e5%82%99%e5%b8%82-2026/",
+      "name_ja": "【Galleryはらいそ識名園】お正月の準備市 2026",
+      "location": "賴莊識名園畫廊 / 沖繩縣那霸市真納奇 41-5"
     },
     {
       "id": "event-dac1370e",
@@ -2675,7 +3087,11 @@
       "first_seen": "2026-12-16",
       "image": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/12/1223_%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E7%94%BB%E5%83%8F%E7%94%A8-2.jpg",
       "image_credit": "圖：naha-palette.jp",
-      "image_credit_url": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/10/1223%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%9C%89%EF%BC%89.pdf"
+      "image_credit_url": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/10/1223%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%9C%89%EF%BC%89.pdf",
+      "name_ja": "2026 年 12 月 23 日水 合唱団アーテム結成20周年 クリスマスコンサート",
+      "location": "調色盤市民劇場/那霸市",
+      "location_ja": "パレット市民劇場 ・ 那覇市",
+      "price": "有料"
     },
     {
       "id": "event-786f7780",
@@ -2694,7 +3110,9 @@
       "first_seen": "2026-12-03",
       "image": "https://twin-line-hotel-yanbaru.jp/wp/wp-content/uploads/2026/09/Christmas-yoko-1024x683.jpg",
       "image_credit": "圖：twin-line-hotel-yanbaru.jp",
-      "image_credit_url": "https://twin-line-hotel-yanbaru.jp/post-1883/"
+      "image_credit_url": "https://twin-line-hotel-yanbaru.jp/post-1883/",
+      "name_ja": "クリスマスのラウンジで愉しむ特別な夜『Christmas Sparkle Night Lounge』",
+      "location": "TWIN-LINE HOTEL YANBARU OKINAWA JAPAN 飯店大樓 1F SESSION LOUNGE ・沖繩縣名護市 Koki 108"
     },
     {
       "id": "event-fb1d0482",
@@ -2710,7 +3128,9 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-01"
+      "first_seen": "2026-12-01",
+      "name_ja": "MIYAKO GALAXY-DOMEのスター・ナビゲーターと楽しむ「第5回 88星座イルミネーション2026」開催",
+      "time": "17:50"
     },
     {
       "id": "today-600c1663",
@@ -2729,6 +3149,21 @@
       "first_seen": null
     },
     {
+      "id": "weather-2fe620fd",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週日有雨、週一多雲、週二多雲、週三有雨、週四多雲時晴、週五有雨、週六多雲；氣溫約 16～24°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-12-20",
+      "date_end": null,
+      "area": "全島",
+      "category": "天氣",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false
+    },
+    {
       "id": "event-e5eb4ad7",
       "kind": "event",
       "title": "雲端中節",
@@ -2742,7 +3177,11 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "name_ja": "ゆいんちゅ祭",
+      "location": "Bar Collaboration Grande中城村店/中城村",
+      "location_ja": "バルコラボグランデ中城店 ・ 中城村",
+      "price": "免費"
     },
     {
       "id": "event-784224ec",
@@ -2761,7 +3200,11 @@
       "first_seen": null,
       "image": "https://www.okinawa100k.jp/2026/wp-content/uploads/2026/06/header_banner2.jpg",
       "image_credit": "圖：okinawa100k.jp",
-      "image_credit_url": "https://www.okinawa100k.jp/outline/"
+      "image_credit_url": "https://www.okinawa100k.jp/outline/",
+      "name_ja": "大会要項 | 第9回沖縄100Kウルトラマラソン公式",
+      "location": "米子浜公園、絲滿市政府、古斯庫路公園/與那原町",
+      "location_ja": "与那古浜公園、糸満市役所、グスクロード公園 ・ 与那原町",
+      "price": "有料"
     },
     {
       "id": "event-52eb821e",
@@ -2777,7 +3220,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-26"
+      "first_seen": "2026-11-26",
+      "name_ja": "【中央図書館】クリスマスわくわくこども会",
+      "location": "那霸市中央社區中心會館（那霸市中央圖書館2樓） *沒有專用停車場。請使用大眾運輸工具。",
+      "location_ja": "那覇市中央公民館ホール(那覇市立中央図書館2階)※専用駐車場はありません。公共交通機関のご利用をお願いします。"
     },
     {
       "id": "event-32231251",
@@ -2796,7 +3242,10 @@
       "first_seen": "2026-12-16",
       "image": "https://www.vill.yomitan.okinawa.jp/material/images/group/39/yamaimo.jpg",
       "image_credit": "圖：vill.yomitan.okinawa.jp",
-      "image_credit_url": "https://www.vill.yomitan.okinawa.jp/soshiki/einochisan/6989.html"
+      "image_credit_url": "https://www.vill.yomitan.okinawa.jp/soshiki/einochisan/6989.html",
+      "name_ja": "第15回山芋スーブチャンピオン大会開催のお知らせ",
+      "location": "JA雲太集仙花城/讀谷村前",
+      "location_ja": "JAゆんた集選果場前 ・ 読谷村"
     },
     {
       "id": "event-58fb7707",
@@ -2815,7 +3264,11 @@
       "first_seen": "2026-12-10",
       "image": "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x10000:format=jpg/path/s28712f9d12a0fc1c/image/i60d50ed359822ff2/version/1762960100/image.jpg",
       "image_credit": "圖：akahachi.jimdofree.com 官網",
-      "image_credit_url": "https://akahachi.jimdofree.com/"
+      "image_credit_url": "https://akahachi.jimdofree.com/",
+      "name_ja": "現代版組踊オヤケアカハチ太陽てぃだの乱",
+      "location": "石垣島市民會堂大禮堂 / 石垣島",
+      "location_ja": "石垣市民会館大ホール ・ 石垣島",
+      "time": "10:00"
     },
     {
       "id": "event-2d1e47aa",
@@ -2834,7 +3287,9 @@
       "first_seen": "2026-11-09",
       "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev152_01_okinawa-ultra-marathon.webp",
       "image_credit": "圖：visitokinawajapan.com",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "location": "與那古濱公園（本島南部）",
+      "price": "須購買門票"
     },
     {
       "id": "event-fcdb9b14",
@@ -2853,7 +3308,10 @@
       "first_seen": "2026-11-19",
       "image": "https://static.infomotion.app/erf/1794613865438_261220pianolive.jpg",
       "image_credit": "圖：instagram.com",
-      "image_credit_url": "https://www.instagram.com/yokonopiano/"
+      "image_credit_url": "https://www.instagram.com/yokonopiano/",
+      "name_ja": "ヨコノピアノスクールピアノライブ",
+      "location": "名護市立中央図書館 ・ 名護市",
+      "price": "免費"
     },
     {
       "id": "event-80604dc9",
@@ -2872,7 +3330,11 @@
       "first_seen": "2026-12-16",
       "image": "https://static.infomotion.app/erf/1796980437029_IG_feed01.jpeg",
       "image_credit": "圖：instagram.com",
-      "image_credit_url": "https://www.instagram.com/npo.cousa/"
+      "image_credit_url": "https://www.instagram.com/npo.cousa/",
+      "name_ja": "やんばるの森と、せかいの冬と。ちいさな探究クリスマス",
+      "location": "納戈諾瓦 - 納戈諾瓦 - 名護市",
+      "location_ja": "nagonova - ナゴノバ - ・ 名護市",
+      "price": "有料"
     },
     {
       "id": "event-d5ab13c7",
@@ -2891,7 +3353,11 @@
       "first_seen": "2026-12-04",
       "image": "https://www.yonabaru.okinawa/userfiles/images/261220_ryukyubuyou2.jpg",
       "image_credit": "圖：yonabaru.okinawa",
-      "image_credit_url": "https://www.yonabaru.okinawa/event/1794745467/"
+      "image_credit_url": "https://www.yonabaru.okinawa/event/1794745467/",
+      "name_ja": "子ども伝統芸能公演 渡嘉敷本流守藝の會 踊てぃ奏でてぃ語りあしぶさ",
+      "location": "與那原町上森金地會館/與那原町",
+      "location_ja": "与那原町上の森かなちホール ・ 与那原町",
+      "price": "有料"
     },
     {
       "id": "event-dfd68cf7",
@@ -2907,7 +3373,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "name_ja": "ウェルネスイベント | 第二回 瀬良垣アイランド ラン&ウォーク",
+      "location": "沖繩瀨良垣島凱悅酒店 ・沖繩縣國頭郡恩納村瀨良垣 1108",
+      "price": "有料"
     },
     {
       "id": "event-ae6f4bda",
@@ -2926,7 +3395,11 @@
       "first_seen": "2026-12-10",
       "image": "https://okicul-pr.jp/200_/300_/5b8d691658e0303bf2c21ca5b1a653a29bede97e.jpg",
       "image_credit": "圖：okicul-pr.jp",
-      "image_credit_url": "https://okicul-pr.jp/200_/300_/2026-10-01-10-22.html"
+      "image_credit_url": "https://okicul-pr.jp/200_/300_/2026-10-01-10-22.html",
+      "name_ja": "令和年度首里城正殿完成記念事業首里城漫才ぐすーじさびら",
+      "location": "沖繩縣立博物館美術館（Okimyu）講堂 / 那霸市",
+      "location_ja": "沖縄県立博物館・美術館（おきみゅー）講堂 ・ 那覇市",
+      "price": "有料"
     },
     {
       "id": "event-68dbe9eb",
@@ -2945,7 +3418,10 @@
       "first_seen": "2026-12-18",
       "image": "https://static.infomotion.app/erf/1796001247488_kumejima_asaichi_yoko_v10.png",
       "image_credit": "圖：kumejima-dmo.or.jp",
-      "image_credit_url": "https://kumejima-dmo.or.jp/asaichi/"
+      "image_credit_url": "https://kumejima-dmo.or.jp/asaichi/",
+      "name_ja": "くめじま朝市",
+      "location": "町味島館 ・沖繩縣島尻郡久米島町中泊966-33",
+      "price": "免費"
     },
     {
       "id": "event-1a4fae55",
@@ -2964,7 +3440,11 @@
       "first_seen": "2026-12-16",
       "image": "https://oki-park.jp/userfiles/images/HP%285%29.jpeg",
       "image_credit": "圖：oki-park.jp",
-      "image_credit_url": "https://oki-park.jp/shurijo/events/detail/11582"
+      "image_credit_url": "https://oki-park.jp/shurijo/events/detail/11582",
+      "name_ja": "すいまーいラン2026 開催のお知らせ12/20",
+      "location": "首里城週邊（守禮門起點、終點） ・那霸市",
+      "location_ja": "首里城周辺(守礼門スタート&ゴール) ・ 那覇市",
+      "time": "7:30"
     },
     {
       "id": "event-32fde4ae",
@@ -2983,7 +3463,12 @@
       "first_seen": null,
       "image": "https://static.infomotion.app/1793159050855_%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%EF%BC%88%E6%B7%BB%E4%BB%98%E7%94%A8%EF%BC%89.png",
       "image_credit": "圖：tomigusuku-taiikukan.com",
-      "image_credit_url": "https://www.tomigusuku-taiikukan.com/notice/6719-2/"
+      "image_credit_url": "https://www.tomigusuku-taiikukan.com/notice/6719-2/",
+      "name_ja": "令和8年度とみんちゅ手作り市",
+      "location": "東京巴士競技場和豐見城市體育館 / 豐見城市",
+      "location_ja": "東京バスアリーナとみぐすく（豊見城市民体育館） ・ 豊見城市",
+      "price": "免費",
+      "time": "10:30–15:00"
     },
     {
       "id": "event-095c5e1c",
@@ -2999,22 +3484,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "weather-baceaf40",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週六有雨、週日有雨、週一多雲、週二多雲、週三有雨、週四多雲時晴、週五有雨；氣溫約 16～24°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-12-19",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
-      "local_life": false,
-      "vibe": false
+      "first_seen": "2026-12-16",
+      "name_ja": "12/20日自然畑マルシェ開催",
+      "location": "西原澤藤馬爾凱/西原町",
+      "location_ja": "西原さわふじマルシェ ・ 西原町"
     },
     {
       "id": "news-82dbef80",
@@ -3255,42 +3728,9 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "event-a4831e2a",
-      "kind": "event",
-      "title": "門票現已發售三井住友保險財團第 1113 屆吉野直子與池松博二重奏音樂會",
-      "summary": "世界著名的吉野直子和池松浩的二重奏音樂會將舉行。享受豎琴和低音提琴創造的豐富音調和美妙的和諧。\n門票在 Yurateku 發售。請與您的家人一起來。\n\n演奏會傳單表\n\n演奏會傳單背面\n\n日期和時間\n2026 年 12 月 19 日星期六…",
-      "source": "okimeguri",
-      "url": "https://www.city.uruma.lg.jp/3001007000/event/p000295.html",
-      "date": "2026-12-19",
-      "date_end": "2026-12-19",
-      "area": "中部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-10",
-      "image": "https://www.city.uruma.lg.jp/images/11037/risaitaruomote.jpg",
-      "image_credit": "圖：city.uruma.lg.jp",
-      "image_credit_url": "https://www.city.uruma.lg.jp/3001007000/event/p000295.html"
-    },
-    {
-      "id": "event-b00cef0a",
-      "kind": "event",
-      "title": "購物街活動第33屆感恩節慈善跳蚤市集",
-      "summary": "關於第33屆慈善跳蚤市場感恩節\n \n這是浦添市商店街協會浦添市廳街協會發布的活動公告。\n\n第 33 屆慈善跳蚤市場感恩節將於 2026 年 12 月 19 日星期六上午 10 點舉行。\n\n還會有抽獎活動，聖誕老公公也會來。\n\n我們期待您的…",
-      "source": "okimeguri",
-      "url": "https://www.city.urasoe.lg.jp/doc/2026120700079/",
-      "date": "2026-12-19",
-      "date_end": "2026-12-19",
-      "area": "南部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": true,
-      "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "name_ja": "🎄 ハンドメイドクリスマス テトテ市",
+      "location": "沖繩縣體育公園分競技場 / 沖繩縣沖繩市日根 5-3-1"
     },
     {
       "id": "event-6d84b847",
@@ -3309,7 +3749,10 @@
       "first_seen": null,
       "image": "https://www.tms-news.jp/assets/img/common/other/fb_image.jpg",
       "image_credit": "圖：tms-news.jp 官網",
-      "image_credit_url": "https://www.tms-news.jp/whalewatching/"
+      "image_credit_url": "https://www.tms-news.jp/whalewatching/",
+      "name_ja": "ホエールウォッチング",
+      "location": "那霸三重城港 / 沖繩縣那霸市西 3-20",
+      "price": "有料"
     },
     {
       "id": "event-81ea63dc",
@@ -3328,7 +3771,9 @@
       "first_seen": "2026-12-04",
       "image": "https://www.neopark.co.jp/wp-content/uploads/2026/11/S__223936528_0-750x1061.jpg",
       "image_credit": "圖：neopark.co.jp",
-      "image_credit_url": "https://www.neopark.co.jp/topics/35411/"
+      "image_credit_url": "https://www.neopark.co.jp/topics/35411/",
+      "name_ja": "コウモリ展～あれはなんだ！？そう、そのすがたはコウモリ～",
+      "location": "Neo Park 沖繩本館 1F / 沖繩縣名護市名護市 4607-41"
     },
     {
       "id": "event-9337b841",
@@ -3347,26 +3792,10 @@
       "first_seen": "2026-11-25",
       "image": "https://static.infomotion.app/erf/1795152231688_東南植物楽園-クリスマス年末年始イベント.jpg",
       "image_credit": "圖：southeast-botanical.jp",
-      "image_credit_url": "https://www.southeast-botanical.jp/christmas_newyear/"
-    },
-    {
-      "id": "event-d9411b21",
-      "kind": "event",
-      "title": "聖誕爺爺爵士樂團成人音樂會",
-      "summary": "爺爺爵士樂團音樂會\n日期：2026 年 12 月 19 日星期六 17:00 開門 18:00 開始\n地點 北谷 Nirai 中心 金井大廳\n門票：提前指定席：大人3,000日圓、高中生以下1,500日圓、僅限售票\n自由席 成人 2,50…",
-      "source": "okimeguri",
-      "url": "https://www.chatan.jp/kosodate/plaza/kanaihole/jisyubunkajigyou/reiwa8nendo/grandpa.html",
-      "date": "2026-12-19",
-      "date_end": "2026-12-19",
-      "area": "中部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-04",
-      "image": "https://www.chatan.jp/kosodate/plaza/kanaihole/jisyubunkajigyou/reiwa8nendo/grandpa.images/grandpatirasi2.png",
-      "image_credit": "圖：chatan.jp",
-      "image_credit_url": "https://www.chatan.jp/kosodate/plaza/kanaihole/jisyubunkajigyou/reiwa8nendo/grandpa.html"
+      "image_credit_url": "https://www.southeast-botanical.jp/christmas_newyear/",
+      "name_ja": "クリスマス・年末年始　Special Night2026-2027",
+      "location": "美麗屋公園 沖繩東南植物園 ・沖繩縣沖繩市千花2146",
+      "price": "有料"
     },
     {
       "id": "event-d70b7e0c",
@@ -3385,7 +3814,9 @@
       "first_seen": "2026-11-09",
       "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev153_01_chirstmas-fantasy.webp",
       "image_credit": "圖：xmas-fantasy.com",
-      "image_credit_url": "https://www.xmas-fantasy.com/english.html#china2"
+      "image_credit_url": "https://www.xmas-fantasy.com/english.html#china2",
+      "location": "沖繩兒童王國",
+      "price": "須購買門票"
     },
     {
       "id": "event-7aa72837",
@@ -3404,83 +3835,10 @@
       "first_seen": "2026-12-19",
       "image": "https://prcdn.freetls.fastly.net/release_image/99487/1158/99487-1158-f58da5566fdb4670fa006030bd1c745e-1840x1228.jpg",
       "image_credit": "圖：prtimes.jp",
-      "image_credit_url": ""
-    },
-    {
-      "id": "event-36dc2a11",
-      "kind": "event",
-      "title": "組舞表演 忠臣偽裝（組舞舞蹈表演）",
-      "summary": "日期和時間\n演出日期2026/12/19（星期六）\n\n開始時間 14:00\n關門時間\n\n地點 大劇院\n入場費\n成人 4,000日圓 高中生以下 3歲以上 1,000日圓 大學生 2,000日元\n\n購買門票\n性能細節\n作為結束這一年的恰當方…",
-      "source": "okimeguri",
-      "url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2816",
-      "date": "2026-12-19",
-      "date_end": "2026-12-19",
-      "area": "南部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": null,
-      "image": "https://www.nt-okinawa.or.jp/images/performance/261219_omote.jpg",
-      "image_credit": "圖：nt-okinawa.or.jp",
-      "image_credit_url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2816"
-    },
-    {
-      "id": "event-9a1955de",
-      "kind": "event",
-      "title": "第3屆沖繩縣宜野座溫泉美食健行之旅",
-      "summary": "在第一屆和第二屆中，我們的整體滿意度均排名第一，第一屆獲得了首次場地特別獎，第二屆獲得了大獎。此外，為了表彰我們在過去的活動中所做的努力，我們也被認證為ONSEN美食大使。這次，我們將在沖繩縣宜野座舉辦第三屆溫泉美食健行。\n\n第三版中，課…",
-      "source": "okimeguri",
-      "url": "https://onsen-gastronomy.com/eventinfo/ginoza-20261212/",
-      "date": "2026-12-19",
-      "date_end": "2026-12-19",
-      "area": "北部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": null,
-      "image": "https://onsen-gastronomy.com/wp-content/uploads/2026/10/e27a9060de91d1d0e5b27df50fc71648.jpg",
-      "image_credit": "圖：onsen-gastronomy.com",
-      "image_credit_url": "https://onsen-gastronomy.com/eventinfo/ginoza-20261212/"
-    },
-    {
-      "id": "event-2f691650",
-      "kind": "event",
-      "title": "第2次濱比嘉/恆座任務",
-      "summary": "這是一場以宇流麻市濱比嘉島和平安座島為背景的體驗活動，您可以拿著地圖獨自在島嶼上散步。\n看著地圖，您將參觀遍布島上的迷人體驗點和中途停留點。\n走哪條路線、去哪裡、獲得什麼體驗，都由你自己決定。\n透過團隊制定策略、在名勝古蹟停留或在多個景點…",
-      "source": "okimeguri",
-      "url": "https://www.promo-uruma.com/team_quest/hamahiga_henza",
-      "date": "2026-12-19",
-      "date_end": "2026-12-19",
-      "area": "中部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-19",
-      "image": "https://kandigi.s3.ap-northeast-1.amazonaws.com/images/event/%5B7179%5D%5B1%5D%E7%AC%AC2%E5%9B%9E_%E3%81%AF%E3%81%BE%E3%81%B2%E3%81%8C%E3%81%B8%E3%82%93%E3%81%96%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88.png",
-      "image_credit": "圖：promo-uruma.com",
-      "image_credit_url": "https://www.promo-uruma.com/team_quest/hamahiga_henza"
-    },
-    {
-      "id": "event-0cdba157",
-      "kind": "event",
-      "title": "第29次若手田觀賞會",
-      "summary": "第29届若馆田观赏会将于12月举行。\n\n小冊子\n\n\n\n去看若手田的聚会是什么？\n相传冬至这一天，太阳重生，我们聚集在世界遗产中城城遗址，迎接和礼赞日出时的年轻太阳，祈祷中城村和北中城村的永恒发展，培养生存的力量。\n\n\n\n日期和時間\n202…",
-      "source": "okimeguri",
-      "url": "https://www.nakagusuku-jo.jp/6577.html",
-      "date": "2026-12-19",
-      "date_end": "2026-12-19",
-      "area": "中部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-10",
-      "image": "https://www.nakagusuku-jo.jp/wp-content/uploads/2026/11/wakateda_2026a.webp",
-      "image_credit": "圖：nakagusuku-jo.jp",
-      "image_credit_url": "https://www.nakagusuku-jo.jp/6577.html"
+      "image_credit_url": "",
+      "name_ja": "【沖縄県5店舗目】県内初導入のFIT-VOICE、ゴルフ・O2ルーム・H2ルームまで完備!運動が得意じゃなくても大丈夫!まずは気分転換から!FIT-EASY 北谷店 1/13(水)グランドオープン決定",
+      "location": "菲特易有限公司",
+      "location_ja": "フィットイージー株式会社"
     },
     {
       "id": "event-51ee3a5e",
@@ -3499,7 +3857,9 @@
       "first_seen": null,
       "image": "https://ryukyuhotel.kenhotels.com/wp/wp-content/uploads/2026/10/37cc24f0ca17115dc14c27779358d3a7-1280x850.jpg",
       "image_credit": "圖：ryukyuhotel.kenhotels.com",
-      "image_credit_url": "https://ryukyuhotel.kenhotels.com/news/122200"
+      "image_credit_url": "https://ryukyuhotel.kenhotels.com/news/122200",
+      "name_ja": "RYUKYU GRAND LUNCH BUFFET ～Holiday Season～",
+      "location": "琉球酒店度假村名城海灘 / 沖繩縣絲滿市名城 963"
     },
     {
       "id": "event-d34b3868",
@@ -3518,7 +3878,10 @@
       "first_seen": "2026-12-19",
       "image": "https://static.infomotion.app/erf/1796706169841_チラシ表.jpg",
       "image_credit": "圖：prtimes.com",
-      "image_credit_url": "https://prtimes.com/main/html/rd/p/000000001.000196430.html"
+      "image_credit_url": "https://prtimes.com/main/html/rd/p/000000001.000196430.html",
+      "name_ja": "海風かおる 南大東の恵みフェスタ",
+      "location": "Uhuruf ・沖繩縣那霸市久茂地 1-1-1",
+      "price": "免費"
     },
     {
       "id": "event-a25a8548",
@@ -3537,7 +3900,9 @@
       "first_seen": "2026-12-09",
       "image": "https://oki-park.jp/userfiles/images/wintersp_bana.png",
       "image_credit": "圖：oki-park.jp",
-      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11540"
+      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11540",
+      "name_ja": "海洋博美ら海ウィンタースペシャル2026～2027",
+      "location": "海洋博公園海洋文化博物館、沖繩鄉土村莊遊久所、美麗島植物園（熱帶夢想中心）、沖繩美麗海水族 沖繩縣國頭郡本部町石川 424"
     },
     {
       "id": "event-8e313919",
@@ -3556,45 +3921,11 @@
       "first_seen": "2026-12-16",
       "image": "https://oki-park.jp/userfiles/images/20261219-01.jpg",
       "image_credit": "圖：oki-park.jp",
-      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11587"
-    },
-    {
-      "id": "event-db38b6c7",
-      "kind": "event",
-      "title": "活動資訊 2026年12月19日（星期六）總部城鎮步行遊覽琉球舞蹈觀賞派對",
-      "summary": "總部鎮步行遊覽琉球舞蹈觀賞派對\n这是南风原町观光协会关于与当地导游一起徒步游览本部町的通知。\n\n總部鎮步行傳單\n\n在当地导游的带领下，悠闲地漫步穿过以笠织而闻名的本部村。参观本部社区中心内残留的佛坛、本部堂内部以及石狮，了解本部的历史。除…",
-      "source": "okimeguri",
-      "url": "https://www.town.haebaru.lg.jp/site/kankou/20515.html",
-      "date": "2026-12-19",
-      "date_end": "2026-12-19",
-      "area": "南部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-04",
-      "image": "https://www.town.haebaru.lg.jp/uploaded/image/7609.png",
-      "image_credit": "圖：town.haebaru.lg.jp",
-      "image_credit_url": "https://www.town.haebaru.lg.jp/site/kankou/20515.html"
-    },
-    {
-      "id": "event-9ea9c002",
-      "kind": "event",
-      "title": "沖繩鄉土傳統藝能藝名櫻花Eisa",
-      "summary": "12月19日星期六，傳統表演藝術舞台將在海洋博公園沖繩當地村莊舉行。\n這次，由慶祝成立30週年的名王大學Eisa圈Meio Eisa進行表演。雄渾的鼓聲和華麗的舞蹈將演繹出震撼人心的演出。\n此外，下午的演出結束後，還將舉辦太鼓體驗工作坊。…",
-      "source": "okimeguri",
-      "url": "https://oki-park.jp/kaiyohaku/events/detail/11588",
-      "date": "2026-12-19",
-      "date_end": "2026-12-19",
-      "area": "北部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": true,
-      "vibe": false,
-      "first_seen": "2026-12-16",
-      "image": "https://oki-park.jp/userfiles/images/meioueisa2.jpg",
-      "image_credit": "圖：oki-park.jp",
-      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11588"
+      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11587",
+      "name_ja": "Xmas Festa in 海洋博公園",
+      "location": "海洋博公園噴泉廣場區域、海賽廣場 ・沖繩縣國頭郡總部町石川 424",
+      "price": "免費",
+      "time": "10:00–16:00"
     },
     {
       "id": "event-373c928c",
@@ -3613,7 +3944,9 @@
       "first_seen": "2026-11-12",
       "image": "https://www.xmas-fantasy.com/img/2023/link-free01.jpg",
       "image_credit": "圖：xmas-fantasy.com",
-      "image_credit_url": "https://www.xmas-fantasy.com/"
+      "image_credit_url": "https://www.xmas-fantasy.com/",
+      "name_ja": "沖縄こどもの国 クリスマスファンタジー",
+      "location": "沖繩兒童王國 ・沖繩縣沖繩市古屋5-7-1"
     },
     {
       "id": "event-57806497",
@@ -3632,26 +3965,10 @@
       "first_seen": "2026-12-09",
       "image": "https://static.infomotion.app/erf/1796178985345_RYLもとぶ牛_0003.jpg",
       "image_credit": "圖：royalview-churaumi.com",
-      "image_credit_url": "https://royalview-churaumi.com/restaurant/"
-    },
-    {
-      "id": "event-15646b82",
-      "kind": "event",
-      "title": "星期六沖繩自由樂團演出",
-      "summary": "",
-      "source": "okimeguri",
-      "url": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/12/1219%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%9C%89%EF%BC%89-1.pdf",
-      "date": "2026-12-19",
-      "date_end": "2026-12-19",
-      "area": "那霸",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-16",
-      "image": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/12/1219_%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E7%94%BB%E5%83%8F%E7%94%A8-1024x434.jpg",
-      "image_credit": "圖：naha-palette.jp",
-      "image_credit_url": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/12/1219%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%9C%89%EF%BC%89-1.pdf"
+      "image_credit_url": "https://royalview-churaumi.com/restaurant/",
+      "name_ja": "もとぶ牛＆あぐー豚しゃぶしゃぶディナービュッフェ",
+      "location": "美麗海皇家景觀飯店 沖繩郡國頭郡本部町石川 938",
+      "price": "有料"
     },
     {
       "id": "event-9e5938f3",
@@ -3670,7 +3987,9 @@
       "first_seen": "2026-12-03",
       "image": "https://ros-cms-data.s3.ap-northeast-1.amazonaws.com/_file/12163/b81e7e50b0.png?1794630369",
       "image_credit": "圖：kukuru-itomancity.jp",
-      "image_credit_url": "https://www.kukuru-itomancity.jp/event_entry1.php?eid=368893"
+      "image_credit_url": "https://www.kukuru-itomancity.jp/event_entry1.php?eid=368893",
+      "name_ja": "くくるの Happy Christmas",
+      "location": "Shabondama Soap Kukuru 絲滿 沖繩縣絲滿市鹽崎町 1-1-2"
     },
     {
       "id": "event-b13aca51",
@@ -3689,7 +4008,10 @@
       "first_seen": "2026-12-19",
       "image": "https://prcdn.freetls.fastly.net/release_image/30981/790/30981-790-80950793846bbf2a69bcc82bf1a1b688-3300x2475.jpg",
       "image_credit": "圖：prtimes.jp",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "【新店オープン】イオン那覇ショッピングセンターにはるやま店舗が12月19日(土)よりオープン!",
+      "location": "春山控股株式會社",
+      "location_ja": "株式会社はるやまホールディングス"
     },
     {
       "id": "event-6aca824a",
@@ -3708,7 +4030,9 @@
       "first_seen": "2026-12-09",
       "image": "https://goldenkings.bl.kuroco-img.app/v=1792158907/files/user/_/lp/2026/game/mv-img/26-27_1219-20_pc_20261016.jpg?auto=webp&width=1920",
       "image_credit": "圖：goldenkings.jp",
-      "image_credit_url": "https://goldenkings.jp/game_20261219_20261220/"
+      "image_credit_url": "https://goldenkings.jp/game_20261219_20261220/",
+      "name_ja": "琉球ゴールデンキングス　26-27シーズン　ホームゲーム情報",
+      "location": "沖繩三得利競技場 ・沖繩縣沖繩市山內 1-16-1"
     },
     {
       "id": "event-6b6dfccf",
@@ -3727,7 +4051,10 @@
       "first_seen": "2026-12-14",
       "image": "https://goldenkings.bl.kuroco-img.app/v=1792158907/files/user/_/lp/2026/game/mv-img/26-27_1219-20_pc_20261016.jpg?auto=webp&width=1920",
       "image_credit": "圖：goldenkings.jp",
-      "image_credit_url": "https://goldenkings.jp/game_20261219_20261220/"
+      "image_credit_url": "https://goldenkings.jp/game_20261219_20261220/",
+      "name_ja": "26-27シーズン_ホームゲーム情報 26/12/19、26/12/20(神戸) | 琉球ゴールデンキングス",
+      "location": "沖繩三得利競技場/沖繩城",
+      "location_ja": "沖縄サントリーアリーナ ・ 沖縄市"
     },
     {
       "id": "event-cc83dadc",
@@ -3746,7 +4073,11 @@
       "first_seen": null,
       "image": "https://www.city.uruma.lg.jp/images/10701/260811_sumo_uruma_poster_02_ol_mihon.jpg",
       "image_credit": "圖：city.uruma.lg.jp",
-      "image_credit_url": "https://www.city.uruma.lg.jp/1007004000/contents/p000124.html"
+      "image_credit_url": "https://www.city.uruma.lg.jp/1007004000/contents/p000124.html",
+      "name_ja": "令和8年度冬巡業　大相撲うるま場所",
+      "location": "宇流麻市石川綜合圓頂體育館 ・沖繩縣宇流麻市石川2298-1",
+      "price": "有料",
+      "time": "12:00"
     },
     {
       "id": "event-8c006337",
@@ -3762,7 +4093,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-11-30",
+      "name_ja": "【中央図書館】12月のおはなし会",
+      "location": "中央圖書館故事室",
+      "location_ja": "中央図書館　おはなしのへや"
     },
     {
       "id": "alert-4cfb5423",
@@ -4048,7 +4382,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "name_ja": "🎄⚾ 国際女子野球クリスマスリーグ2026 開催決定！ ⚾🎄",
+      "location": "沖繩縣中頭郡嘉手納棒球場、沖繩讀谷平和之森棒球場 / 嘉手納町",
+      "price": "有料"
     },
     {
       "id": "event-e25eff48",
@@ -4067,26 +4404,10 @@
       "first_seen": "2026-12-03",
       "image": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/042/027/r8syurijo.jpg",
       "image_credit": "圖：pref.okinawa.jp",
-      "image_credit_url": "https://www.pref.okinawa.jp/bunkakoryu/bunkageijutsu/1009673/1009684/1042027.html"
-    },
-    {
-      "id": "event-184a2eed",
-      "kind": "event",
-      "title": "國中商店的青少年聖誕市場",
-      "summary": "我們商工會議所青年部將與國中商店共同主辦聖誕節活動，旨在為該地區創造活力。\n請隨時邀請您的家人和朋友加入我們。\n 活動概覽\n活動名稱 伊良部聖誕市集\n日期和時間 2026 年 12 月 18 日星期五和 12 月 19 日星期六 18:0…",
-      "source": "okimeguri",
-      "url": "https://r.goope.jp/m-irabu/info/7018232",
-      "date": "2026-12-18",
-      "date_end": "2026-12-19",
-      "area": "離島",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-19",
-      "image": "https://cdn.goope.jp/94528/261203091252-6b10b404c677f.jpg",
-      "image_credit": "圖：r.goope.jp",
-      "image_credit_url": "https://r.goope.jp/m-irabu/info/7018232"
+      "image_credit_url": "https://www.pref.okinawa.jp/bunkakoryu/bunkageijutsu/1009673/1009684/1042027.html",
+      "name_ja": "企画展「史跡首里城跡―発掘調査の軌跡ー」",
+      "location": "沖繩縣埋藏文化遺產中心特別展示室 ・沖繩縣中神郡西原町上原 193-7",
+      "price": "免費"
     },
     {
       "id": "event-5db08364",
@@ -4105,7 +4426,10 @@
       "first_seen": "2026-11-25",
       "image": "https://www.uds-hotels.com/wp/wp-content/uploads/2026/11/HP_event用.png",
       "image_credit": "圖：uds-hotels.com",
-      "image_credit_url": "https://www.uds-hotels.com/anteroom/naha/exhibition/exhibition/12%e7%b5%84%e3%81%ae%e3%82%af%e3%83%aa%e3%82%a8%e3%82%a4%e3%82%bf%e3%83%bc%e3%81%ab%e3%82%88%e3%82%8b%e3%83%9b%e3%83%86%e3%83%ab%e3%82%b9%e3%83%86%e3%82%a4%e3%81%a8%e4%bd%93%e9%a8%93%e3%81%ae%e8%a8%98/"
+      "image_credit_url": "https://www.uds-hotels.com/anteroom/naha/exhibition/exhibition/12%e7%b5%84%e3%81%ae%e3%82%af%e3%83%aa%e3%82%a8%e3%82%a4%e3%82%bf%e3%83%bc%e3%81%ab%e3%82%88%e3%82%8b%e3%83%9b%e3%83%86%e3%83%ab%e3%82%b9%e3%83%86%e3%82%a4%e3%81%a8%e4%bd%93%e9%a8%93%e3%81%ae%e8%a8%98/",
+      "name_ja": "12組のクリエイターによるホテルステイと体験の記録「STAY ＆ SKETCH展」",
+      "location": "GALLERY 9.5 NAHA（那霸飯店前廳2樓）沖繩縣那霸市前島3-27-11",
+      "price": "免費"
     },
     {
       "id": "news-12a93be2",
@@ -4349,7 +4673,10 @@
       "first_seen": "2026-12-09",
       "image": "https://static.infomotion.app/erf/1796711362550_第27回浦添市小中学校美術作品展.png",
       "image_credit": "圖：urasoe-artmuseum.jp",
-      "image_credit_url": "https://urasoe-artmuseum.jp"
+      "image_credit_url": "https://urasoe-artmuseum.jp",
+      "name_ja": "第27回浦添市小中学校美術作品展",
+      "location": "浦添市美術館 ・ 沖縄県浦添市仲間１丁目９−２",
+      "price": "免費"
     },
     {
       "id": "news-9f7df265",
@@ -4578,7 +4905,9 @@
       "first_seen": "2026-12-09",
       "image": "https://media.d-department.com/wp/wp-content/uploads/2026/11/9f910ed19cf74a9e1ee9127aa0d10913-980x491.png",
       "image_credit": "圖：d-department.com",
-      "image_credit_url": "https://www.d-department.com/item/DD_EVENT_72776.html"
+      "image_credit_url": "https://www.d-department.com/item/DD_EVENT_72776.html",
+      "name_ja": "NIPPON VISION MARKET  沖縄 「藍染工房　亞人」の衣服",
+      "location": "D&DEPARTMENT OKINAWA by PLAZA3 ・ 沖縄県沖縄市久保田３丁目１−１２"
     },
     {
       "id": "event-f43992d1",
@@ -4597,7 +4926,10 @@
       "first_seen": "2026-11-18",
       "image": "https://static.infomotion.app/erf/1794894058470_edamaten14.jpg",
       "image_credit": "圖：curiositiesokinawa.weebly.com",
-      "image_credit_url": "http://curiositiesokinawa.weebly.com/"
+      "image_credit_url": "http://curiositiesokinawa.weebly.com/",
+      "name_ja": "えだま展vol.１４ ​",
+      "location": "CURIOSITIES OKINAWA 商店&畫廊 ・沖繩縣那霸市牧志 1-1-22 中曾根大廈 2 樓",
+      "price": "免費"
     },
     {
       "id": "news-20e139e3",
@@ -4841,7 +5173,9 @@
       "first_seen": "2026-12-03",
       "image": "https://banna.jp/wp/wp-content/uploads/2026/11/HPトップ画像.png",
       "image_credit": "圖：banna.jp",
-      "image_credit_url": "https://banna.jp/events/1841"
+      "image_credit_url": "https://banna.jp/events/1841",
+      "name_ja": "アリとあらゆるアリ展｜石垣島昆虫館",
+      "location": "版納公園北口石垣島昆蟲博物館（遊客中心旁） ・沖繩縣石垣市東野城 2241-1"
     },
     {
       "id": "event-89efac52",
@@ -4860,7 +5194,10 @@
       "first_seen": "2026-12-03",
       "image": "https://naha-palette.jp/gallery/cms/wp-content/uploads/2026/12/20261124174009-pdf.jpg",
       "image_credit": "圖：naha-palette.jp",
-      "image_credit_url": "https://naha-palette.jp/gallery/event/5342"
+      "image_credit_url": "https://naha-palette.jp/gallery/event/5342",
+      "name_ja": "生命百景色 南條明サンゴ展2026 サンゴ万年の願い～サンゴ記憶の継承～",
+      "location": "那霸市民畫廊第1展廳沖繩縣那霸市久茂地1-1-1",
+      "price": "免費"
     },
     {
       "id": "event-c274c2ef",
@@ -4879,7 +5216,10 @@
       "first_seen": "2026-12-19",
       "image": "https://prcdn.freetls.fastly.net/release_image/193459/15/193459-15-f901f6ca67d553ac324c52e54f68104f-1414x1075.jpg",
       "image_credit": "圖：prtimes.jp",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "名護・21世紀の森公園に「ローズガーデン名護店」が2026年12月15日(火)グランドオープン",
+      "location": "不二雄食品集團總部有限公司",
+      "location_ja": "株式会社フジオフードグループ本社"
     },
     {
       "id": "event-3cd4a07b",
@@ -4898,7 +5238,10 @@
       "first_seen": "2026-12-06",
       "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366159a.jpg",
       "image_credit": "圖：jalan.net",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "時を運ぶ水牛車",
+      "location": "沖繩縣宇流麻市Bios Hill",
+      "location_ja": "沖縄県うるま市　ビオスの丘"
     },
     {
       "id": "event-9cf76c5b",
@@ -4917,7 +5260,12 @@
       "first_seen": "2026-12-19",
       "image": "https://yamamizu.vill.higashi.okinawa.jp/upload/images/SNSomote.jpg",
       "image_credit": "圖：yamamizu.vill.higashi.okinawa.jp",
-      "image_credit_url": "https://yamamizu.vill.higashi.okinawa.jp/topics/detail.jsp?id__=325"
+      "image_credit_url": "https://yamamizu.vill.higashi.okinawa.jp/topics/detail.jsp?id__=325",
+      "name_ja": "企画展のお知らせ 奇跡の森と、ともに生きる未来へ。",
+      "location": "東村立山水生館/東村",
+      "location_ja": "東村立山と水の生活博物館 ・ 東村",
+      "price": "有料",
+      "time": "10:00–18:00"
     },
     {
       "id": "event-a6861432",
@@ -4936,7 +5284,10 @@
       "first_seen": "2026-12-19",
       "image": "https://www.gyokusendo.co.jp/okinawaworld/blog/wp-content/uploads/2026/11/%E3%81%8A%E3%81%8D%E3%81%AA%E3%82%8F%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B92026-790x480.png",
       "image_credit": "圖：gyokusendo.co.jp",
-      "image_credit_url": "https://www.gyokusendo.co.jp/okinawaworld/blog/?p=7511"
+      "image_credit_url": "https://www.gyokusendo.co.jp/okinawaworld/blog/?p=7511",
+      "name_ja": "ヘビがツリーに!? おきなわワールドのちょっと変わったクリスマス",
+      "location": "沖繩世界中心博物館公園/琉球王國城下町/琉球玻璃王國工坊/南城",
+      "location_ja": "おきなわワールド　ハブ博物公園・琉球王国城下町・琉球ガラス王国工房 ・ 南城市"
     },
     {
       "id": "event-e4d3366e",
@@ -4955,7 +5306,10 @@
       "first_seen": "2026-12-19",
       "image": "https://www.okzm.jp/cms/wp-content/uploads/2023/06/sns.png",
       "image_credit": "圖：okzm.jp 官網",
-      "image_credit_url": "https://www.okzm.jp/event/5497/"
+      "image_credit_url": "https://www.okzm.jp/event/5497/",
+      "name_ja": "ワンダークリスマス",
+      "location": "沖繩兒童王國奇觀博物館 沖繩市 地下2層 中央中庭",
+      "location_ja": "沖縄こどもの国　ワンダーミュージアム　地下2階　中央吹き抜け ・ 沖縄市"
     },
     {
       "id": "event-8589131b",
@@ -4974,7 +5328,10 @@
       "first_seen": "2026-12-19",
       "image": "https://www.manko-mizudori.net/wp-content/uploads/2026/11/torinokikakuweb_20261124.png",
       "image_credit": "圖：manko-mizudori.net",
-      "image_credit_url": "https://www.manko-mizudori.net/event/"
+      "image_credit_url": "https://www.manko-mizudori.net/event/",
+      "name_ja": "特別企画展 | クロツラヘラサギと、ともにある暮らし展。",
+      "location": "豐見城市市 Eas 沖繩豐崎 2 樓 Manko 水禽濕地中心",
+      "location_ja": "漫湖水鳥・湿地センター、イーアス沖縄豊崎２F ・ 豊見城市"
     },
     {
       "id": "event-60b7099f",
@@ -4993,7 +5350,11 @@
       "first_seen": "2026-12-19",
       "image": "https://static.infomotion.app/erf/1797049005531_%E3%83%93%E3%82%AA%E3%82%B9%E3%81%AE%E4%B8%98%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%82%A4%E3%83%99%E3%83%B3%E3%83%882026%E2%80%932027_640x.png",
       "image_credit": "圖：bios-hill.co.jp",
-      "image_credit_url": "https://www.bios-hill.co.jp/19441/"
+      "image_credit_url": "https://www.bios-hill.co.jp/19441/",
+      "name_ja": "ビオスの丘 年末年始イベント",
+      "location": "比奧斯山/宇流麻市",
+      "location_ja": "ビオスの丘 ・ うるま市",
+      "price": "有料"
     },
     {
       "id": "event-ada28a25",
@@ -5012,7 +5373,11 @@
       "first_seen": "2026-12-19",
       "image": "https://dorigin-www.ashibinaa.com/share/news/1974/1974.jpg",
       "image_credit": "圖：dorigin-www.ashibinaa.com",
-      "image_credit_url": "https://dorigin-www.ashibinaa.com/news_detail.html?code=1974"
+      "image_credit_url": "https://dorigin-www.ashibinaa.com/news_detail.html?code=1974",
+      "name_ja": "Christmas Market 2026",
+      "location": "沖繩暢貨中心 蘆名中央街 豐見城市",
+      "location_ja": "沖縄アウトレットモール あしびなー　中央ストリート ・ 豊見城市",
+      "time": "10:00–16:00"
     },
     {
       "id": "event-39a55f89",
@@ -5031,7 +5396,11 @@
       "first_seen": "2026-12-18",
       "image": "https://kuwachii-okinawa.com/cms/wp-content/uploads/2026/11/8eb8c8f6f84d9c5e8cb98c617ba271a5-724x1024.png",
       "image_credit": "圖：kuwachii-okinawa.com",
-      "image_credit_url": "https://kuwachii-okinawa.com/event/15772/"
+      "image_credit_url": "https://kuwachii-okinawa.com/event/15772/",
+      "name_ja": "中城村島にんじんイベントの開催",
+      "location": "中城村役所停車場（東口）、中城村役所多功能廳（1樓）/中城村",
+      "location_ja": "中城村役場駐車場(東口)、中城村役場　多目的ホール（１F） ・ 中城村",
+      "time": "10:00"
     },
     {
       "id": "event-ac41021e",
@@ -5050,7 +5419,10 @@
       "first_seen": "2026-12-17",
       "image": "https://prcdn.freetls.fastly.net/release_image/17486/826/17486-826-886e8ebcc54c446a51bbb5c6819fdb06-2688x1512.png",
       "image_credit": "圖：prtimes.jp",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "【しゃぶ葉】沖縄に3店舗目の出店!2026年12月8日(火)「イオン一日橋店」 オープン",
+      "location": "天雀控股有限公司",
+      "location_ja": "株式会社すかいらーくホールディングス"
     },
     {
       "id": "event-39b84d8b",
@@ -5069,7 +5441,11 @@
       "first_seen": "2026-12-16",
       "image": "https://naha-palette.jp/gallery/cms/wp-content/uploads/2026/12/12%E6%9C%888%E6%97%A5%EF%BD%9E%E8%9B%AF%E5%AD%90-pdf.jpg",
       "image_credit": "圖：naha-palette.jp",
-      "image_credit_url": "https://naha-palette.jp/gallery/event/5263"
+      "image_credit_url": "https://naha-palette.jp/gallery/event/5263",
+      "name_ja": "2026年12月08日 写真展 within/beyond 写真表現の限界とその先",
+      "location": "那霸市民畫廊第2展廳/那霸市",
+      "location_ja": "那覇市民ギャラリー　第２展示室 ・ 那覇市",
+      "price": "免費"
     },
     {
       "id": "event-4a7edad7",
@@ -5088,7 +5464,10 @@
       "first_seen": "2026-12-12",
       "image": "https://www.neopark.co.jp/wp-content/uploads/2026/10/c239ed185a8423cc75c4596e7387047f.jpg",
       "image_credit": "圖：neopark.co.jp 官網",
-      "image_credit_url": "https://www.neopark.co.jp/topics/35207/"
+      "image_credit_url": "https://www.neopark.co.jp/topics/35207/",
+      "name_ja": "年末年始イベントメリクリもあけおめもワクワクネオホリデー",
+      "location": "Neopark 沖繩/名護市",
+      "location_ja": "ネオパークオキナワ ・ 名護市"
     },
     {
       "id": "event-7b3ad08d",
@@ -5107,7 +5486,11 @@
       "first_seen": "2026-12-12",
       "image": "https://static.infomotion.app/erf/1794540559754_%E3%80%90%E8%A5%BF%E8%A1%A8%E5%B3%B6%E3%83%9B%E3%83%86%E3%83%AB%E3%80%91%E9%BB%92%E7%B3%96%E3%83%87%E3%82%A3%E3%83%8A%E3%83%BC%E3%82%B3%E3%83%BC%E3%82%B9%E9%9B%86%E5%90%88%28M%29.jpg",
       "image_credit": "圖：hoshinoresorts.com",
-      "image_credit_url": "https://hoshinoresorts.com/ja/hotels/iriomote/sp/brownsugar2026/"
+      "image_credit_url": "https://hoshinoresorts.com/ja/hotels/iriomote/sp/brownsugar2026/",
+      "name_ja": "黒糖の個性を知り、味わい尽くす黒糖ステイ",
+      "location": "星野集團西表酒店 / 西表島",
+      "location_ja": "西表島ホテル by 星野リゾート ・ 西表島",
+      "price": "有料"
     },
     {
       "id": "event-4b5354b4",
@@ -5126,7 +5509,11 @@
       "first_seen": "2026-11-26",
       "image": "https://www.yonabaru.okinawa/userfiles/images/illumination2026.png",
       "image_credit": "圖：yonabaru.okinawa 官網",
-      "image_credit_url": "https://www.yonabaru.okinawa/event/illumination2026/"
+      "image_credit_url": "https://www.yonabaru.okinawa/event/illumination2026/",
+      "name_ja": "2026イルミネーション点灯式",
+      "location": "海洋廣場上濱廣場、米子濱公園/夢成橋/與那原町",
+      "location_ja": "マリンプラザあがり浜広場、与那古浜公園・ゆめなり橋 ・ 与那原町",
+      "price": "免費"
     },
     {
       "id": "event-f9b09404",
@@ -5145,7 +5532,10 @@
       "first_seen": "2026-12-08",
       "image": "https://twin-line-hotel-yanbaru.jp/wp/wp-content/uploads/2026/10/beer-chicken-1024x683.jpg",
       "image_credit": "圖：twin-line-hotel-yanbaru.jp",
-      "image_credit_url": "https://twin-line-hotel-yanbaru.jp/post-1980/"
+      "image_credit_url": "https://twin-line-hotel-yanbaru.jp/post-1980/",
+      "name_ja": "クリスマスシーズン12/126限定ガーデンで愉しむやんばるハーブ鶏のビア缶チキン焼きマシュマロセット",
+      "location": "TWIN-LINE HOTEL YANBARU OKINAWA JAPAN ・ 名護市",
+      "price": "有料"
     },
     {
       "id": "event-9a1cbcc8",
@@ -5164,7 +5554,12 @@
       "first_seen": "2026-12-08",
       "image": "https://static.infomotion.app/erf/1794537580488_%E3%80%90%E3%83%AA%E3%82%BE%E3%83%8A%E3%83%BC%E3%83%AC%E5%B0%8F%E6%B5%9C%E5%B3%B6%E3%80%91%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9_%E3%82%BD%E3%83%AA%E3%81%AB%E4%B9%97%E3%81%A3%E3%81%9F%E3%82%B5%E3%83%B3%E3%82%BF.jpg",
       "image_credit": "圖：hoshinoresorts.com",
-      "image_credit_url": "https://hoshinoresorts.com/ja/hotels/risonarekohamajima/sp/Island_Christmas/"
+      "image_credit_url": "https://hoshinoresorts.com/ja/hotels/risonarekohamajima/sp/Island_Christmas/",
+      "name_ja": "かりゆしサンタが海から登場アイランドクリスマス",
+      "location": "RISONARE 小濱島/小濱島",
+      "location_ja": "リゾナーレ小浜島 ・ 小浜島",
+      "price": "免費",
+      "time": "17:00–17:30"
     },
     {
       "id": "event-f64f1d4d",
@@ -5183,7 +5578,9 @@
       "first_seen": "2026-11-30",
       "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev160_01_american-village-illumination.webp",
       "image_credit": "圖：love.chatan.jp",
-      "image_credit_url": "https://love.chatan.jp/zh-hant/mihama-%e7%be%8e%e5%9c%8b%e6%9d%91%e8%90%bd%e7%85%a7%e6%98%8e%e6%b4%bb%e5%8b%95%ef%bc%882025-2026%ef%bc%89%e6%ad%a3%e5%9c%a8%e8%88%89%e8%be%a6/"
+      "image_credit_url": "https://love.chatan.jp/zh-hant/mihama-%e7%be%8e%e5%9c%8b%e6%9d%91%e8%90%bd%e7%85%a7%e6%98%8e%e6%b4%bb%e5%8b%95%ef%bc%882025-2026%ef%bc%89%e6%ad%a3%e5%9c%a8%e8%88%89%e8%be%a6/",
+      "location": "美濱美國村",
+      "price": "免費"
     },
     {
       "id": "event-7fa69824",
@@ -5202,7 +5599,9 @@
       "first_seen": null,
       "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev167_01_kariyushi-dream-fantasy.webp",
       "image_credit": "圖：kariyushi-oceanspa.jp",
-      "image_credit_url": "https://kariyushi-oceanspa.jp/topics/6199/"
+      "image_credit_url": "https://kariyushi-oceanspa.jp/topics/6199/",
+      "location": "沖繩喜璃癒志海灘渡假飯店",
+      "price": "免費"
     },
     {
       "id": "event-b95036d5",
@@ -5221,7 +5620,9 @@
       "first_seen": "2026-11-11",
       "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev2602_01_adventure-museum.webp",
       "image_credit": "圖：kanucha.jp",
-      "image_credit_url": "https://www.kanucha.jp/adventure-museum/"
+      "image_credit_url": "https://www.kanucha.jp/adventure-museum/",
+      "location": "卡努佳度假村",
+      "price": "須購買門票"
     },
     {
       "id": "event-01335e52",
@@ -5240,7 +5641,10 @@
       "first_seen": null,
       "image": "https://www.jalan.net/jalan/img/4/event/0364/KM/e364098a.jpg",
       "image_credit": "圖：jalan.net",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "ホテル日航アリビラ「パティオイルミネーション」",
+      "location": "沖繩縣讀谷村，日航阿里維拉飯店庭院（庭院）",
+      "location_ja": "沖縄県読谷村　ホテル日航アリビラ　パティオ（中庭）"
     },
     {
       "id": "event-ccf37bed",
@@ -5259,7 +5663,9 @@
       "first_seen": "2026-11-09",
       "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev157_01_southeast-botanical-gardens-illumination.webp",
       "image_credit": "圖：southeast-botanical.jp",
-      "image_credit_url": "https://www.southeast-botanical.jp/tw/illumination/"
+      "image_credit_url": "https://www.southeast-botanical.jp/tw/illumination/",
+      "location": "東南植物樂園",
+      "price": "須購買門票"
     },
     {
       "id": "event-af904f34",
@@ -5278,7 +5684,10 @@
       "first_seen": null,
       "image": "https://www.jalan.net/jalan/img/4/event/0364/KM/e364083a.jpg",
       "image_credit": "圖：jalan.net",
-      "image_credit_url": ""
+      "image_credit_url": "",
+      "name_ja": "沖縄南国イルミネーション",
+      "location": "沖繩市立美麗公園 沖繩東南植物園",
+      "location_ja": "沖縄市　美らヤシパークオキナワ・東南植物楽園"
     }
   ]
 }

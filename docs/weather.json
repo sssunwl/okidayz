@@ -1,21 +1,10 @@
 [
   {
-    "date": "2026-12-19",
-    "weekday": "六",
-    "icon": "🌧️",
-    "weather": "多雲時雨",
-    "temp_max": 23,
-    "temp_min": 22,
-    "rain_chance": 70,
-    "uv": null,
-    "uv_label": ""
-  },
-  {
     "date": "2026-12-20",
     "weekday": "日",
     "icon": "🌧️",
     "weather": "雨時停",
-    "temp_max": 24,
+    "temp_max": 22,
     "temp_min": 21,
     "rain_chance": 80,
     "uv": null,
@@ -28,7 +17,7 @@
     "weather": "多雲",
     "temp_max": 19,
     "temp_min": 17,
-    "rain_chance": 30,
+    "rain_chance": 20,
     "uv": null,
     "uv_label": ""
   },
@@ -73,6 +62,17 @@
     "temp_max": 23,
     "temp_min": 18,
     "rain_chance": 50,
+    "uv": null,
+    "uv_label": ""
+  },
+  {
+    "date": "2026-12-26",
+    "weekday": "六",
+    "icon": "☁️",
+    "weather": "多雲",
+    "temp_max": 21,
+    "temp_min": 16,
+    "rain_chance": 40,
     "uv": null,
     "uv_label": ""
   }
