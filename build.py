@@ -1796,6 +1796,21 @@ def build_toolkit():
                 page_script='<script src="../assets/toolkit.js"></script>')
 
 
+def ig_slide_photos(ig):
+    """ig.photos 每行「頁碼|網址|出處」(頁碼由 1 起,對應 slides),轉成跟 slides 對齊的 [{url, credit} 或 None]。
+    Sona 輪播內頁文字下面放呢張參考圖;只用免版權/CC 圖,出處照授權寫。"""
+    slides = ig.get("slides") or []
+    out = [None] * len(slides)
+    for row in ig.get("photos") or []:
+        parts = [x.strip() for x in str(row).split("|", 2)]
+        if len(parts) < 2 or not parts[0].isdigit() or not parts[1].startswith("https://"):
+            continue
+        n = int(parts[0]) - 1
+        if 0 <= n < len(out):
+            out[n] = {"url": parts[1], "credit": parts[2] if len(parts) > 2 else ""}
+    return out if any(out) else []
+
+
 def write_ig_queue(posts, drafts=None):
     queue = []
     groups = list(posts.items()) + [(post["section"], [post]) for post in (drafts or [])]
@@ -1815,6 +1830,9 @@ def write_ig_queue(posts, drafts=None):
                 "hashtags": ig.get("hashtags") or [],
                 "images": [SITE_URL + "assets/ig/{}/{}".format(post["slug"], n) for n in ig_images(post["slug"])],
             })
+            photos = ig_slide_photos(ig)
+            if photos:
+                queue[-1]["slide_photos"] = photos
             if post.get("status", "published") == "draft":
                 # Sona 查證要全文;ig_at = IG 發文時間(JST,文章提早一天上線);sources = 官方來源網址
                 queue[-1].update(draft=True, preview_url=SITE_URL + draft_preview_path(post) + "/",

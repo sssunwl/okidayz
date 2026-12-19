@@ -19,6 +19,10 @@ ig:
     到現在還有人在用，不是拍照打卡的景點。
     走進齋場御嶽前先看告示，碰到有人在拜，安靜繞過去就好。
   hashtags: [沖繩文化, 琉球信仰, 齋場御嶽, 沖繩旅遊, 日本文化]
+  photos:
+    - 1|https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Okinawa_Nanjo_Sefa-utaki_Gusuku_site_Yuinchi_06.jpg/1280px-Okinawa_Nanjo_Sefa-utaki_Gusuku_site_Yuinchi_06.jpg|Hyppolyte de Saint-Rambert・CC BY 4.0
+    - 3|https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Okinawa_Nanjo_Sefa-utaki_Gusuku_site_Sangui_hdsr_VLux5_24.jpg/1280px-Okinawa_Nanjo_Sefa-utaki_Gusuku_site_Sangui_hdsr_VLux5_24.jpg|Hyppolyte de Saint-Rambert・CC BY 4.0
+    - 5|https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Seifautaki_Okinawa_Japan_%E6%B2%96%E7%B8%84_%E6%96%8E%E5%A0%B4%E5%BE%A1%E5%B6%BD_-_panoramio.jpg/1280px-Seifautaki_Okinawa_Japan_%E6%B2%96%E7%B8%84_%E6%96%8E%E5%A0%B4%E5%BE%A1%E5%B6%BD_-_panoramio.jpg|Hiroki Ogawa・CC BY 3.0
 ---
 
 第一次聽到「御嶽」，很多人會直覺聯想成神社或廟宇——結果到了現場，往往只看到一片林子、一塊石頭或一個小小的祭壇，沒有本殿、沒有神像，甚至沒有明顯的「入口」。這不是景點蓋得簡陋，是**它本來就不是為了給人參觀而存在的**。
