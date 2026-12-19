@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:30:43+09:00",
+  "generated_at": "2026-12-19T10:58:19+09:00",
   "items": [
     {
       "id": "event-77188111",
@@ -1220,7 +1220,7 @@
     {
       "id": "event-a63a8aa7",
       "kind": "event",
-      "title": "沖縄黒糖オブ・ザ・イヤー2年連続No.1!(※) 「バターのいとこ 波照間黒糖味」2027年1月15日(金)期間限定発売開始",
+      "title": "奶油的表哥波照間黑糖口味",
       "summary": "連續兩年沖繩年度黑糖第一名！ (*)「奶油的表哥波照間黑糖口味」將於2027年1月15日星期五限時發售",
       "source": "prtimes",
       "url": "https://prtimes.jp/main/html/rd/p/000000106.000086049.html",
@@ -1564,22 +1564,6 @@
       "date_end": "2027-01-03",
       "area": "全島",
       "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "event-6d0c3e1f",
-      "kind": "event",
-      "title": "那霸首里城大城堡",
-      "summary": "距離首里城最近的全方位服務度假村「那霸首里城大城堡」將於 2027 年 1 月 1 日星期五以品牌重塑的形式開幕。 「大城堡」大約 10 年來首次回歸！",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000257.000034663.html",
-      "date": "2027-01-01",
-      "date_end": "2027-01-31",
-      "area": "那霸",
-      "category": "新開張",
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
@@ -2258,6 +2242,22 @@
       "first_seen": "2026-12-16"
     },
     {
+      "id": "event-33926008",
+      "kind": "event",
+      "title": "1110 CAFE/BAKERY",
+      "summary": "冬季限定的植物性白味噌燉菜和沖繩海藻“Umamo”奶油意大利麵在大泉工廠“1110 CAFE/BAKERY”供應至 12 月 25 日",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000034.000076018.html",
+      "date": "2026-12-25",
+      "date_end": "2026-12-25",
+      "area": "全島",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "event-09236a7c",
       "kind": "event",
       "title": "觀星 12月24日（星期四）欣賞神聖夜空超級月亮",
@@ -2400,22 +2400,6 @@
       "local_life": false,
       "vibe": false,
       "first_seen": null
-    },
-    {
-      "id": "event-31a14fa7",
-      "kind": "event",
-      "title": "台灣酒泉溫泉沖繩古座泉",
-      "summary": "【沖繩縣首次】「清酒龍頭」出現！ 1小時暢飲398日圓起，食物35日圓起。 「可飲用的公共浴池」「台灣酒泉溫泉沖繩古座泉」將於12月22日盛大開幕！",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000039.000089740.html",
-      "date": "2026-12-22",
-      "date_end": "2027-01-21",
-      "area": "中部",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-16"
     },
     {
       "id": "event-e5eb4ad7",
@@ -2656,6 +2640,21 @@
       "local_life": true,
       "vibe": false,
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "weather-baceaf40",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週六有雨、週日有雨、週一多雲、週二多雲、週三有雨、週四多雲時晴、週五有雨；氣溫約 16～24°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-12-19",
+      "date_end": null,
+      "area": "全島",
+      "category": "天氣",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false
     },
     {
       "id": "news-82dbef80",
@@ -3011,6 +3010,22 @@
       "first_seen": "2026-11-09"
     },
     {
+      "id": "event-7aa72837",
+      "kind": "event",
+      "title": "縣內首家FIT-VOICE，高爾夫、O2室、H2室設施齊全！如果您不擅長運動，也不必擔心！從改變節奏開始！ FIT-EASY 北谷店",
+      "summary": "【沖繩縣第5店】縣內首家FIT-VOICE，高爾夫、O2室、H2室設施齊全！如果您不擅長運動，也不必擔心！從改變節奏開始！ FIT-EASY 北谷店將於 1 月 13 日星期三盛大開幕",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000001158.000099487.html",
+      "date": "2026-12-19",
+      "date_end": "2027-01-18",
+      "area": "中部",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-19"
+    },
+    {
       "id": "event-36dc2a11",
       "kind": "event",
       "title": "組舞表演 忠臣偽裝（組舞舞蹈表演）",
@@ -3089,6 +3104,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": null
+    },
+    {
+      "id": "event-d34b3868",
+      "kind": "event",
+      "title": "海風南大東薰的祝福祭",
+      "summary": "久茂地調色板前聚集了南大東島的祝福。\n南大東海風薰祝福祭舉行\n南大東村正在慶祝建村 80 週年。 2天享受島上風味和傳統表演藝術\n\n備有使用南大東村特有的食材製成的獨特特產。\n在海風薰南大東惠節，您可以找到南大東村的特產和稀有產品。這是繼…",
+      "source": "okinawastory",
+      "url": "https://prtimes.com/main/html/rd/p/000000001.000196430.html",
+      "date": "2026-12-19",
+      "date_end": "2026-12-20",
+      "area": "那霸",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": true,
+      "first_seen": "2026-12-19"
     },
     {
       "id": "event-a25a8548",
@@ -3201,6 +3232,22 @@
       "local_life": false,
       "vibe": false,
       "first_seen": "2026-12-16"
+    },
+    {
+      "id": "event-b13aca51",
+      "kind": "event",
+      "title": "【新店オープン】イオン那覇ショッピングセンターにはるやま店舗が12月19日(土)よりオープン!",
+      "summary": "【新店開幕】Haruyama店將於12月19日星期六在永旺那霸購物中心開幕！",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000790.000030981.html",
+      "date": "2026-12-19",
+      "date_end": "2027-01-18",
+      "area": "那霸",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-19"
     },
     {
       "id": "event-9e5938f3",
@@ -3339,21 +3386,6 @@
       "area": "離島",
       "category": "天氣警報",
       "tourist_impact": "none",
-      "local_life": false,
-      "vibe": false
-    },
-    {
-      "id": "weather-3fe5bf37",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週五有雨、週六有雨、週日有雨、週一多雲、週二多雲、週三有雨、週四多雲時晴；氣溫約 16～26°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-12-18",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
       "local_life": false,
       "vibe": false
     },
@@ -3600,11 +3632,11 @@
       "first_seen": "2026-12-03"
     },
     {
-      "id": "event-33217a4e",
+      "id": "event-184a2eed",
       "kind": "event",
-      "title": "國中商店聖誕市集❢",
+      "title": "國中商店的青少年聖誕市場",
       "summary": "我們商工會議所青年部將與國中商店共同主辦聖誕節活動，旨在為該地區創造活力。\n請隨時邀請您的家人和朋友加入我們。\n 活動概覽\n活動名稱 伊良部聖誕市集\n日期和時間 2026 年 12 月 18 日星期五和 12 月 19 日星期六 18:0…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://r.goope.jp/m-irabu/info/7018232",
       "date": "2026-12-18",
       "date_end": "2026-12-19",
@@ -3613,7 +3645,7 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-19"
     },
     {
       "id": "event-5db08364",
@@ -4372,20 +4404,20 @@
       "first_seen": "2026-12-03"
     },
     {
-      "id": "event-aa87a25f",
+      "id": "event-c274c2ef",
       "kind": "event",
-      "title": "🎄樹上有蛇！ ？沖繩世界的“略有不同的聖誕節”",
-      "summary": "說到聖誕節...\n是的，它是一棵樹\n城市各處隨處可見裝飾著閃閃發光的燈飾和可愛裝飾品的各種樹木。\n\n但沖繩世界樹上有誰？ ？ ？\n您可以在樞紐博物館公園、琉球王國城下町和琉球玻璃王國工坊享受典型的沖繩聖誕節。\n\n蛇樹在樹上爬行\n\n在樞紐博…",
-      "source": "okinawastory",
-      "url": "https://www.gyokusendo.co.jp/okinawaworld/blog/?p=7511",
-      "date": "2026-12-12",
-      "date_end": "2026-12-25",
-      "area": "南部",
-      "category": "活動",
+      "title": "「Rose Garden名護店」",
+      "summary": "「Rose Garden名護店」將於2026年12月15日星期二在名護市21世紀森林公園開幕。",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000015.000193459.html",
+      "date": "2026-12-15",
+      "date_end": "2027-01-14",
+      "area": "北部",
+      "category": "新開張",
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-19"
     },
     {
       "id": "event-3cd4a07b",
@@ -4404,75 +4436,11 @@
       "first_seen": "2026-12-06"
     },
     {
-      "id": "event-6c81131d",
+      "id": "event-9cf76c5b",
       "kind": "event",
-      "title": "精彩夜間活動“Illumi Banta海邊夜燈”",
-      "summary": "",
-      "source": "okinawastory",
-      "url": "https://banta-cafe.com/illumibanta/",
-      "date": "2026-12-12",
-      "date_end": "2027-02-28",
-      "area": "中部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": true,
-      "first_seen": "2026-11-18"
-    },
-    {
-      "id": "event-641d3bbf",
-      "kind": "event",
-      "title": "沖繩金魚博物館舉辦冬季特別展「YUKINGYO」",
-      "summary": "",
-      "source": "okinawastory",
-      "url": "https://dorigin-www.ashibinaa.com/news_detail.html?code=2041",
-      "date": "2026-12-12",
-      "date_end": "2027-02-28",
-      "area": "南部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "event-e4d3366e",
-      "kind": "event",
-      "title": "想知道聖誕節",
-      "summary": "日期\n2026年12月12日（周六）、27日（周日）\n6米高的象徵樹今年將再次出現。在充满手摇八音盒轻柔声音的空间里，寻找隐藏在树下的动物摆件，穿上圣诞老人服装拍照，阅读绘本，度过一段温馨的时光。\n\n预定2026年12月12日（周六）、2…",
-      "source": "okinawastory",
-      "url": "https://www.okzm.jp/event/5497/",
-      "date": "2026-12-12",
-      "date_end": "2026-12-27",
-      "area": "中部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "event-8589131b",
-      "kind": "event",
-      "title": "專題展覽 |與黑臉琵鷺共同生活的展覽",
-      "summary": "|啟動活動 |\n2026.12.12 星期六12.13 會場 Eas 沖繩豐崎 F 免費入場\n\n展板及動手展品 讓大家有興趣了解黑面琵鷺\n展區圍繞著衣、食、住+行、保護五個主題，關鍵字是生命。除了介紹豐見城市內各種可以邂逅黑臉琵鷺的濕地外…",
-      "source": "okinawastory",
-      "url": "https://www.manko-mizudori.net/event/",
-      "date": "2026-12-12",
-      "date_end": "2027-01-24",
-      "area": "南部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-03"
-    },
-    {
-      "id": "event-4dfc6c60",
-      "kind": "event",
-      "title": "「邁向與神奇森林共存的未來」",
+      "title": "特別展覽《邁向與神奇森林共同生活的未來》的通知",
       "summary": "特展通知\n \n 邁向與神奇森林共同生活的未來。攝影師 Masakazu Hisataka 的視角\n \n 活動期間\n 2026年12月12日星期六 2027年1月10日星期日\n \n 開放時間\n 10:00~18:00（最後入場時間：17:3…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://yamamizu.vill.higashi.okinawa.jp/topics/detail.jsp?id__=325",
       "date": "2026-12-12",
       "date_end": "2027-01-10",
@@ -4481,14 +4449,62 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "event-a6861432",
+      "kind": "event",
+      "title": "樹上有蛇！ ？沖繩世界的一個有點不尋常的聖誕節",
+      "summary": "說到聖誕節...\n是的，它是一棵樹\n城市各處隨處可見裝飾著閃閃發光的燈飾和可愛裝飾品的各種樹木。\n\n但沖繩世界樹上有誰？ ？ ？\n您可以在樞紐博物館公園、琉球王國城下町和琉球玻璃王國工坊享受典型的沖繩聖誕節。\n\n蛇樹在樹上爬行\n\n在樞紐博…",
+      "source": "okimeguri",
+      "url": "https://www.gyokusendo.co.jp/okinawaworld/blog/?p=7511",
+      "date": "2026-12-12",
+      "date_end": "2026-12-25",
+      "area": "南部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "event-e4d3366e",
+      "kind": "event",
+      "title": "想知道聖誕節",
+      "summary": "日期\n2026年12月12日（週六）、27日（週日）\n6米高的象徵樹今年將再次出現。在充滿手搖音樂盒輕柔聲音的空間裡，尋找隱藏在樹下的動物擺件，穿上聖誕老人服裝拍照，閱讀繪本，度過一段溫馨的時光。\n\n預定2026年12月12日（週六）、2…",
+      "source": "okimeguri",
+      "url": "https://www.okzm.jp/event/5497/",
+      "date": "2026-12-12",
+      "date_end": "2026-12-27",
+      "area": "中部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "event-8589131b",
+      "kind": "event",
+      "title": "專題展覽|與黑面琵鷺共同生活的展覽",
+      "summary": "|啟動活動 |\n2026.12.12星期六 12.13 會場 Eas 沖繩豐崎 F 免費入場\n\n展板及動手展品 讓大家有興趣了解黑面琵鷺\n展區圍繞著衣、食、住+行、保護五個主題，關鍵字是生命。除了介紹豐見城市內各種可以邂逅黑臉琵鷺的濕地外…",
+      "source": "okimeguri",
+      "url": "https://www.manko-mizudori.net/event/",
+      "date": "2026-12-12",
+      "date_end": "2027-01-24",
+      "area": "南部",
+      "category": "活動",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-19"
     },
     {
       "id": "event-60b7099f",
       "kind": "event",
-      "title": "Bios no Oka年末年初活動",
+      "title": "ビオスの丘 年末年始イベント",
       "summary": "年末年初到Bios Hill體驗大自然\n從年末到新年，Bios Hill 都會舉辦各種活動，包括季節性花卉展示、傳統沖繩風箏放飛和水牛邂逅等。與家人和朋友一起享受片刻體驗沖繩的自然和文化。",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://www.bios-hill.co.jp/19441/",
       "date": "2026-12-12",
       "date_end": "2027-01-11",
@@ -4497,14 +4513,14 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-19"
     },
     {
       "id": "event-ada28a25",
       "kind": "event",
       "title": "2026 年聖誕市集",
       "summary": "工坊購物 這裡有可以享受手作樂趣的工坊，也有販售手工製品和雜貨的商店。\n請為所愛的人尋找一份禮物或給自己一份獎勵。\n\n 廚房車也出現了。一邊享受美味的食物和飲料，一邊休息一下。\n您可以在場內用餐以及購物和參加工作坊。\n\n日期：2026年1…",
-      "source": "okinawastory",
+      "source": "okimeguri",
       "url": "https://dorigin-www.ashibinaa.com/news_detail.html?code=1974",
       "date": "2026-12-12",
       "date_end": "2026-12-20",
@@ -4513,7 +4529,7 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-19"
     },
     {
       "id": "event-39a55f89",
