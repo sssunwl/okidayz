@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:58:19+09:00",
+  "generated_at": "2026-12-19T14:52:54+09:00",
   "items": [
     {
       "id": "event-77188111",
@@ -47,7 +47,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.vill.nakagusuku.okinawa.jp/image/ogp.png",
+      "image_credit": "圖：vill.nakagusuku.okinawa.jp 官網",
+      "image_credit_url": "https://www.vill.nakagusuku.okinawa.jp/kosodate/sports/1793592514/"
     },
     {
       "id": "event-dabd2035",
@@ -79,7 +82,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://miyakojima-ekiden.com/assets/img/common/ogp_image.jpg?=20261122",
+      "image_credit": "圖：miyakojima-ekiden.com 官網",
+      "image_credit_url": "https://miyakojima-ekiden.com/guideline/"
     },
     {
       "id": "event-6b6856d3",
@@ -95,7 +101,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.town.taketomi.lg.jp/userfiles/images/yamaneko/2026/poster.jpg",
+      "image_credit": "圖：town.taketomi.lg.jp",
+      "image_credit_url": "https://www.town.taketomi.lg.jp/yamanekomarathon/"
     },
     {
       "id": "event-8d3e342a",
@@ -111,7 +120,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "image": "https://www.city.urasoe.lg.jp/doc/2026052900097/file_contents/hyoshi.png",
+      "image_credit": "圖：city.urasoe.lg.jp",
+      "image_credit_url": "https://www.city.urasoe.lg.jp/doc/2026052900097/"
     },
     {
       "id": "event-3aeedf09",
@@ -143,7 +155,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://image.jimcdn.com/app/cms/image/transf/dimension=960x10000:format=png/path/s0791e270691b930c/image/i73bdf4fd28207190/version/1749699665/image.png",
+      "image_credit": "圖：nakagusukukk.com",
+      "image_credit_url": "https://www.nakagusukukk.com/new/nw/"
     },
     {
       "id": "event-5a5d9694",
@@ -175,7 +190,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://static.infomotion.app/erf/1797243007241_%E3%81%B2%E3%81%AA%E6%AE%B5%E9%A3%BE%E3%82%8A%E3%82%92%E4%BD%9C%E3%82%8D%E3%81%86%EF%BC%81.png",
+      "image_credit": "圖：urasoe-artmuseum.jp",
+      "image_credit_url": "https://urasoe-artmuseum.jp"
     },
     {
       "id": "event-4221a967",
@@ -255,7 +273,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://dragons.jp/image/chunichidragons-ogimg.jpg",
+      "image_credit": "圖：dragons.jp 官網",
+      "image_credit_url": "https://dragons.jp/news/2026/26120802.php"
     },
     {
       "id": "event-d3a1c292",
@@ -271,7 +292,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://dragons.jp/image/chunichidragons-ogimg.jpg",
+      "image_credit": "圖：dragons.jp 官網",
+      "image_credit_url": "https://dragons.jp/news/2026/26120802.php"
     },
     {
       "id": "event-860741ba",
@@ -303,7 +327,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://asset.baystars.co.jp/images/news/2026/img/11/261120_05_02.png",
+      "image_credit": "圖：baystars.co.jp",
+      "image_credit_url": "https://www.baystars.co.jp/news/2026/11/1120_05.php"
     },
     {
       "id": "event-a7cc44ed",
@@ -319,7 +346,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://asset.baystars.co.jp/images/news/2026/img/11/261120_05_01.png",
+      "image_credit": "圖：baystars.co.jp",
+      "image_credit_url": "https://www.baystars.co.jp/news/2026/11/1120_05.php"
     },
     {
       "id": "event-140dacc4",
@@ -335,7 +365,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "image": "https://www.ryukyusymphony.or.jp/wp-content/uploads/2026/10/3586b84ae17d4981ca54c14f3346e372-640x905.jpg",
+      "image_credit": "圖：ryukyusymphony.or.jp",
+      "image_credit_url": "https://www.ryukyusymphony.or.jp/%e7%ac%ac%ef%bc%95%ef%bc%96%e5%9b%9e%e5%ae%9a%e6%9c%9f%e6%bc%94%e5%a5%8f%e4%bc%9a/"
     },
     {
       "id": "event-cc5b5cdb",
@@ -351,7 +384,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://wrkcokinawa.jp/wp-content/themes/twentynineteen/images/lp-mv_jp-pc_6th.png",
+      "image_credit": "圖：wrkcokinawa.jp",
+      "image_credit_url": "https://wrkcokinawa.jp/"
     },
     {
       "id": "event-9f9bd728",
@@ -367,7 +403,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366180a.jpg",
+      "image_credit": "圖：jalan.net",
+      "image_credit_url": ""
     },
     {
       "id": "event-5aa46907",
@@ -383,7 +422,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-19"
+      "first_seen": "2026-11-19",
+      "image": "https://static.infomotion.app/erf/1794548108047_Image_2026-11-1314_33_19.png",
+      "image_credit": "圖：amawari.com",
+      "image_credit_url": "https://www.amawari.com/%E5%85%AC%E6%BC%94%E6%83%85%E5%A0%B1/2027-%E5%8A%87%E5%A0%B4%E7%89%88-kimutaka-ryujin-mix-1%E6%9C%88%E5%85%AC%E6%BC%94/"
     },
     {
       "id": "event-7a6788e9",
@@ -399,7 +441,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "image": "https://oki-va.com/Portal_Weblog/hamapinid/000009/images/IMG_0319.JPG",
+      "image_credit": "圖：oki-va.com",
+      "image_credit_url": "https://oki-va.com/user.php?CMD=101100000002206"
     },
     {
       "id": "event-c47f59dd",
@@ -415,7 +460,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://nagomun.or.jp/wp-content/uploads/2025/09/dea7e2aea16633f63de071c9ba31d87c-1087x1536.jpg",
+      "image_credit": "圖：nagomun.or.jp",
+      "image_credit_url": "https://nagomun.or.jp/recommend/18205/"
     },
     {
       "id": "event-e84b46fa",
@@ -431,7 +479,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://www.town.kadena.okinawa.jp/events/assets_c/2026/12/71dd3d4bf7d7a25cd6102add3eae0c9f303c72ac-thumb-722x1018-27695.png",
+      "image_credit": "圖：town.kadena.okinawa.jp 官網",
+      "image_credit_url": "https://www.town.kadena.okinawa.jp/events/eve9195.html"
     },
     {
       "id": "event-8add3868",
@@ -447,7 +498,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://www.nakijinson.jp/upload/news_img/news_332_0.jpg",
+      "image_credit": "圖：nakijinson.jp",
+      "image_credit_url": "https://www.nakijinson.jp/news.php?recommendation=1"
     },
     {
       "id": "event-04aa6957",
@@ -463,7 +517,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://www.town.kadena.okinawa.jp/events/71dd3d4bf7d7a25cd6102add3eae0c9f303c72ac.png",
+      "image_credit": "圖：town.kadena.okinawa.jp",
+      "image_credit_url": "https://www.town.kadena.okinawa.jp/events/eve9195.html"
     },
     {
       "id": "event-ca2dba0d",
@@ -479,7 +536,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://d1p2uq0qolfq98.cloudfront.net/prod/news/%E7%AC%AC11%E5%9B%9E%E4%BC%8A%E5%B9%B3%E5%B1%8BVT%E8%A1%A8A4.jpg",
+      "image_credit": "圖：iheya-villagetrail.com",
+      "image_credit_url": "https://iheya-villagetrail.com/"
     },
     {
       "id": "event-751226a6",
@@ -511,7 +571,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2022/02/ev183_01_flower-and-food-festival.webp",
+      "image_credit": "圖：visitokinawajapan.com",
+      "image_credit_url": ""
     },
     {
       "id": "event-9c161a68",
@@ -527,7 +590,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://storage.googleapis.com/studio-design-asset-files/projects/9YWy7vRjqM/s-558x501_webp_1e2af7e6-6e23-497c-9e4c-1de6b1b6d15e.webp",
+      "image_credit": "圖：hana-shoku.okinawa",
+      "image_credit_url": "https://hana-shoku.okinawa/"
     },
     {
       "id": "event-e9f29561",
@@ -543,7 +609,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-27"
+      "first_seen": "2026-11-27",
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev176_01_nago-cherry-blossom-festival.webp",
+      "image_credit": "圖：travel.japanvoyage.jp",
+      "image_credit_url": "https://travel.japanvoyage.jp/zh_TW/festivals/nago-sakura-matsuri"
     },
     {
       "id": "event-2b91a2a9",
@@ -559,7 +628,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-10"
+      "first_seen": "2026-11-10",
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev181_01_nakijin-cherry-blossom-festival.webp",
+      "image_credit": "圖：nakijingusuku.axizlight.com",
+      "image_credit_url": "https://nakijingusuku.axizlight.com/"
     },
     {
       "id": "event-a8ae0b11",
@@ -575,7 +647,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://oki-park.jp/userfiles/images/IMG_7923.JPG",
+      "image_credit": "圖：oki-park.jp",
+      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11548"
     },
     {
       "id": "event-39761681",
@@ -591,7 +666,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-11-27"
+      "first_seen": "2026-11-27",
+      "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366152.jpg",
+      "image_credit": "圖：jalan.net",
+      "image_credit_url": ""
     },
     {
       "id": "event-141bd10a",
@@ -607,7 +685,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://animefes.okinawa/wp-content/themes/animefes2027/img/front-page/logo2027.svg",
+      "image_credit": "圖：animefes.okinawa",
+      "image_credit_url": "https://animefes.okinawa/"
     },
     {
       "id": "event-1a0c4b72",
@@ -639,7 +720,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://yaese-kankou.com/wp/wp-content/uploads/2023/12/LINE_ALBUM_20230120_%E6%A1%9C%E3%83%A9%E3%82%A4%E3%83%88%E3%82%A2%E3%83%83%E3%83%97_231222-1024x768.jpg",
+      "image_credit": "圖：yaese-kankou.com",
+      "image_credit_url": "https://yaese-kankou.com/%EF%BC%BC%EF%BC%BC%E7%AC%AC20%E5%9B%9E%E3%82%84%E3%81%88%E3%81%9B%E6%A1%9C%E3%81%BE%E3%81%A4%E3%82%8A%EF%BC%8F%EF%BC%8F/"
     },
     {
       "id": "event-00d1a64f",
@@ -655,7 +739,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "image": "https://musiclaneokinawa.com/wp-content/uploads/2026/11/7f3f77acac879a53d244a348f711bae3-1.png",
+      "image_credit": "圖：musiclaneokinawa.com",
+      "image_credit_url": "https://musiclaneokinawa.com/archives/57386"
     },
     {
       "id": "event-27313d9b",
@@ -671,7 +758,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev214_02_yaese-cherry-blossom-festival.webp",
+      "image_credit": "圖：yaese-kankou.com",
+      "image_credit_url": "https://yaese-kankou.com/%ef%bc%bc%ef%bc%bc%e7%ac%ac19%e5%9b%9e%e3%82%84%e3%81%88%e3%81%9b%e6%a1%9c%e3%81%be%e3%81%a4%e3%82%8a%ef%bc%8f%ef%bc%8f/"
     },
     {
       "id": "event-35ad408e",
@@ -703,7 +793,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.city.uruma.lg.jp/images/10296/posuta-.jpg",
+      "image_credit": "圖：city.uruma.lg.jp",
+      "image_credit_url": "https://www.city.uruma.lg.jp/1007003000/event/p000038.html"
     },
     {
       "id": "event-3c1b32ac",
@@ -719,7 +812,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "image": "https://static.infomotion.app/erf/1796369735424_kanseichirashiihijishi.png",
+      "image_credit": "圖：urasoe-artmuseum.jp",
+      "image_credit_url": "https://urasoe-artmuseum.jp/event_topic/ishijishiws-20270124/"
     },
     {
       "id": "event-19acf9b7",
@@ -751,7 +847,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-11-25"
+      "first_seen": "2026-11-25",
+      "image": "https://www.city.okinawa.okinawa.jp/images/1312/keihin.png",
+      "image_credit": "圖：city.okinawa.okinawa.jp",
+      "image_credit_url": "https://www.city.okinawa.okinawa.jp/k031/sangyou/shinkou/shoukougyou/9649.html"
     },
     {
       "id": "event-a29c6598",
@@ -767,7 +866,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://www.vill.onna.okinawa.jp/userfiles/images/shokokanko/maturitaitoru.jpg?var=2026",
+      "image_credit": "圖：vill.onna.okinawa.jp",
+      "image_credit_url": "https://www.vill.onna.okinawa.jp/organize/section/1484816767/shoukougakari/1793064960/"
     },
     {
       "id": "event-c1e2b53f",
@@ -783,7 +885,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://cdn.peraichi.com/userData/612dbdf3-77bc-43a7-ba02-03780a001429/img/4f87cbf6-5daf-40a4-a67a-5f9d61e10c7b/2701_________.png",
+      "image_credit": "圖：aoriyae.hp.peraichi.com",
+      "image_credit_url": "https://aoriyae.hp.peraichi.com/"
     },
     {
       "id": "event-1c1c6b70",
@@ -799,7 +904,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://storage.googleapis.com/studio-design-asset-files/projects/ogO0mEjyq2/s-1920x920_v-frms_webp_1add7ce5-fd8f-4e98-a12f-68fc483b0115_middle.webp",
+      "image_credit": "圖：okinawamotorshow.com",
+      "image_credit_url": "https://okinawamotorshow.com/"
     },
     {
       "id": "event-ffc69c9f",
@@ -815,7 +923,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://oki-park.jp/userfiles/images/Slideshow/kaiyohaku/1789795450-OIOS2027.png",
+      "image_credit": "圖：oki-park.jp",
+      "image_credit_url": "https://oki-park.jp/kaiyohaku/newsrelease/detail/11333"
     },
     {
       "id": "event-cd4706a3",
@@ -831,7 +942,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-09"
+      "first_seen": "2026-11-09",
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev187_01_okinawa-orchid-show.webp",
+      "image_credit": "圖：oki-park.jp",
+      "image_credit_url": "https://oki-park.jp/oios/en/"
     },
     {
       "id": "event-e8ce03bf",
@@ -847,7 +961,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://static.wixstatic.com/media/ec9d6b_4b2b3b2947414c6896f3ba3377115c7c~mv2.jpg/v1/fill/w_290,h_404,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_6674.jpg",
+      "image_credit": "圖：musiclanefestival.com",
+      "image_credit_url": "https://www.musiclanefestival.com/"
     },
     {
       "id": "event-8abed950",
@@ -943,7 +1060,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "image": "https://okinawanheroes.com/cms/wp-content/uploads/2026/12/%E9%97%98%E7%89%9B%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%81%BE%E3%81%A4%E3%82%8A_%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BCs.jpg",
+      "image_credit": "圖：okinawanheroes.com",
+      "image_credit_url": "https://okinawanheroes.com/event/20270117_waido/"
     },
     {
       "id": "event-875ecd5f",
@@ -975,7 +1095,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.ishigakijima-marathon.jp/2027/wp-content/uploads/2026/08/header-right01.png",
+      "image_credit": "圖：ishigakijima-marathon.jp",
+      "image_credit_url": "https://www.ishigakijima-marathon.jp/"
     },
     {
       "id": "event-8efecb55",
@@ -991,7 +1114,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://okinawa-dai9.jp/12th/topimg-1.jpg",
+      "image_credit": "圖：okinawa-dai9.jp",
+      "image_credit_url": "https://okinawa-dai9.jp/"
     },
     {
       "id": "event-62f33f5a",
@@ -1007,7 +1133,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://static.infomotion.app/erf/1796807036099_%E7%AC%AC10%E5%9B%9E%E3%83%81%E3%83%A9%E3%82%B7_%E8%A1%A8.jpg",
+      "image_credit": "圖：yanbaru-fes.com",
+      "image_credit_url": "https://yanbaru-fes.com/"
     },
     {
       "id": "event-e47f28cb",
@@ -1023,7 +1152,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-09"
+      "first_seen": "2026-11-09",
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev161_01_ishigaki-island-marathon.webp",
+      "image_credit": "圖：visitokinawajapan.com",
+      "image_credit_url": ""
     },
     {
       "id": "event-020cf311",
@@ -1055,7 +1187,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://oki-park.jp/userfiles/images/2027EM_main.png",
+      "image_credit": "圖：oki-park.jp",
+      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11359"
     },
     {
       "id": "event-467c0c98",
@@ -1071,7 +1206,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://cdn.jalan.jp/ou/d/cs/common/image/img_228_nophoto.jpg",
+      "image_credit": "圖：nagocityrun.com",
+      "image_credit_url": "https://nagocityrun.com/"
     },
     {
       "id": "event-3ef0c9a0",
@@ -1087,7 +1225,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://oki-park.jp/userfiles/images/20270116_hanasaku.png",
+      "image_credit": "圖：oki-park.jp",
+      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11365"
     },
     {
       "id": "event-d663dee4",
@@ -1119,7 +1260,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://www.motobu-ka.com/new2019/wp-content/uploads/2026/11/052da01ff5518c01e919716d62abfdd5-722x1024.jpeg",
+      "image_credit": "圖：motobu-ka.com",
+      "image_credit_url": "https://www.motobu-ka.com/event_info/event_info-post-3312/"
     },
     {
       "id": "event-03f8fefc",
@@ -1135,7 +1279,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://www.okzm.jp/cms/wp-content/uploads/2026/12/nmaharasi-724x1024.png",
+      "image_credit": "圖：okzm.jp",
+      "image_credit_url": "https://www.okzm.jp/event/5507/"
     },
     {
       "id": "event-863f3e2b",
@@ -1167,7 +1314,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-27"
+      "first_seen": "2026-11-27",
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev175_01_motobu-cherry-blossom-festival.webp",
+      "image_credit": "圖：town.motobu.okinawa.jp",
+      "image_credit_url": "https://www.town.motobu.okinawa.jp/doc/2026111700026/"
     },
     {
       "id": "event-f32ac096",
@@ -1183,7 +1333,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://contents.perfect.ne.jp/media/gVCB1m/skmlk6zvfm.jpg",
+      "image_credit": "圖：princeiceworld.com",
+      "image_credit_url": "https://www.princeiceworld.com/posts/iceshow/zdfrhi"
     },
     {
       "id": "event-22e1799d",
@@ -1199,7 +1352,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://www.d-spulse.com/wp-content/uploads/2026/02/6ihDJAew-1024x768.jpeg",
+      "image_credit": "圖：d-spulse.com",
+      "image_credit_url": "https://www.d-spulse.com/topics/%e3%83%9b%e3%82%a8%e3%83%bc%e3%83%ab%e3%82%b9%e3%82%a4%e3%83%a0%e6%b2%96%e7%b8%84%e3%80%802027%e5%b9%b4%e9%96%8b%e5%82%ac%e6%97%a5%e7%a8%8b/"
     },
     {
       "id": "event-750d5b74",
@@ -1215,7 +1371,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://www.enagic-junioropen.com/images/tournament/EOU-2027.webp",
+      "image_credit": "圖：enagic-junioropen.com",
+      "image_credit_url": "https://www.enagic-junioropen.com/"
     },
     {
       "id": "event-a63a8aa7",
@@ -1231,7 +1390,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-18"
+      "first_seen": "2026-12-18",
+      "image": "https://prcdn.freetls.fastly.net/release_image/86049/106/86049-106-23396faa48b8a94c8f0fec2292740795-3900x2600.jpg",
+      "image_credit": "圖：prtimes.jp",
+      "image_credit_url": ""
     },
     {
       "id": "event-c53fa83e",
@@ -1247,7 +1409,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://ryubo.jp/wp-content/uploads/2026/12/bungu-exposition27__800.jpg",
+      "image_credit": "圖：ryubo.jp",
+      "image_credit_url": "https://ryubo.jp/stationery-exhibiton-mini2027/"
     },
     {
       "id": "event-36c2d884",
@@ -1263,7 +1428,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "image": "https://static.infomotion.app/erf/1796715325364_Okinawa_Travel_Longevity.png",
+      "image_credit": "圖：antb.asia",
+      "image_credit_url": "https://antb.asia/"
     },
     {
       "id": "event-b3bde8e7",
@@ -1279,7 +1447,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "image": "https://www.town.haebaru.lg.jp/uploaded/life/20550_35968_img.jpg",
+      "image_credit": "圖：town.haebaru.lg.jp",
+      "image_credit_url": "https://www.town.haebaru.lg.jp/soshiki/17/20279.html"
     },
     {
       "id": "event-e18f9f77",
@@ -1327,7 +1498,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://www.nt-okinawa.or.jp/images/performance/1.10_%E5%B3%B6%E5%B0%BB%E7%B4%80%E5%B8%8C%E3%81%AE%E4%BC%9A%EF%BC%88%E8%A1%A8%EF%BC%89.jpg",
+      "image_credit": "圖：nt-okinawa.or.jp",
+      "image_credit_url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2882"
     },
     {
       "id": "event-672a348e",
@@ -1343,7 +1517,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://s3.ap-northeast-1.amazonaws.com/jp.nnear.upload/1793260744420_raden01.png",
+      "image_credit": "圖：urasoe-artmuseum.jp",
+      "image_credit_url": "https://urasoe-artmuseum.jp/event_topic/radenclass_4nd/"
     },
     {
       "id": "event-81681ce8",
@@ -1391,7 +1568,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "image": "https://www.nt-okinawa.or.jp/images/performance/20261005135251_00001.jpg",
+      "image_credit": "圖：nt-okinawa.or.jp",
+      "image_credit_url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2871"
     },
     {
       "id": "event-4683cc16",
@@ -1407,7 +1587,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "image": "https://image.jimcdn.com/app/cms/image/transf/dimension=960x10000:format=png/path/s0791e270691b930c/image/i73bdf4fd28207190/version/1749699665/image.png",
+      "image_credit": "圖：nakagusukukk.com",
+      "image_credit_url": "https://www.nakagusukukk.com/new/nw/"
     },
     {
       "id": "event-0e5242d9",
@@ -1439,7 +1622,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://static.infomotion.app/erf/1797049435306_沖縄国際洋蘭博覧会2026大賞受賞株.png",
+      "image_credit": "圖：bios-hill.co.jp",
+      "image_credit_url": "https://www.bios-hill.co.jp/19711/"
     },
     {
       "id": "event-c32fc895",
@@ -1455,7 +1641,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-08"
+      "first_seen": "2026-11-08",
+      "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366167a.jpg",
+      "image_credit": "圖：jalan.net",
+      "image_credit_url": ""
     },
     {
       "id": "today-c24afbf4",
@@ -1519,7 +1708,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.city.nanjo.okinawa.jp/userfiles/images/run_head_2027.png",
+      "image_credit": "圖：city.nanjo.okinawa.jp",
+      "image_credit_url": "https://www.city.nanjo.okinawa.jp/topics/1791877753/"
     },
     {
       "id": "today-880e3aad",
@@ -1551,7 +1743,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "image": "https://nagannu.com/wp/wp-content/uploads/2026/03/plan05.jpg",
+      "image_credit": "圖：nagannu.com",
+      "image_credit_url": "https://nagannu.com/plan/whale-watching/"
     },
     {
       "id": "event-09fb1cac",
@@ -1567,7 +1762,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev205_01_shurijo-castle-new-years.webp",
+      "image_credit": "圖：oki-park.jp",
+      "image_credit_url": "https://oki-park.jp/shurijo/events/detail/11583"
     },
     {
       "id": "event-ec33a5b4",
@@ -1583,7 +1781,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366162.jpg",
+      "image_credit": "圖：jalan.net",
+      "image_credit_url": ""
     },
     {
       "id": "event-5d62fa56",
@@ -1599,7 +1800,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://www.seawoodhotel.com/iidasangyo_2023/wp-content/uploads/2026/11/newyear_event_2027.jpg",
+      "image_credit": "圖：seawoodhotel.com 官網",
+      "image_credit_url": "https://www.seawoodhotel.com/2026/11/info_20261130_01.html"
     },
     {
       "id": "event-4eb1813b",
@@ -1615,7 +1819,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-26"
+      "first_seen": "2026-11-26",
+      "image": "https://www.kozapa-osi.jp/datas/news/images/1_020261116121143_0X24x.jpg",
+      "image_credit": "圖：kozapa-osi.jp",
+      "image_credit_url": "https://www.kozapa-osi.jp/news/detail.php?id=610"
     },
     {
       "id": "event-426e56ce",
@@ -1631,7 +1838,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-14"
+      "first_seen": "2026-11-14",
+      "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366163.jpg",
+      "image_credit": "圖：jalan.net",
+      "image_credit_url": ""
     },
     {
       "id": "event-e23b0634",
@@ -1663,7 +1873,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://twin-line-hotel-yanbaru.jp/wp/wp-content/uploads/2026/02/TWIN-LINE-HOTEL-YANBARU-OKINAWA-JAPAN-Takibi-Bar-1024x770.jpg",
+      "image_credit": "圖：twin-line-hotel-yanbaru.jp",
+      "image_credit_url": "https://twin-line-hotel-yanbaru.jp/post-1977/"
     },
     {
       "id": "event-6a348751",
@@ -1679,7 +1892,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366166a.jpg",
+      "image_credit": "圖：jalan.net",
+      "image_credit_url": ""
     },
     {
       "id": "event-e73b27e0",
@@ -1695,7 +1911,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-15"
+      "first_seen": "2026-11-15",
+      "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366172a.jpg",
+      "image_credit": "圖：jalan.net",
+      "image_credit_url": ""
     },
     {
       "id": "event-ace6ac05",
@@ -1711,7 +1930,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-19"
+      "first_seen": "2026-11-19",
+      "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366161a.jpg",
+      "image_credit": "圖：jalan.net",
+      "image_credit_url": ""
     },
     {
       "id": "event-20764b55",
@@ -1727,7 +1949,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://sesoko.hiltonjapan.co.jp/img/plans/up_img/restaurants/20261019085548_img_l.jpg",
+      "image_credit": "圖：sesoko.hiltonjapan.co.jp",
+      "image_credit_url": "https://sesoko.hiltonjapan.co.jp/plans/restaurants/event/winter-sake-event"
     },
     {
       "id": "event-f4cbea5a",
@@ -1775,7 +2000,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://www.okinawakyoukai.jp/files/libs/1100/s/201812311622188758.jpg?1658888468",
+      "image_credit": "圖：okinawakyoukai.jp",
+      "image_credit_url": "https://www.okinawakyoukai.jp/pages/21/"
     },
     {
       "id": "event-5bdc3ced",
@@ -1791,7 +2019,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": true,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://ryukyuhotel.kenhotels.com/wp/wp-content/uploads/2026/07/8ee50fc61a594544e35c3e3c0af56338.jpg",
+      "image_credit": "圖：ryukyuhotel.kenhotels.com",
+      "image_credit_url": "https://ryukyuhotel.kenhotels.com/news/122866"
     },
     {
       "id": "event-fa4f1124",
@@ -1807,7 +2038,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://ryukyuhotel.kenhotels.com/wp/wp-content/uploads/2026/10/6084bae5884c7884853a6bdda759ade9-1280x850.png",
+      "image_credit": "圖：ryukyuhotel.kenhotels.com",
+      "image_credit_url": "https://ryukyuhotel.kenhotels.com/news/122231"
     },
     {
       "id": "event-c8185475",
@@ -1823,7 +2057,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://static.infomotion.app/erf/1796806640100_flyer-front.jpg",
+      "image_credit": "圖：instagram.com",
+      "image_credit_url": "https://www.instagram.com/estinate_hotel_naha/reel/DgCwXslv1U5/"
     },
     {
       "id": "event-885c5270",
@@ -1839,7 +2076,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://cdn.jalan.jp/ou/d/cs/common/image/img_228_nophoto.jpg",
+      "image_credit": "圖：jalan.net",
+      "image_credit_url": ""
     },
     {
       "id": "event-46c8d6eb",
@@ -1855,7 +2095,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "image": "https://prcdn.freetls.fastly.net/release_image/91059/53/91059-53-b95d31fd3a37cbbb88a1583278fdefbe-1920x1280.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
+      "image_credit": "圖：haimurubushi.co.jp",
+      "image_credit_url": "https://www.haimurubushi.co.jp/news/9574"
     },
     {
       "id": "event-f6c07e07",
@@ -1871,7 +2114,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "image": "https://www.loisir-naha.com/datas/images/2026/12/03/0376f2c74a70003e2e9df80ac6ac01a0a587b7df.jpg",
+      "image_credit": "圖：loisir-naha.com",
+      "image_credit_url": "https://www.loisir-naha.com/news/557/"
     },
     {
       "id": "event-3a24f483",
@@ -1887,7 +2133,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://www.kanucha.jp/document/uploads/2026/12/CD_non-balloon01.jpg",
+      "image_credit": "圖：kanucha.jp",
+      "image_credit_url": "https://www.kanucha.jp/information/1716651"
     },
     {
       "id": "event-aa4c6da8",
@@ -1903,7 +2152,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.terrace.co.jp/busena/archives/images/news/event/2025_newyear/2024_2025_b_ryukyu_utage_720_480_03.jpg",
+      "image_credit": "圖：terrace.co.jp",
+      "image_credit_url": "https://www.terrace.co.jp/busena/news/post_55648.php"
     },
     {
       "id": "event-94e8f897",
@@ -1919,7 +2171,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "image": "https://www.seawoodhotel.com/iidasangyo_2023/wp-content/uploads/2026/09/seawood_countdown_2027.jpg",
+      "image_credit": "圖：seawoodhotel.com",
+      "image_credit_url": "https://www.seawoodhotel.com/2026/09/info_20260915.html"
     },
     {
       "id": "event-b7ea358d",
@@ -1935,7 +2190,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://static.infomotion.app/erf/1796873228601_1028photo-001.jpg",
+      "image_credit": "圖：ryukyuorion.kenhotels.com",
+      "image_credit_url": "https://ryukyuorion.kenhotels.com/news/434"
     },
     {
       "id": "event-6a735b59",
@@ -1951,7 +2209,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://www.okinawa.oriental-hotels.com//datas/cache/images/2023/11/08/800x533_ea1e9d427fb5664c32c517a73e421e58_f3873747a132651fc21ca6736ab95887bfc4ef29.jpg",
+      "image_credit": "圖：okinawa.oriental-hotels.com",
+      "image_credit_url": "https://www.okinawa.oriental-hotels.com/news/946/"
     },
     {
       "id": "event-7bd976fa",
@@ -1967,7 +2228,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://static.infomotion.app/erf/1797049163993_%E6%98%9F%E7%A9%BA%E3%81%AB%E3%81%8E%E3%82%8F%E3%81%86%E3%83%93%E3%82%AA%E3%82%B9%E3%81%AE%E4%B8%98.png",
+      "image_credit": "圖：bios-hill.co.jp",
+      "image_credit_url": "https://www.bios-hill.co.jp/19605/"
     },
     {
       "id": "event-1751aca0",
@@ -1983,7 +2247,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "image": "https://cdn.web.junglia.jp/media/file/c0ef8aa0-8f11-4d7b-99c9-4dce65b03f2b/nightfes_2MB.jpg",
+      "image_credit": "圖：junglia.jp",
+      "image_credit_url": "https://junglia.jp/event/new-year-2026-2027"
     },
     {
       "id": "event-e6cbffdd",
@@ -1999,7 +2266,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://cdn.web.junglia.jp/media/file/c0ef8aa0-8f11-4d7b-99c9-4dce65b03f2b/nightfes_2MB.jpg",
+      "image_credit": "圖：junglia.jp",
+      "image_credit_url": "https://junglia.jp/event/new-year-2026-2027"
     },
     {
       "id": "event-fb51be1b",
@@ -2015,7 +2285,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/10/1228_%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E7%94%BB%E5%83%8F%E7%94%A8-1024x434.jpg",
+      "image_credit": "圖：naha-palette.jp",
+      "image_credit_url": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/10/1228%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%9C%89%EF%BC%89.pdf"
     },
     {
       "id": "event-5ecb2a18",
@@ -2031,7 +2304,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://ryukyushimpo.jp/tachyon/2026/11/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%83%E3%83%88-2026-11-14-163646_edit.png?fit=700%2C467",
+      "image_credit": "圖：ryukyushimpo.jp",
+      "image_credit_url": "https://ryukyushimpo.jp/national/entry-5600746.html"
     },
     {
       "id": "event-983ef8fc",
@@ -2047,7 +2323,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "image": "https://www.nahart.jp/userfiles/images/2026jisyukyosai/2612opera.JPG",
+      "image_credit": "圖：nahart.jp",
+      "image_credit_url": "https://www.nahart.jp/stage/operaokinawastory/"
     },
     {
       "id": "event-fd71f987",
@@ -2063,7 +2342,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "image": "https://i0.wp.com/api.okinawa-kougeinomori.jp/wp-content/uploads/2026/12/1000010062.png?resize=600%2C800&ssl=1",
+      "image_credit": "圖：okinawa-kougeinomori.jp",
+      "image_credit_url": "https://okinawa-kougeinomori.jp/event/19555"
     },
     {
       "id": "event-83f1ea54",
@@ -2079,7 +2361,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://dorigin-www.ashibinaa.com/uploads/202611/a13d0246753dc44947f1a68fd1bf3c22.jpg",
+      "image_credit": "圖：dorigin-www.ashibinaa.com",
+      "image_credit_url": "https://dorigin-www.ashibinaa.com/news_detail.html?code=1968"
     },
     {
       "id": "event-f0314d74",
@@ -2111,7 +2396,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://fcryukyu.com/wp-content/uploads/2026/10/1027peacecupKV2.jpg",
+      "image_credit": "圖：fcryukyu.com",
+      "image_credit_url": "https://fcryukyu.com/news/68808/"
     },
     {
       "id": "event-83292bbd",
@@ -2143,7 +2431,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-19"
+      "first_seen": "2026-11-19",
+      "image": "https://static.infomotion.app/erf/1794645320266_IMG_3854.jpeg",
+      "image_credit": "圖：yume-music.rgr.jp",
+      "image_credit_url": "https://yume-music.rgr.jp/"
     },
     {
       "id": "event-0f526c30",
@@ -2159,7 +2450,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://musical-toukenranbu.jp/s3/skiyaki/uploads/ckeditor/pictures/880961/content_TR_SRS26_MV_nocr.jpg",
+      "image_credit": "圖：musical-toukenranbu.jp",
+      "image_credit_url": "https://musical-toukenranbu.jp/pages/shinkenranbusai2026"
     },
     {
       "id": "event-423f8d55",
@@ -2175,7 +2469,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://www.nohgaku.or.jp/hubfs/LP/kata2026_winter/kata2026_winter_1.png",
+      "image_credit": "圖：nohgaku.or.jp",
+      "image_credit_url": "https://www.nohgaku.or.jp/performance/kata2026_winter"
     },
     {
       "id": "event-0a05167b",
@@ -2191,7 +2488,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "image": "https://www.nt-okinawa.or.jp/images/performance/20261101105444_00001.jpg",
+      "image_credit": "圖：nt-okinawa.or.jp",
+      "image_credit_url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2879"
     },
     {
       "id": "event-9e219a6d",
@@ -2207,7 +2507,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "image": "https://www.motobu-ka.com/new2019/wp-content/uploads/2026/11/8074147dceb00de4fe2e544a1dc292b0-718x1024.jpeg",
+      "image_credit": "圖：motobu-ka.com",
+      "image_credit_url": "https://www.motobu-ka.com/event_info/event_info-post-3315/"
     },
     {
       "id": "event-1854e886",
@@ -2223,7 +2526,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "image": "https://oflp.jp/wp-content/uploads/2026/11/image1-725x1024.jpeg",
+      "image_credit": "圖：oflp.jp",
+      "image_credit_url": "https://oflp.jp/event_info/3942.html"
     },
     {
       "id": "event-db252920",
@@ -2239,7 +2545,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://shurijocastle.okinawa/wp-content/uploads/2026/11/%E9%A6%96%E9%87%8C%E5%9F%8E%E5%BE%A9%E8%88%88%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%90%E3%83%B3%EF%BC%88%E7%9F%B3%E5%9E%A3%EF%BC%89-1095x1536.jpg",
+      "image_credit": "圖：shurijocastle.okinawa",
+      "image_credit_url": "https://shurijocastle.okinawa/events/9593/"
     },
     {
       "id": "event-33926008",
@@ -2255,7 +2564,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "image": "https://prcdn.freetls.fastly.net/release_image/76018/34/76018-34-0502887955559bc17d28083945d584cc-2576x1449.jpg",
+      "image_credit": "圖：prtimes.jp",
+      "image_credit_url": ""
     },
     {
       "id": "event-09236a7c",
@@ -2271,7 +2583,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://image-cdn.aeonmall.jp/uploads/2a943c5e-0dfc-4f64-86dd-c6ba787580c0.jpg?width=1200&amp",
+      "image_credit": "圖：okinawarycom.aeonmall.jp",
+      "image_credit_url": "https://okinawarycom.aeonmall.jp/event/0ff4759f-9681-4471-8827-ce110316fbbf"
     },
     {
       "id": "event-f07a96a2",
@@ -2319,7 +2634,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "image": "https://static.infomotion.app/erf/1796471469060_Magic＆Jazz-Christmas～-聖夜を彩るマジック＆ジャズディナー～チラシ.jpg",
+      "image_credit": "圖：southernbeach-okinawa.com",
+      "image_credit_url": "https://www.southernbeach-okinawa.com/news/69/"
     },
     {
       "id": "event-9b934c48",
@@ -2335,7 +2653,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://haraiso.gallery/wp-content/uploads/2026/12/680-390_syogatsu2026.jpg",
+      "image_credit": "圖：haraiso.gallery",
+      "image_credit_url": "https://haraiso.gallery/exhibition/%e3%80%90gallery%e3%81%af%e3%82%89%e3%81%84%e3%81%9d%e8%ad%98%e5%90%8d%e5%9c%92%e3%80%91%e3%81%8a%e6%ad%a3%e6%9c%88%e3%81%ae%e6%ba%96%e5%82%99%e5%b8%82-2026/"
     },
     {
       "id": "event-dac1370e",
@@ -2351,7 +2672,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/12/1223_%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E7%94%BB%E5%83%8F%E7%94%A8-2.jpg",
+      "image_credit": "圖：naha-palette.jp",
+      "image_credit_url": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/10/1223%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%9C%89%EF%BC%89.pdf"
     },
     {
       "id": "event-786f7780",
@@ -2367,7 +2691,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://twin-line-hotel-yanbaru.jp/wp/wp-content/uploads/2026/09/Christmas-yoko-1024x683.jpg",
+      "image_credit": "圖：twin-line-hotel-yanbaru.jp",
+      "image_credit_url": "https://twin-line-hotel-yanbaru.jp/post-1883/"
     },
     {
       "id": "event-fb1d0482",
@@ -2431,7 +2758,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.okinawa100k.jp/2026/wp-content/uploads/2026/06/header_banner2.jpg",
+      "image_credit": "圖：okinawa100k.jp",
+      "image_credit_url": "https://www.okinawa100k.jp/outline/"
     },
     {
       "id": "event-52eb821e",
@@ -2463,7 +2793,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://www.vill.yomitan.okinawa.jp/material/images/group/39/yamaimo.jpg",
+      "image_credit": "圖：vill.yomitan.okinawa.jp",
+      "image_credit_url": "https://www.vill.yomitan.okinawa.jp/soshiki/einochisan/6989.html"
     },
     {
       "id": "event-58fb7707",
@@ -2479,7 +2812,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "image": "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x10000:format=jpg/path/s28712f9d12a0fc1c/image/i60d50ed359822ff2/version/1762960100/image.jpg",
+      "image_credit": "圖：akahachi.jimdofree.com 官網",
+      "image_credit_url": "https://akahachi.jimdofree.com/"
     },
     {
       "id": "event-2d1e47aa",
@@ -2495,7 +2831,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-09"
+      "first_seen": "2026-11-09",
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev152_01_okinawa-ultra-marathon.webp",
+      "image_credit": "圖：visitokinawajapan.com",
+      "image_credit_url": ""
     },
     {
       "id": "event-fcdb9b14",
@@ -2511,7 +2850,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-11-19"
+      "first_seen": "2026-11-19",
+      "image": "https://static.infomotion.app/erf/1794613865438_261220pianolive.jpg",
+      "image_credit": "圖：instagram.com",
+      "image_credit_url": "https://www.instagram.com/yokonopiano/"
     },
     {
       "id": "event-80604dc9",
@@ -2527,7 +2869,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://static.infomotion.app/erf/1796980437029_IG_feed01.jpeg",
+      "image_credit": "圖：instagram.com",
+      "image_credit_url": "https://www.instagram.com/npo.cousa/"
     },
     {
       "id": "event-d5ab13c7",
@@ -2543,7 +2888,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "image": "https://www.yonabaru.okinawa/userfiles/images/261220_ryukyubuyou2.jpg",
+      "image_credit": "圖：yonabaru.okinawa",
+      "image_credit_url": "https://www.yonabaru.okinawa/event/1794745467/"
     },
     {
       "id": "event-dfd68cf7",
@@ -2575,7 +2923,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "image": "https://okicul-pr.jp/200_/300_/5b8d691658e0303bf2c21ca5b1a653a29bede97e.jpg",
+      "image_credit": "圖：okicul-pr.jp",
+      "image_credit_url": "https://okicul-pr.jp/200_/300_/2026-10-01-10-22.html"
     },
     {
       "id": "event-68dbe9eb",
@@ -2591,7 +2942,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-18"
+      "first_seen": "2026-12-18",
+      "image": "https://static.infomotion.app/erf/1796001247488_kumejima_asaichi_yoko_v10.png",
+      "image_credit": "圖：kumejima-dmo.or.jp",
+      "image_credit_url": "https://kumejima-dmo.or.jp/asaichi/"
     },
     {
       "id": "event-1a4fae55",
@@ -2607,7 +2961,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://oki-park.jp/userfiles/images/HP%285%29.jpeg",
+      "image_credit": "圖：oki-park.jp",
+      "image_credit_url": "https://oki-park.jp/shurijo/events/detail/11582"
     },
     {
       "id": "event-32fde4ae",
@@ -2623,7 +2980,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://static.infomotion.app/1793159050855_%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%EF%BC%88%E6%B7%BB%E4%BB%98%E7%94%A8%EF%BC%89.png",
+      "image_credit": "圖：tomigusuku-taiikukan.com",
+      "image_credit_url": "https://www.tomigusuku-taiikukan.com/notice/6719-2/"
     },
     {
       "id": "event-095c5e1c",
@@ -2911,7 +3271,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "image": "https://www.city.uruma.lg.jp/images/11037/risaitaruomote.jpg",
+      "image_credit": "圖：city.uruma.lg.jp",
+      "image_credit_url": "https://www.city.uruma.lg.jp/3001007000/event/p000295.html"
     },
     {
       "id": "event-b00cef0a",
@@ -2943,7 +3306,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.tms-news.jp/assets/img/common/other/fb_image.jpg",
+      "image_credit": "圖：tms-news.jp 官網",
+      "image_credit_url": "https://www.tms-news.jp/whalewatching/"
     },
     {
       "id": "event-81ea63dc",
@@ -2959,7 +3325,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "image": "https://www.neopark.co.jp/wp-content/uploads/2026/11/S__223936528_0-750x1061.jpg",
+      "image_credit": "圖：neopark.co.jp",
+      "image_credit_url": "https://www.neopark.co.jp/topics/35411/"
     },
     {
       "id": "event-9337b841",
@@ -2975,7 +3344,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-25"
+      "first_seen": "2026-11-25",
+      "image": "https://static.infomotion.app/erf/1795152231688_東南植物楽園-クリスマス年末年始イベント.jpg",
+      "image_credit": "圖：southeast-botanical.jp",
+      "image_credit_url": "https://www.southeast-botanical.jp/christmas_newyear/"
     },
     {
       "id": "event-d9411b21",
@@ -2991,7 +3363,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "image": "https://www.chatan.jp/kosodate/plaza/kanaihole/jisyubunkajigyou/reiwa8nendo/grandpa.images/grandpatirasi2.png",
+      "image_credit": "圖：chatan.jp",
+      "image_credit_url": "https://www.chatan.jp/kosodate/plaza/kanaihole/jisyubunkajigyou/reiwa8nendo/grandpa.html"
     },
     {
       "id": "event-d70b7e0c",
@@ -3007,7 +3382,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-09"
+      "first_seen": "2026-11-09",
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev153_01_chirstmas-fantasy.webp",
+      "image_credit": "圖：xmas-fantasy.com",
+      "image_credit_url": "https://www.xmas-fantasy.com/english.html#china2"
     },
     {
       "id": "event-7aa72837",
@@ -3023,7 +3401,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "image": "https://prcdn.freetls.fastly.net/release_image/99487/1158/99487-1158-f58da5566fdb4670fa006030bd1c745e-1840x1228.jpg",
+      "image_credit": "圖：prtimes.jp",
+      "image_credit_url": ""
     },
     {
       "id": "event-36dc2a11",
@@ -3039,7 +3420,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.nt-okinawa.or.jp/images/performance/261219_omote.jpg",
+      "image_credit": "圖：nt-okinawa.or.jp",
+      "image_credit_url": "https://www.nt-okinawa.or.jp/performance-info/detail?performance_id=2816"
     },
     {
       "id": "event-9a1955de",
@@ -3055,7 +3439,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://onsen-gastronomy.com/wp-content/uploads/2026/10/e27a9060de91d1d0e5b27df50fc71648.jpg",
+      "image_credit": "圖：onsen-gastronomy.com",
+      "image_credit_url": "https://onsen-gastronomy.com/eventinfo/ginoza-20261212/"
     },
     {
       "id": "event-2f691650",
@@ -3071,7 +3458,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-19"
+      "first_seen": "2026-11-19",
+      "image": "https://kandigi.s3.ap-northeast-1.amazonaws.com/images/event/%5B7179%5D%5B1%5D%E7%AC%AC2%E5%9B%9E_%E3%81%AF%E3%81%BE%E3%81%B2%E3%81%8C%E3%81%B8%E3%82%93%E3%81%96%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88.png",
+      "image_credit": "圖：promo-uruma.com",
+      "image_credit_url": "https://www.promo-uruma.com/team_quest/hamahiga_henza"
     },
     {
       "id": "event-0cdba157",
@@ -3087,7 +3477,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "image": "https://www.nakagusuku-jo.jp/wp-content/uploads/2026/11/wakateda_2026a.webp",
+      "image_credit": "圖：nakagusuku-jo.jp",
+      "image_credit_url": "https://www.nakagusuku-jo.jp/6577.html"
     },
     {
       "id": "event-51ee3a5e",
@@ -3103,7 +3496,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://ryukyuhotel.kenhotels.com/wp/wp-content/uploads/2026/10/37cc24f0ca17115dc14c27779358d3a7-1280x850.jpg",
+      "image_credit": "圖：ryukyuhotel.kenhotels.com",
+      "image_credit_url": "https://ryukyuhotel.kenhotels.com/news/122200"
     },
     {
       "id": "event-d34b3868",
@@ -3119,7 +3515,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": true,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "image": "https://static.infomotion.app/erf/1796706169841_チラシ表.jpg",
+      "image_credit": "圖：prtimes.com",
+      "image_credit_url": "https://prtimes.com/main/html/rd/p/000000001.000196430.html"
     },
     {
       "id": "event-a25a8548",
@@ -3135,7 +3534,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "image": "https://oki-park.jp/userfiles/images/wintersp_bana.png",
+      "image_credit": "圖：oki-park.jp",
+      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11540"
     },
     {
       "id": "event-8e313919",
@@ -3151,7 +3553,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://oki-park.jp/userfiles/images/20261219-01.jpg",
+      "image_credit": "圖：oki-park.jp",
+      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11587"
     },
     {
       "id": "event-db38b6c7",
@@ -3167,7 +3572,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "image": "https://www.town.haebaru.lg.jp/uploaded/image/7609.png",
+      "image_credit": "圖：town.haebaru.lg.jp",
+      "image_credit_url": "https://www.town.haebaru.lg.jp/site/kankou/20515.html"
     },
     {
       "id": "event-9ea9c002",
@@ -3183,7 +3591,10 @@
       "tourist_impact": "low",
       "local_life": true,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://oki-park.jp/userfiles/images/meioueisa2.jpg",
+      "image_credit": "圖：oki-park.jp",
+      "image_credit_url": "https://oki-park.jp/kaiyohaku/events/detail/11588"
     },
     {
       "id": "event-373c928c",
@@ -3199,7 +3610,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-12"
+      "first_seen": "2026-11-12",
+      "image": "https://www.xmas-fantasy.com/img/2023/link-free01.jpg",
+      "image_credit": "圖：xmas-fantasy.com",
+      "image_credit_url": "https://www.xmas-fantasy.com/"
     },
     {
       "id": "event-57806497",
@@ -3215,7 +3629,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "image": "https://static.infomotion.app/erf/1796178985345_RYLもとぶ牛_0003.jpg",
+      "image_credit": "圖：royalview-churaumi.com",
+      "image_credit_url": "https://royalview-churaumi.com/restaurant/"
     },
     {
       "id": "event-15646b82",
@@ -3231,23 +3648,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
-    },
-    {
-      "id": "event-b13aca51",
-      "kind": "event",
-      "title": "【新店オープン】イオン那覇ショッピングセンターにはるやま店舗が12月19日(土)よりオープン!",
-      "summary": "【新店開幕】Haruyama店將於12月19日星期六在永旺那霸購物中心開幕！",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000790.000030981.html",
-      "date": "2026-12-19",
-      "date_end": "2027-01-18",
-      "area": "那霸",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-16",
+      "image": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/12/1219_%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E7%94%BB%E5%83%8F%E7%94%A8-1024x434.jpg",
+      "image_credit": "圖：naha-palette.jp",
+      "image_credit_url": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/12/1219%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%9C%89%EF%BC%89-1.pdf"
     },
     {
       "id": "event-9e5938f3",
@@ -3263,7 +3667,29 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://ros-cms-data.s3.ap-northeast-1.amazonaws.com/_file/12163/b81e7e50b0.png?1794630369",
+      "image_credit": "圖：kukuru-itomancity.jp",
+      "image_credit_url": "https://www.kukuru-itomancity.jp/event_entry1.php?eid=368893"
+    },
+    {
+      "id": "event-b13aca51",
+      "kind": "event",
+      "title": "Haruyama店",
+      "summary": "【新店開幕】Haruyama店將於12月19日星期六在永旺那霸購物中心開幕！",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000790.000030981.html",
+      "date": "2026-12-19",
+      "date_end": "2027-01-18",
+      "area": "那霸",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-19",
+      "image": "https://prcdn.freetls.fastly.net/release_image/30981/790/30981-790-80950793846bbf2a69bcc82bf1a1b688-3300x2475.jpg",
+      "image_credit": "圖：prtimes.jp",
+      "image_credit_url": ""
     },
     {
       "id": "event-6aca824a",
@@ -3279,7 +3705,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "image": "https://goldenkings.bl.kuroco-img.app/v=1792158907/files/user/_/lp/2026/game/mv-img/26-27_1219-20_pc_20261016.jpg?auto=webp&width=1920",
+      "image_credit": "圖：goldenkings.jp",
+      "image_credit_url": "https://goldenkings.jp/game_20261219_20261220/"
     },
     {
       "id": "event-6b6dfccf",
@@ -3295,7 +3724,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-14"
+      "first_seen": "2026-12-14",
+      "image": "https://goldenkings.bl.kuroco-img.app/v=1792158907/files/user/_/lp/2026/game/mv-img/26-27_1219-20_pc_20261016.jpg?auto=webp&width=1920",
+      "image_credit": "圖：goldenkings.jp",
+      "image_credit_url": "https://goldenkings.jp/game_20261219_20261220/"
     },
     {
       "id": "event-cc83dadc",
@@ -3311,7 +3743,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.city.uruma.lg.jp/images/10701/260811_sumo_uruma_poster_02_ol_mihon.jpg",
+      "image_credit": "圖：city.uruma.lg.jp",
+      "image_credit_url": "https://www.city.uruma.lg.jp/1007004000/contents/p000124.html"
     },
     {
       "id": "event-8c006337",
@@ -3629,7 +4064,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/042/027/r8syurijo.jpg",
+      "image_credit": "圖：pref.okinawa.jp",
+      "image_credit_url": "https://www.pref.okinawa.jp/bunkakoryu/bunkageijutsu/1009673/1009684/1042027.html"
     },
     {
       "id": "event-184a2eed",
@@ -3645,7 +4083,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "image": "https://cdn.goope.jp/94528/261203091252-6b10b404c677f.jpg",
+      "image_credit": "圖：r.goope.jp",
+      "image_credit_url": "https://r.goope.jp/m-irabu/info/7018232"
     },
     {
       "id": "event-5db08364",
@@ -3661,7 +4102,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-25"
+      "first_seen": "2026-11-25",
+      "image": "https://www.uds-hotels.com/wp/wp-content/uploads/2026/11/HP_event用.png",
+      "image_credit": "圖：uds-hotels.com",
+      "image_credit_url": "https://www.uds-hotels.com/anteroom/naha/exhibition/exhibition/12%e7%b5%84%e3%81%ae%e3%82%af%e3%83%aa%e3%82%a8%e3%82%a4%e3%82%bf%e3%83%bc%e3%81%ab%e3%82%88%e3%82%8b%e3%83%9b%e3%83%86%e3%83%ab%e3%82%b9%e3%83%86%e3%82%a4%e3%81%a8%e4%bd%93%e9%a8%93%e3%81%ae%e8%a8%98/"
     },
     {
       "id": "news-12a93be2",
@@ -3902,7 +4346,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "image": "https://static.infomotion.app/erf/1796711362550_第27回浦添市小中学校美術作品展.png",
+      "image_credit": "圖：urasoe-artmuseum.jp",
+      "image_credit_url": "https://urasoe-artmuseum.jp"
     },
     {
       "id": "news-9f7df265",
@@ -4128,7 +4575,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-09",
+      "image": "https://media.d-department.com/wp/wp-content/uploads/2026/11/9f910ed19cf74a9e1ee9127aa0d10913-980x491.png",
+      "image_credit": "圖：d-department.com",
+      "image_credit_url": "https://www.d-department.com/item/DD_EVENT_72776.html"
     },
     {
       "id": "event-f43992d1",
@@ -4144,7 +4594,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-18"
+      "first_seen": "2026-11-18",
+      "image": "https://static.infomotion.app/erf/1794894058470_edamaten14.jpg",
+      "image_credit": "圖：curiositiesokinawa.weebly.com",
+      "image_credit_url": "http://curiositiesokinawa.weebly.com/"
     },
     {
       "id": "news-20e139e3",
@@ -4385,7 +4838,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://banna.jp/wp/wp-content/uploads/2026/11/HPトップ画像.png",
+      "image_credit": "圖：banna.jp",
+      "image_credit_url": "https://banna.jp/events/1841"
     },
     {
       "id": "event-89efac52",
@@ -4401,7 +4857,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "image": "https://naha-palette.jp/gallery/cms/wp-content/uploads/2026/12/20261124174009-pdf.jpg",
+      "image_credit": "圖：naha-palette.jp",
+      "image_credit_url": "https://naha-palette.jp/gallery/event/5342"
     },
     {
       "id": "event-c274c2ef",
@@ -4417,7 +4876,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "image": "https://prcdn.freetls.fastly.net/release_image/193459/15/193459-15-f901f6ca67d553ac324c52e54f68104f-1414x1075.jpg",
+      "image_credit": "圖：prtimes.jp",
+      "image_credit_url": ""
     },
     {
       "id": "event-3cd4a07b",
@@ -4433,12 +4895,15 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-06"
+      "first_seen": "2026-12-06",
+      "image": "https://www.jalan.net/jalan/img/6/event/0366/KM/e366159a.jpg",
+      "image_credit": "圖：jalan.net",
+      "image_credit_url": ""
     },
     {
       "id": "event-9cf76c5b",
       "kind": "event",
-      "title": "特別展覽《邁向與神奇森林共同生活的未來》的通知",
+      "title": "特別展覽《邁向與神奇森林共同生活的未來》",
       "summary": "特展通知\n \n 邁向與神奇森林共同生活的未來。攝影師 Masakazu Hisataka 的視角\n \n 活動期間\n 2026年12月12日星期六 2027年1月10日星期日\n \n 開放時間\n 10:00~18:00（最後入場時間：17:3…",
       "source": "okimeguri",
       "url": "https://yamamizu.vill.higashi.okinawa.jp/topics/detail.jsp?id__=325",
@@ -4449,7 +4914,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "image": "https://yamamizu.vill.higashi.okinawa.jp/upload/images/SNSomote.jpg",
+      "image_credit": "圖：yamamizu.vill.higashi.okinawa.jp",
+      "image_credit_url": "https://yamamizu.vill.higashi.okinawa.jp/topics/detail.jsp?id__=325"
     },
     {
       "id": "event-a6861432",
@@ -4465,7 +4933,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "image": "https://www.gyokusendo.co.jp/okinawaworld/blog/wp-content/uploads/2026/11/%E3%81%8A%E3%81%8D%E3%81%AA%E3%82%8F%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B92026-790x480.png",
+      "image_credit": "圖：gyokusendo.co.jp",
+      "image_credit_url": "https://www.gyokusendo.co.jp/okinawaworld/blog/?p=7511"
     },
     {
       "id": "event-e4d3366e",
@@ -4481,7 +4952,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "image": "https://www.okzm.jp/cms/wp-content/uploads/2023/06/sns.png",
+      "image_credit": "圖：okzm.jp 官網",
+      "image_credit_url": "https://www.okzm.jp/event/5497/"
     },
     {
       "id": "event-8589131b",
@@ -4497,12 +4971,15 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "image": "https://www.manko-mizudori.net/wp-content/uploads/2026/11/torinokikakuweb_20261124.png",
+      "image_credit": "圖：manko-mizudori.net",
+      "image_credit_url": "https://www.manko-mizudori.net/event/"
     },
     {
       "id": "event-60b7099f",
       "kind": "event",
-      "title": "ビオスの丘 年末年始イベント",
+      "title": "Bios no Oka年末年初活動",
       "summary": "年末年初到Bios Hill體驗大自然\n從年末到新年，Bios Hill 都會舉辦各種活動，包括季節性花卉展示、傳統沖繩風箏放飛和水牛邂逅等。與家人和朋友一起享受片刻體驗沖繩的自然和文化。",
       "source": "okimeguri",
       "url": "https://www.bios-hill.co.jp/19441/",
@@ -4513,7 +4990,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "image": "https://static.infomotion.app/erf/1797049005531_%E3%83%93%E3%82%AA%E3%82%B9%E3%81%AE%E4%B8%98%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%82%A4%E3%83%99%E3%83%B3%E3%83%882026%E2%80%932027_640x.png",
+      "image_credit": "圖：bios-hill.co.jp",
+      "image_credit_url": "https://www.bios-hill.co.jp/19441/"
     },
     {
       "id": "event-ada28a25",
@@ -4529,7 +5009,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-19",
+      "image": "https://dorigin-www.ashibinaa.com/share/news/1974/1974.jpg",
+      "image_credit": "圖：dorigin-www.ashibinaa.com",
+      "image_credit_url": "https://dorigin-www.ashibinaa.com/news_detail.html?code=1974"
     },
     {
       "id": "event-39a55f89",
@@ -4545,7 +5028,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-18"
+      "first_seen": "2026-12-18",
+      "image": "https://kuwachii-okinawa.com/cms/wp-content/uploads/2026/11/8eb8c8f6f84d9c5e8cb98c617ba271a5-724x1024.png",
+      "image_credit": "圖：kuwachii-okinawa.com",
+      "image_credit_url": "https://kuwachii-okinawa.com/event/15772/"
     },
     {
       "id": "event-ac41021e",
@@ -4561,7 +5047,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-17"
+      "first_seen": "2026-12-17",
+      "image": "https://prcdn.freetls.fastly.net/release_image/17486/826/17486-826-886e8ebcc54c446a51bbb5c6819fdb06-2688x1512.png",
+      "image_credit": "圖：prtimes.jp",
+      "image_credit_url": ""
     },
     {
       "id": "event-39b84d8b",
@@ -4577,7 +5066,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-16"
+      "first_seen": "2026-12-16",
+      "image": "https://naha-palette.jp/gallery/cms/wp-content/uploads/2026/12/12%E6%9C%888%E6%97%A5%EF%BD%9E%E8%9B%AF%E5%AD%90-pdf.jpg",
+      "image_credit": "圖：naha-palette.jp",
+      "image_credit_url": "https://naha-palette.jp/gallery/event/5263"
     },
     {
       "id": "event-4a7edad7",
@@ -4593,7 +5085,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-12"
+      "first_seen": "2026-12-12",
+      "image": "https://www.neopark.co.jp/wp-content/uploads/2026/10/c239ed185a8423cc75c4596e7387047f.jpg",
+      "image_credit": "圖：neopark.co.jp 官網",
+      "image_credit_url": "https://www.neopark.co.jp/topics/35207/"
     },
     {
       "id": "event-7b3ad08d",
@@ -4609,7 +5104,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-12"
+      "first_seen": "2026-12-12",
+      "image": "https://static.infomotion.app/erf/1794540559754_%E3%80%90%E8%A5%BF%E8%A1%A8%E5%B3%B6%E3%83%9B%E3%83%86%E3%83%AB%E3%80%91%E9%BB%92%E7%B3%96%E3%83%87%E3%82%A3%E3%83%8A%E3%83%BC%E3%82%B3%E3%83%BC%E3%82%B9%E9%9B%86%E5%90%88%28M%29.jpg",
+      "image_credit": "圖：hoshinoresorts.com",
+      "image_credit_url": "https://hoshinoresorts.com/ja/hotels/iriomote/sp/brownsugar2026/"
     },
     {
       "id": "event-4b5354b4",
@@ -4625,7 +5123,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-26"
+      "first_seen": "2026-11-26",
+      "image": "https://www.yonabaru.okinawa/userfiles/images/illumination2026.png",
+      "image_credit": "圖：yonabaru.okinawa 官網",
+      "image_credit_url": "https://www.yonabaru.okinawa/event/illumination2026/"
     },
     {
       "id": "event-f9b09404",
@@ -4641,7 +5142,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "image": "https://twin-line-hotel-yanbaru.jp/wp/wp-content/uploads/2026/10/beer-chicken-1024x683.jpg",
+      "image_credit": "圖：twin-line-hotel-yanbaru.jp",
+      "image_credit_url": "https://twin-line-hotel-yanbaru.jp/post-1980/"
     },
     {
       "id": "event-9a1cbcc8",
@@ -4657,7 +5161,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "image": "https://static.infomotion.app/erf/1794537580488_%E3%80%90%E3%83%AA%E3%82%BE%E3%83%8A%E3%83%BC%E3%83%AC%E5%B0%8F%E6%B5%9C%E5%B3%B6%E3%80%91%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9_%E3%82%BD%E3%83%AA%E3%81%AB%E4%B9%97%E3%81%A3%E3%81%9F%E3%82%B5%E3%83%B3%E3%82%BF.jpg",
+      "image_credit": "圖：hoshinoresorts.com",
+      "image_credit_url": "https://hoshinoresorts.com/ja/hotels/risonarekohamajima/sp/Island_Christmas/"
     },
     {
       "id": "event-f64f1d4d",
@@ -4673,7 +5180,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-11-30",
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev160_01_american-village-illumination.webp",
+      "image_credit": "圖：love.chatan.jp",
+      "image_credit_url": "https://love.chatan.jp/zh-hant/mihama-%e7%be%8e%e5%9c%8b%e6%9d%91%e8%90%bd%e7%85%a7%e6%98%8e%e6%b4%bb%e5%8b%95%ef%bc%882025-2026%ef%bc%89%e6%ad%a3%e5%9c%a8%e8%88%89%e8%be%a6/"
     },
     {
       "id": "event-7fa69824",
@@ -4689,7 +5199,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev167_01_kariyushi-dream-fantasy.webp",
+      "image_credit": "圖：kariyushi-oceanspa.jp",
+      "image_credit_url": "https://kariyushi-oceanspa.jp/topics/6199/"
     },
     {
       "id": "event-b95036d5",
@@ -4705,7 +5218,10 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-11"
+      "first_seen": "2026-11-11",
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev2602_01_adventure-museum.webp",
+      "image_credit": "圖：kanucha.jp",
+      "image_credit_url": "https://www.kanucha.jp/adventure-museum/"
     },
     {
       "id": "event-01335e52",
@@ -4721,7 +5237,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.jalan.net/jalan/img/4/event/0364/KM/e364098a.jpg",
+      "image_credit": "圖：jalan.net",
+      "image_credit_url": ""
     },
     {
       "id": "event-ccf37bed",
@@ -4737,7 +5256,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": "2026-11-09"
+      "first_seen": "2026-11-09",
+      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev157_01_southeast-botanical-gardens-illumination.webp",
+      "image_credit": "圖：southeast-botanical.jp",
+      "image_credit_url": "https://www.southeast-botanical.jp/tw/illumination/"
     },
     {
       "id": "event-af904f34",
@@ -4753,7 +5275,10 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false,
-      "first_seen": null
+      "first_seen": null,
+      "image": "https://www.jalan.net/jalan/img/4/event/0364/KM/e364083a.jpg",
+      "image_credit": "圖：jalan.net",
+      "image_credit_url": ""
     }
   ]
 }
