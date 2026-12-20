@@ -6,7 +6,7 @@
     "weather": "雨時停",
     "temp_max": 22,
     "temp_min": 21,
-    "rain_chance": 80,
+    "rain_chance": 60,
     "uv": null,
     "uv_label": ""
   },
