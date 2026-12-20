@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 13:13",
+  "updated": "2026-12-20 20:48",
   "source": "日本氣象廳（沖縄気象台）",
   "forecast_url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
   "warning_url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=471000",
@@ -28,8 +28,8 @@
             "zh": "北風，強"
           },
           "wave": {
-            "ja": "5メートル うねり を伴う",
-            "zh": "5 公尺，伴有湧浪"
+            "ja": "6メートル うねり を伴う",
+            "zh": "6 公尺，伴有湧浪"
           },
           "label": "今天"
         },
@@ -37,12 +37,12 @@
           "date": "2026-12-21",
           "weather": "多雲",
           "wind": {
-            "ja": "北の風 やや強く",
-            "zh": "北風，稍強"
+            "ja": "北の風 強く 後 やや強く",
+            "zh": "北風，強後轉稍強"
           },
           "wave": {
-            "ja": "4メートル 後 3メートル うねり を伴う",
-            "zh": "4 公尺後轉 3 公尺，伴有湧浪"
+            "ja": "5メートル 後 3メートル うねり を伴う",
+            "zh": "5 公尺後轉 3 公尺，伴有湧浪"
           },
           "label": "明天"
         },
@@ -62,140 +62,15 @@
       ],
       "warnings": [
         {
-          "code": "15",
-          "name": "強風注意報",
-          "level": "advisory",
+          "code": "07",
+          "name": "波浪警報",
+          "level": "warning",
           "marine": true,
-          "status": "持續"
+          "status": "發布"
         },
-        {
-          "code": "16",
-          "name": "波浪注意報",
-          "level": "advisory",
-          "marine": true,
-          "status": "持續"
-        }
-      ],
-      "tide_station": "那霸",
-      "tide": [
-        {
-          "label": "今天",
-          "date": "2026-12-20",
-          "highs": [
-            {
-              "time": "03:50",
-              "cm": 144
-            },
-            {
-              "time": "15:32",
-              "cm": 174
-            }
-          ],
-          "lows": [
-            {
-              "time": "09:22",
-              "cm": 84
-            },
-            {
-              "time": "22:27",
-              "cm": 27
-            }
-          ]
-        },
-        {
-          "label": "明天",
-          "date": "2026-12-21",
-          "highs": [
-            {
-              "time": "05:01",
-              "cm": 157
-            },
-            {
-              "time": "16:22",
-              "cm": 183
-            }
-          ],
-          "lows": [
-            {
-              "time": "10:28",
-              "cm": 86
-            },
-            {
-              "time": "23:19",
-              "cm": 5
-            }
-          ]
-        }
-      ],
-      "verdict": "caution",
-      "verdict_label": "注意報發布中",
-      "verdict_reason": "氣象廳今天預報　風：北風，強／浪：5 公尺，伴有湧浪"
-    },
-    {
-      "slug": "cape-maeda",
-      "name": "青の洞窟 Cape Maeda",
-      "region": "中部・恩納村",
-      "kind": "岬角浮潛・沿階梯下水",
-      "exposure": "岬角北側的洞口、沿階梯下水，北風季（11–2 月）最常關閉，西／西北強風同樣危險；關閉時店家常改去砂邊或殘波。",
-      "official_note": "真栄田岬官網有即時影像與旗幟（藍=可能／黃=注意，穿防護衣與救生衣／紅=禁止），以現場公告為準。",
-      "official_url": "https://maedamisaki.jp/sea-status",
-      "official_label": "真栄田岬official 即時海況 ↗",
-      "official_status": "禁止☓",
-      "reference_url": "https://windy.app/forecast2/spot/8519891/Cape+Maeda+Blue+Cave",
-      "jma_area": "471020",
-      "jma_area_name": "本島北部",
-      "forecast": [
-        {
-          "date": "2026-12-20",
-          "weather": "多雲時雨",
-          "wind": {
-            "ja": "北の風 強く",
-            "zh": "北風，強"
-          },
-          "wave": {
-            "ja": "5メートル うねり を伴う",
-            "zh": "5 公尺，伴有湧浪"
-          },
-          "label": "今天"
-        },
-        {
-          "date": "2026-12-21",
-          "weather": "多雲",
-          "wind": {
-            "ja": "北の風 やや強く",
-            "zh": "北風，稍強"
-          },
-          "wave": {
-            "ja": "4メートル 後 3メートル うねり を伴う",
-            "zh": "4 公尺後轉 3 公尺，伴有湧浪"
-          },
-          "label": "明天"
-        },
-        {
-          "date": "2026-12-22",
-          "weather": "多雲時晴",
-          "wind": {
-            "ja": "北の風 後 北東の風",
-            "zh": "北風後轉東北風"
-          },
-          "wave": {
-            "ja": "3メートル 後 2メートル",
-            "zh": "3 公尺後轉 2 公尺"
-          },
-          "label": "後天"
-        }
-      ],
-      "warnings": [
         {
           "code": "15",
           "name": "強風注意報",
-          "level": "advisory",
-          "marine": true,
-          "status": "持續"
-        },
-        {
-          "code": "16",
-          "name": "波浪注意報",
           "level": "advisory",
           "marine": true,
           "status": "持續"
@@ -253,20 +128,20 @@
         }
       ],
       "verdict": "avoid",
-      "verdict_label": "官方禁止中",
-      "verdict_reason": "現場公告：禁止☓"
+      "verdict_label": "警報發布中",
+      "verdict_reason": "氣象廳今天預報　風：北風，強／浪：6 公尺，伴有湧浪"
     },
     {
-      "slug": "gorilla-chop",
-      "name": "大猩猩 Gorilla Chop",
-      "region": "北部・本部",
-      "kind": "岸潛・浮潛，適合初學",
-      "exposure": "本部半島南岸，北側有山擋風，是全島少數北風越強越穩的岸潛點；5-10月南風季吹南風時反而最容易停潛。",
-      "official_note": "",
-      "official_url": "",
-      "official_label": "",
+      "slug": "cape-maeda",
+      "name": "青の洞窟 Cape Maeda",
+      "region": "中部・恩納村",
+      "kind": "岬角浮潛・沿階梯下水",
+      "exposure": "岬角北側的洞口、沿階梯下水，北風季（11–2 月）最常關閉，西／西北強風同樣危險；關閉時店家常改去砂邊或殘波。",
+      "official_note": "真栄田岬官網有即時影像與旗幟（藍=可能／黃=注意，穿防護衣與救生衣／紅=禁止），以現場公告為準。",
+      "official_url": "https://maedamisaki.jp/sea-status",
+      "official_label": "真栄田岬official 即時海況 ↗",
       "official_status": "",
-      "reference_url": "https://windy.app/forecast2/spot/5967071/Gorilla+Chop",
+      "reference_url": "https://windy.app/forecast2/spot/8519891/Cape+Maeda+Blue+Cave",
       "jma_area": "471020",
       "jma_area_name": "本島北部",
       "forecast": [
@@ -278,8 +153,8 @@
             "zh": "北風，強"
           },
           "wave": {
-            "ja": "5メートル うねり を伴う",
-            "zh": "5 公尺，伴有湧浪"
+            "ja": "6メートル うねり を伴う",
+            "zh": "6 公尺，伴有湧浪"
           },
           "label": "今天"
         },
@@ -287,12 +162,12 @@
           "date": "2026-12-21",
           "weather": "多雲",
           "wind": {
-            "ja": "北の風 やや強く",
-            "zh": "北風，稍強"
+            "ja": "北の風 強く 後 やや強く",
+            "zh": "北風，強後轉稍強"
           },
           "wave": {
-            "ja": "4メートル 後 3メートル うねり を伴う",
-            "zh": "4 公尺後轉 3 公尺，伴有湧浪"
+            "ja": "5メートル 後 3メートル うねり を伴う",
+            "zh": "5 公尺後轉 3 公尺，伴有湧浪"
           },
           "label": "明天"
         },
@@ -312,15 +187,15 @@
       ],
       "warnings": [
         {
-          "code": "15",
-          "name": "強風注意報",
-          "level": "advisory",
+          "code": "07",
+          "name": "波浪警報",
+          "level": "warning",
           "marine": true,
-          "status": "持續"
+          "status": "發布"
         },
         {
-          "code": "16",
-          "name": "波浪注意報",
+          "code": "15",
+          "name": "強風注意報",
           "level": "advisory",
           "marine": true,
           "status": "持續"
@@ -377,9 +252,134 @@
           ]
         }
       ],
-      "verdict": "caution",
-      "verdict_label": "注意報發布中",
-      "verdict_reason": "氣象廳今天預報　風：北風，強／浪：5 公尺，伴有湧浪"
+      "verdict": "avoid",
+      "verdict_label": "警報發布中",
+      "verdict_reason": "氣象廳今天預報　風：北風，強／浪：6 公尺，伴有湧浪"
+    },
+    {
+      "slug": "gorilla-chop",
+      "name": "大猩猩 Gorilla Chop",
+      "region": "北部・本部",
+      "kind": "岸潛・浮潛，適合初學",
+      "exposure": "本部半島南岸，北側有山擋風，是全島少數北風越強越穩的岸潛點；5-10月南風季吹南風時反而最容易停潛。",
+      "official_note": "",
+      "official_url": "",
+      "official_label": "",
+      "official_status": "",
+      "reference_url": "https://windy.app/forecast2/spot/5967071/Gorilla+Chop",
+      "jma_area": "471020",
+      "jma_area_name": "本島北部",
+      "forecast": [
+        {
+          "date": "2026-12-20",
+          "weather": "多雲時雨",
+          "wind": {
+            "ja": "北の風 強く",
+            "zh": "北風，強"
+          },
+          "wave": {
+            "ja": "6メートル うねり を伴う",
+            "zh": "6 公尺，伴有湧浪"
+          },
+          "label": "今天"
+        },
+        {
+          "date": "2026-12-21",
+          "weather": "多雲",
+          "wind": {
+            "ja": "北の風 強く 後 やや強く",
+            "zh": "北風，強後轉稍強"
+          },
+          "wave": {
+            "ja": "5メートル 後 3メートル うねり を伴う",
+            "zh": "5 公尺後轉 3 公尺，伴有湧浪"
+          },
+          "label": "明天"
+        },
+        {
+          "date": "2026-12-22",
+          "weather": "多雲時晴",
+          "wind": {
+            "ja": "北の風 後 北東の風",
+            "zh": "北風後轉東北風"
+          },
+          "wave": {
+            "ja": "3メートル 後 2メートル",
+            "zh": "3 公尺後轉 2 公尺"
+          },
+          "label": "後天"
+        }
+      ],
+      "warnings": [
+        {
+          "code": "07",
+          "name": "波浪警報",
+          "level": "warning",
+          "marine": true,
+          "status": "發布"
+        },
+        {
+          "code": "15",
+          "name": "強風注意報",
+          "level": "advisory",
+          "marine": true,
+          "status": "持續"
+        }
+      ],
+      "tide_station": "那霸",
+      "tide": [
+        {
+          "label": "今天",
+          "date": "2026-12-20",
+          "highs": [
+            {
+              "time": "03:50",
+              "cm": 144
+            },
+            {
+              "time": "15:32",
+              "cm": 174
+            }
+          ],
+          "lows": [
+            {
+              "time": "09:22",
+              "cm": 84
+            },
+            {
+              "time": "22:27",
+              "cm": 27
+            }
+          ]
+        },
+        {
+          "label": "明天",
+          "date": "2026-12-21",
+          "highs": [
+            {
+              "time": "05:01",
+              "cm": 157
+            },
+            {
+              "time": "16:22",
+              "cm": 183
+            }
+          ],
+          "lows": [
+            {
+              "time": "10:28",
+              "cm": 86
+            },
+            {
+              "time": "23:19",
+              "cm": 5
+            }
+          ]
+        }
+      ],
+      "verdict": "avoid",
+      "verdict_label": "警報發布中",
+      "verdict_reason": "氣象廳今天預報　風：北風，強／浪：6 公尺，伴有湧浪"
     }
   ]
 }
