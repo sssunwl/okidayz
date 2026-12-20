@@ -1,7 +1,12 @@
 {
-  "generated": "2026-12-19 10:29",
+  "generated": "2026-12-20 10:17",
   "listed": 145,
-  "asked": 42,
-  "kept": 7,
-  "skipped": []
+  "asked": 1,
+  "kept": 0,
+  "skipped": [
+    {
+      "item": "PRO CLINIC 沖縄本院、2026年12月イルミネーシ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    }
+  ]
 }

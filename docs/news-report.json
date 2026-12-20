@@ -1,6 +1,83 @@
 {
-  "generated": "2026-12-19 10:29",
+  "generated": "2026-12-20 10:16",
   "fetched": 19,
-  "summarized": 19,
-  "skipped": []
+  "summarized": 0,
+  "skipped": [
+    {
+      "item": "沖縄タイムス：大気中からCO2　光合成促す装置　豊見城の植物工場導入へ　ス",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：一体化進む自衛隊・米軍　民間施設使い「軍民連携」　与那国で軍",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：燃える車、住民の叫び声…コザ騒動　険しい顔で見つめる高等弁務",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：【沖縄の天気】12月20日から21日　沖縄本島地方・宮古島地",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：『久高島イザイホー－祈りの日々』神に感謝し生きた時代【桜坂劇",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：大相撲うるま場所が開幕　満員御礼の会場、力士に歓声 - 沖縄",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：米軍が重視する「2027年」　先島展開へ前のめり　自衛隊と共",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：［大弦小弦］沖縄戦後史に残る出来事 - 大弦小弦",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：コザ騒動の夜　「現場を見たい」沖縄の最高権力者から電話　車で",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：［社説］奄美の石材　辺野古で使用　厳格監視で生態系守れ - ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：美ノ海　地元に贈る白星　大相撲うるま場所満員3500人沸く ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：宮里阿連が全日本新人王　無敗街道突き進む19歳「沖縄のジムか",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：税の納め忘れ　注意呼びかけ　県税・市町村税徴収強化月間　 -",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：文化共創　弾ける若さ　県中学校総合文化祭 - 沖縄タイムス紙",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：［語れども語れども・うまんちゅの戦争体験］（592）　地元に",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "氣象庁警報：沖繩本島地方氣象警報・注意報",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "氣象庁警報：大東島地方氣象警報・注意報",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "氣象庁警報：宮古島地方氣象警報・注意報",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "氣象庁警報：八重山地方氣象警報・注意報",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    }
+  ]
 }
