@@ -497,5 +497,17 @@
 ],
 "jma_wind": "北の風 非常に強く 後 強く",
 "jma_wave": "5メートル うねり を伴う"
+},
+{
+"at": "2026-12-20 13:13",
+"spot": "cape-maeda",
+"official": "禁止☓",
+"our_verdict": "caution",
+"jma_warnings": [
+"強風注意報",
+"波浪注意報"
+],
+"jma_wind": "北の風 強く",
+"jma_wave": "5メートル うねり を伴う"
 }
 ]
