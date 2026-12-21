@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 13:43",
+  "updated": "2026-12-21 23:36",
   "source": "日本氣象廳（沖縄気象台）",
   "forecast_url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
   "warning_url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=471000",
@@ -22,14 +22,14 @@
       "forecast": [
         {
           "date": "2026-12-21",
-          "weather": "多雲",
+          "weather": "多雲時晴",
           "wind": {
             "ja": "北の風 やや強く",
             "zh": "北風，稍強"
           },
           "wave": {
-            "ja": "4メートル 後 3メートル うねり を伴う",
-            "zh": "4 公尺後轉 3 公尺，伴有湧浪"
+            "ja": "3メートル うねり を伴う",
+            "zh": "3 公尺，伴有湧浪"
           },
           "label": "今天"
         },
@@ -50,12 +50,12 @@
           "date": "2026-12-23",
           "weather": "多雲短暫雨",
           "wind": {
-            "ja": "東の風",
-            "zh": "東風"
+            "ja": "東の風 やや強く",
+            "zh": "東風，稍強"
           },
           "wave": {
-            "ja": "2メートル 後 1.5メートル うねり を伴う",
-            "zh": "2 公尺後轉 1.5 公尺，伴有湧浪"
+            "ja": "2メートル うねり を伴う",
+            "zh": "2 公尺，伴有湧浪"
           },
           "label": "後天"
         }
@@ -118,7 +118,7 @@
       ],
       "verdict": "caution",
       "verdict_label": "注意報發布中",
-      "verdict_reason": "氣象廳今天預報　風：北風，稍強／浪：4 公尺後轉 3 公尺，伴有湧浪"
+      "verdict_reason": "氣象廳今天預報　風：北風，稍強／浪：3 公尺，伴有湧浪"
     },
     {
       "slug": "cape-maeda",
@@ -129,21 +129,21 @@
       "official_note": "真栄田岬官網有即時影像與旗幟（藍=可能／黃=注意，穿防護衣與救生衣／紅=禁止），以現場公告為準。",
       "official_url": "https://maedamisaki.jp/sea-status",
       "official_label": "真栄田岬official 即時海況 ↗",
-      "official_status": "禁止☓",
+      "official_status": "",
       "reference_url": "https://windy.app/forecast2/spot/8519891/Cape+Maeda+Blue+Cave",
       "jma_area": "471020",
       "jma_area_name": "本島北部",
       "forecast": [
         {
           "date": "2026-12-21",
-          "weather": "多雲",
+          "weather": "多雲時晴",
           "wind": {
             "ja": "北の風 やや強く",
             "zh": "北風，稍強"
           },
           "wave": {
-            "ja": "4メートル 後 3メートル うねり を伴う",
-            "zh": "4 公尺後轉 3 公尺，伴有湧浪"
+            "ja": "3メートル うねり を伴う",
+            "zh": "3 公尺，伴有湧浪"
           },
           "label": "今天"
         },
@@ -164,12 +164,12 @@
           "date": "2026-12-23",
           "weather": "多雲短暫雨",
           "wind": {
-            "ja": "東の風",
-            "zh": "東風"
+            "ja": "東の風 やや強く",
+            "zh": "東風，稍強"
           },
           "wave": {
-            "ja": "2メートル 後 1.5メートル うねり を伴う",
-            "zh": "2 公尺後轉 1.5 公尺，伴有湧浪"
+            "ja": "2メートル うねり を伴う",
+            "zh": "2 公尺，伴有湧浪"
           },
           "label": "後天"
         }
@@ -230,9 +230,9 @@
           ]
         }
       ],
-      "verdict": "avoid",
-      "verdict_label": "官方禁止中",
-      "verdict_reason": "現場公告：禁止☓"
+      "verdict": "caution",
+      "verdict_label": "注意報發布中",
+      "verdict_reason": "氣象廳今天預報　風：北風，稍強／浪：3 公尺，伴有湧浪"
     },
     {
       "slug": "gorilla-chop",
@@ -250,14 +250,14 @@
       "forecast": [
         {
           "date": "2026-12-21",
-          "weather": "多雲",
+          "weather": "多雲時晴",
           "wind": {
             "ja": "北の風 やや強く",
             "zh": "北風，稍強"
           },
           "wave": {
-            "ja": "4メートル 後 3メートル うねり を伴う",
-            "zh": "4 公尺後轉 3 公尺，伴有湧浪"
+            "ja": "3メートル うねり を伴う",
+            "zh": "3 公尺，伴有湧浪"
           },
           "label": "今天"
         },
@@ -278,12 +278,12 @@
           "date": "2026-12-23",
           "weather": "多雲短暫雨",
           "wind": {
-            "ja": "東の風",
-            "zh": "東風"
+            "ja": "東の風 やや強く",
+            "zh": "東風，稍強"
           },
           "wave": {
-            "ja": "2メートル 後 1.5メートル うねり を伴う",
-            "zh": "2 公尺後轉 1.5 公尺，伴有湧浪"
+            "ja": "2メートル うねり を伴う",
+            "zh": "2 公尺，伴有湧浪"
           },
           "label": "後天"
         }
@@ -346,7 +346,7 @@
       ],
       "verdict": "caution",
       "verdict_label": "注意報發布中",
-      "verdict_reason": "氣象廳今天預報　風：北風，稍強／浪：4 公尺後轉 3 公尺，伴有湧浪"
+      "verdict_reason": "氣象廳今天預報　風：北風，稍強／浪：3 公尺，伴有湧浪"
     }
   ]
 }
