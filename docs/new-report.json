@@ -1,11 +1,63 @@
 {
-  "generated": "2026-12-20 10:17",
-  "listed": 145,
-  "asked": 1,
+  "generated": "2026-12-21 10:27",
+  "listed": 141,
+  "asked": 14,
   "kept": 0,
   "skipped": [
     {
+      "item": "【ホテル・トリフィート那覇旭橋】4名定員の新客室「クアッドル",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "結婚式に、もっと自由な彩りを。アールイズ・ドレス初のカラード",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【ルラ美容クリニック】肝斑や毛穴の悩みに対応する「ピコレーザ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "KOKO HOTELS沖縄初上陸「KOKO HOTEL 那覇",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "琉球大学病院、専門性を持つ医事課職員とAIの協働で運用開始か",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "風間俊介氏出演、庄司浩平氏共演の話題作とコラボ！12月25日",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "スラックライン体験会は「歩く」だけじゃない。世界王者・大杉徹",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "とろけるクレープの MOMI&TOY'S（モミアンドトイズ）",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "「おやつ以上、サプリ未満。」福岡の老舗・大賀薬局が提案する新",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【おそうじ革命】全国480店舗へ拡大！北海道から沖縄まで14",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【濃厚抹茶チョコアソート＆数量限定福袋】MAMIDORIの新",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
       "item": "PRO CLINIC 沖縄本院、2026年12月イルミネーシ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【トマト＆オニオン】「2027年新春福袋（税込4,000円）",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "「見て・触れて・やってみる！」こどもたちのリアルな体験がいっ",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     }
   ]
