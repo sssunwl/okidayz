@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:28:10+09:00",
+  "generated_at": "2026-12-21T10:55:32+09:00",
   "items": [
     {
       "id": "event-77188111",
@@ -3026,7 +3026,7 @@
       "location": "沖繩瀨良垣島凱悅酒店 ・沖繩縣國頭郡恩納村瀨良垣 1108"
     },
     {
-      "id": "event-3e183255",
+      "id": "event-8dbcfacb",
       "kind": "event",
       "title": "Magic & Jazz Christmas",
       "summary": "特別的晚餐時間活動「MagicJazz Christmas」將只舉行兩天，即 12 月 24 日星期四和 12 月 25 日星期五。魔幻爵士晚宴將點亮平安夜。\n除了廚師精心準備的特別晚餐外，您還可以同時欣賞成熟的魔術表演和喜怒無常的爵士樂…",
@@ -3043,7 +3043,7 @@
       "image": "https://static.infomotion.app/erf/1796471469060_Magic＆Jazz-Christmas～-聖夜を彩るマジック＆ジャズディナー～チラシ.jpg",
       "image_credit": "圖：southernbeach-okinawa.com",
       "image_credit_url": "https://www.southernbeach-okinawa.com/news/69/",
-      "name_ja": "【12/24・25の2日間限定】Magic＆Jazz Christmas～ 聖夜を彩るマジック＆ジャズディナー～",
+      "name_ja": "Magic＆Jazz Christmas～ 聖夜を彩るマジック＆ジャズディナー～",
       "location": "海景餐廳「Rail」沖繩縣絲滿市西崎町1-6-1",
       "price": "有料",
       "time": "18:00"
@@ -3148,13 +3148,13 @@
       "first_seen": null
     },
     {
-      "id": "weather-2fe620fd",
+      "id": "weather-efb98324",
       "kind": "weather",
       "title": "沖繩一週天氣",
-      "summary": "週日有雨、週一多雲、週二多雲、週三有雨、週四多雲時晴、週五有雨、週六多雲；氣溫約 16～24°C。",
+      "summary": "週一多雲、週二多雲時晴、週三有雨、週四多雲、週五有雨、週六多雲、週日多雲時晴；氣溫約 13～24°C。",
       "source": "日本氣象廳",
       "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "date_end": null,
       "area": "全島",
       "category": "天氣",
@@ -3163,14 +3163,14 @@
       "vibe": false
     },
     {
-      "id": "event-b0971b3c",
+      "id": "event-c98d9945",
       "kind": "event",
       "title": "縣內首家FIT-VOICE，高爾夫、O2室、H2室設施齊全！如果您不擅長運動，也不必擔心！從改變節奏開始！ FIT-EASY 北谷店",
       "summary": "【沖繩縣第5店】縣內首家FIT-VOICE，高爾夫、O2室、H2室設施齊全！如果您不擅長運動，也不必擔心！從改變節奏開始！ FIT-EASY 北谷店將於 1 月 13 日星期三盛大開幕",
       "source": "prtimes",
       "url": "https://prtimes.jp/main/html/rd/p/000001158.000099487.html",
-      "date": "2026-12-20",
-      "date_end": "2027-01-19",
+      "date": "2026-12-21",
+      "date_end": "2027-01-20",
       "area": "中部",
       "category": "新開張",
       "tourist_impact": "low",
@@ -3183,6 +3183,49 @@
       "name_ja": "【沖縄県5店舗目】県内初導入のFIT-VOICE、ゴルフ・O2ルーム・H2ルームまで完備!運動が得意じゃなくても大丈夫!まずは気分転換から!FIT-EASY 北谷店 1/13(水)グランドオープン決定",
       "location": "菲特易有限公司",
       "location_ja": "フィットイージー株式会社"
+    },
+    {
+      "id": "event-cfd5eb7f",
+      "kind": "event",
+      "title": "擴展到全國480家門市！從北海道到沖繩，14個縣開設了19家新店",
+      "summary": "【清潔革命】擴展到全國480家門市！從北海道到沖繩，14個縣開設了19家新店",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000124.000056402.html",
+      "date": "2026-12-21",
+      "date_end": "2027-01-20",
+      "area": "全島",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-21",
+      "image": "https://prcdn.freetls.fastly.net/release_image/56402/124/56402-124-4f30d2e2a8973664417bccbc41b64ed2-1920x1280.jpg",
+      "image_credit": "圖：prtimes.jp",
+      "image_credit_url": "",
+      "name_ja": "【おそうじ革命】全国480店舗へ拡大!北海道から沖縄まで14都道府県に19店舗を新規オープン",
+      "location": "株式会社KIREI produce"
+    },
+    {
+      "id": "event-29fdd040",
+      "kind": "event",
+      "title": "KOKO HOTEL 那霸",
+      "summary": "KOKO HOTELS 首次登陸沖繩 “KOKO HOTEL 那霸” 2027 年 4 月開業 12 月 21 日開始接受預訂",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000065.000119847.html",
+      "date": "2026-12-21",
+      "date_end": "2027-01-20",
+      "area": "那霸",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-21",
+      "image": "https://prcdn.freetls.fastly.net/release_image/119847/65/119847-65-485e26b3b28e97e670dfac50afe25120-642x337.png",
+      "image_credit": "圖：prtimes.jp",
+      "image_credit_url": "",
+      "name_ja": "KOKO HOTELS沖縄初上陸「KOKO HOTEL 那覇」2027年4月開業12月21日より宿泊予約受付開始",
+      "location": "寶來控股有限公司",
+      "location_ja": "ポラリス・ホールディングス株式会社"
     },
     {
       "id": "event-dfd68cf7",
