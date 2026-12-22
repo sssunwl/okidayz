@@ -1428,24 +1428,6 @@
     "description": "北國進入積雪時節，沖繩白天仍常在 20°C 左右，早晚記得加件外套"
   },
   {
-    "name": "【しゃぶ葉】沖縄に3店舗目の出店!2026年12月8日(火)「イオン一日橋店」 オープン",
-    "name_zh": "沖繩第3家店開幕！ 「永旺七橋店」將於2026年12月8日星期二開業",
-    "date_start": "2026-12-08",
-    "date_end": "2027-01-07",
-    "url": "https://prtimes.jp/main/html/rd/p/000000826.000017486.html",
-    "source": "prtimes",
-    "category": "新開張",
-    "stars": 0,
-    "description": "[Shabuha]沖繩第3家店開幕！ 「永旺七橋店」將於2026年12月8日星期二開業",
-    "image": "https://prcdn.freetls.fastly.net/release_image/17486/826/17486-826-886e8ebcc54c446a51bbb5c6819fdb06-2688x1512.png",
-    "location": "天雀控股有限公司",
-    "price": "",
-    "official_url": "",
-    "description_ja": "【しゃぶ葉】沖縄に3店舗目の出店!2026年12月8日(火)「イオン一日橋店」 オープン",
-    "location_ja": "株式会社すかいらーくホールディングス",
-    "first_seen": "2026-12-17"
-  },
-  {
     "name": "中城村島にんじんイベントの開催",
     "name_zh": "中城村島胡蘿蔔活動",
     "date_start": "2026-12-11",
@@ -1579,22 +1561,6 @@
     "first_seen": "2026-12-06"
   },
   {
-    "name": "アリとあらゆるアリ展｜石垣島昆虫館",
-    "name_zh": "螞蟻及各類螞蟻展|石垣島昆蟲博物館",
-    "date_start": "2026-12-15",
-    "date_end": "2027-05-09",
-    "url": "https://www.okinawastory.jp/event/600023606",
-    "source": "okinawastory",
-    "category": "",
-    "stars": 0,
-    "description": "",
-    "image": "https://banna.jp/wp/wp-content/uploads/2026/11/HPトップ画像.png",
-    "location": "版納公園北口石垣島昆蟲博物館（遊客中心旁） ・沖繩縣石垣市東野城 2241-1",
-    "price": "",
-    "official_url": "https://banna.jp/events/1841",
-    "first_seen": "2026-12-03"
-  },
-  {
     "name": "名護・21世紀の森公園に「ローズガーデン名護店」が2026年12月15日(火)グランドオープン",
     "name_zh": "「Rose Garden名護店」",
     "date_start": "2026-12-15",
@@ -1630,21 +1596,23 @@
     "first_seen": "2026-12-09"
   },
   {
-    "name": "えだま展vol.１４ ​",
-    "name_zh": "毛豆展第14期",
+    "name": "えだま展vol.",
+    "name_zh": "毛豆展覽卷",
     "date_start": "2026-12-16",
     "date_end": "2026-12-22",
-    "url": "https://www.okinawastory.jp/event/600023488",
-    "source": "okinawastory",
+    "url": "https://okimeguri.com/prediction-calendar/details/events/7128",
+    "source": "okimeguri",
     "category": "",
     "stars": 0,
     "description": "這是一個無主題的展覽。\n這是 CURIOSITIESOKINAWA 今年的最後一個展覽。\n這是一個藝術家可以自由展示自己喜愛的作品的特別展覽。\n我們計劃根據藝術家的自由想法以多種形式展出作品。\n內容因參展藝術家而異。",
     "image": "https://static.infomotion.app/erf/1794894058470_edamaten14.jpg",
-    "location": "CURIOSITIES OKINAWA 商店&畫廊 ・沖繩縣那霸市牧志 1-1-22 中曾根大廈 2 樓",
+    "location": "CURIOSITIES OKINAWA shop&gallery ・ 那覇市",
     "price": "免費",
     "official_url": "http://curiositiesokinawa.weebly.com/",
     "area": "那覇市",
-    "first_seen": "2026-11-18"
+    "name_zh_full": "毛豆展覽卷。",
+    "description_ja": "テーマフリーの展示会です。\nCURIOSITIESOKINAWAでの今年最後の企画展です。\n作家の自由に好きな作品を展示できる企画展です。\n作家さんの自由な発想、多彩な作品形態で作品を展示予定。\n出展作家により内容は異なります。",
+    "first_seen": "2026-12-22"
   },
   {
     "name": "第27回浦添市小中学校美術作品展",
@@ -1909,16 +1877,44 @@
     "location": "寶來控股有限公司",
     "price": "",
     "official_url": "",
-    "name_zh_full": "KOKO HOTELS 首次登陸沖繩 “KOKO HOTEL 那霸” 2027 年 4 月開業 12 月 21 日開始接受預訂",
     "description_ja": "KOKO HOTELS沖縄初上陸「KOKO HOTEL 那覇」2027年4月開業12月21日より宿泊予約受付開始",
     "location_ja": "ポラリス・ホールディングス株式会社",
     "first_seen": "2026-12-21"
   },
   {
+    "name": "今天是 🍋 冬至",
+    "name_zh": "🍋 冬至",
+    "date_start": "2026-12-22",
+    "date_end": "2026-12-22",
+    "url": "",
+    "source": "today_is",
+    "category": "節氣",
+    "stars": 5,
+    "description": "冬至日照時間較短，適合把夜晚留給溫泉、街區散步或觀星"
+  },
+  {
+    "name": "Kia PBV正規販売店「Kia PBV 沖縄」オープン",
+    "name_zh": "Kia PBV Okinawa",
+    "date_start": "2026-12-22",
+    "date_end": "2027-01-21",
+    "url": "https://prtimes.jp/main/html/rd/p/000000036.000172628.html",
+    "source": "prtimes",
+    "category": "新開張",
+    "stars": 0,
+    "description": "Kia PBV 官方經銷商「Kia PBV Okinawa」開業",
+    "image": "https://prcdn.freetls.fastly.net/release_image/172628/36/172628-36-03ef6d15ca439713b02dec40b4f70652-1672x941.png",
+    "location": "KPJ",
+    "price": "",
+    "official_url": "",
+    "name_zh_full": "Kia PBV 官方經銷商「Kia PBV Okinawa」開業",
+    "description_ja": "Kia PBV正規販売店「Kia PBV 沖縄」オープン",
+    "first_seen": "2026-12-22"
+  },
+  {
     "name": "【おそうじ革命】全国480店舗へ拡大!北海道から沖縄まで14都道府県に19店舗を新規オープン",
     "name_zh": "擴展到全國480家門市！從北海道到沖繩，14個縣開設了19家新店",
-    "date_start": "2026-12-21",
-    "date_end": "2027-01-20",
+    "date_start": "2026-12-22",
+    "date_end": "2027-01-21",
     "url": "https://prtimes.jp/main/html/rd/p/000000124.000056402.html",
     "source": "prtimes",
     "category": "新開張",
@@ -1928,15 +1924,14 @@
     "location": "株式会社KIREI produce",
     "price": "",
     "official_url": "",
-    "name_zh_full": "【清潔革命】擴展到全國480家門市！從北海道到沖繩，14個縣開設了19家新店",
     "description_ja": "【おそうじ革命】全国480店舗へ拡大!北海道から沖縄まで14都道府県に19店舗を新規オープン",
     "first_seen": "2026-12-21"
   },
   {
     "name": "【沖縄県5店舗目】県内初導入のFIT-VOICE、ゴルフ・O2ルーム・H2ルームまで完備!運動が得意じゃなくても大丈夫!まずは気分転換から!FIT-EASY 北谷店 1/13(水)グランドオープン決定",
     "name_zh": "縣內首家FIT-VOICE，高爾夫、O2室、H2室設施齊全！如果您不擅長運動，也不必擔心！從改變節奏開始！ FIT-EASY 北谷店",
-    "date_start": "2026-12-21",
-    "date_end": "2027-01-20",
+    "date_start": "2026-12-22",
+    "date_end": "2027-01-21",
     "url": "https://prtimes.jp/main/html/rd/p/000001158.000099487.html",
     "source": "prtimes",
     "category": "新開張",
@@ -1949,17 +1944,6 @@
     "description_ja": "【沖縄県5店舗目】県内初導入のFIT-VOICE、ゴルフ・O2ルーム・H2ルームまで完備!運動が得意じゃなくても大丈夫!まずは気分転換から!FIT-EASY 北谷店 1/13(水)グランドオープン決定",
     "location_ja": "フィットイージー株式会社",
     "first_seen": "2026-12-19"
-  },
-  {
-    "name": "今天是 🍋 冬至",
-    "name_zh": "🍋 冬至",
-    "date_start": "2026-12-22",
-    "date_end": "2026-12-22",
-    "url": "",
-    "source": "today_is",
-    "category": "節氣",
-    "stars": 5,
-    "description": "冬至日照時間較短，適合把夜晚留給溫泉、街區散步或觀星"
   },
   {
     "name": "クリスマスのラウンジで愉しむ特別な夜『Christmas Sparkle Night Lounge』",
@@ -2244,6 +2228,25 @@
     "description_ja": "コーラスとピアノによる、クリスマスの夜を彩るコンサート。\n乳幼児から大人の方まで、心温まるバッハの音楽に包まれ、良い未来に歩み出せますように。\n\n・開場 18:30  開演 19:00\n\n・前売り: 一般 1,000円大学生 500円高校生以下 200円幼児無料\n当日は一般 300円増し\n\n・駐車場は近隣をご利用頂けます。",
     "location_ja": "那覇新都心キリスト教会 ・ 那覇市",
     "first_seen": "2026-11-19"
+  },
+  {
+    "name": "デジタル作品の発表から親子で楽しむロボット体験まで ヒューマンアカデミーが協力する全国7会場の最終開催地 「探究フェス2026沖縄」12月26日(土)・27日(日)宜野湾で開催",
+    "name_zh": "探索節2026沖繩",
+    "date_start": "2026-12-26",
+    "date_end": "2026-12-26",
+    "url": "https://prtimes.jp/main/html/rd/p/000002236.000005089.html",
+    "source": "prtimes",
+    "category": "",
+    "stars": 0,
+    "description": "從數位作品的展示到家長和孩子們可以一起享受的機器人體驗，修曼學院主辦的全國7個會場「探索節2026沖繩」的最終會場將於12月26日（星期六）和27日（星期日）在宜野灣舉行",
+    "image": "https://prcdn.freetls.fastly.net/release_image/5089/2236/5089-2236-f641d37584b83ebb01754033da3ce433-1650x953.png",
+    "location": "人類",
+    "price": "",
+    "official_url": "",
+    "name_zh_full": "從數位作品的展示到家長和孩子們可以一起享受的機器人體驗，修曼學院主辦的全國7個會場「探索節2026沖繩」的最終會場將於12月26日（星期六）和27日（星期日）在宜野灣舉行",
+    "description_ja": "デジタル作品の発表から親子で楽しむロボット体験まで ヒューマンアカデミーが協力する全国7会場の最終開催地 「探究フェス2026沖縄」12月26日(土)・27日(日)宜野湾で開催",
+    "location_ja": "ヒューマン",
+    "first_seen": "2026-12-22"
   },
   {
     "name": "沖縄インターナショナルピースカップ2026",
@@ -3226,23 +3229,6 @@
     "first_seen": "2026-12-16"
   },
   {
-    "name": "沖縄黒糖オブ・ザ・イヤー2年連続No.1!(※) 「バターのいとこ 波照間黒糖味」2027年1月15日(金)期間限定発売開始",
-    "name_zh": "奶油的表哥波照間黑糖口味",
-    "date_start": "2027-01-15",
-    "date_end": "2027-01-15",
-    "url": "https://prtimes.jp/main/html/rd/p/000000106.000086049.html",
-    "source": "prtimes",
-    "category": "",
-    "stars": 0,
-    "description": "連續兩年沖繩年度黑糖第一名！ (*)「奶油的表哥波照間黑糖口味」將於2027年1月15日星期五限時發售",
-    "image": "https://prcdn.freetls.fastly.net/release_image/86049/106/86049-106-23396faa48b8a94c8f0fec2292740795-3900x2600.jpg",
-    "location": "株式会社GOODNEWS",
-    "price": "",
-    "official_url": "",
-    "description_ja": "沖縄黒糖オブ・ザ・イヤー2年連続No.1!(※) 「バターのいとこ 波照間黒糖味」2027年1月15日(金)期間限定発売開始",
-    "first_seen": "2026-12-18"
-  },
-  {
     "name": "本部八重岳櫻花祭",
     "name_zh": "本部八重岳櫻花祭",
     "date_start": "2027-01-16",
@@ -3617,6 +3603,23 @@
     "first_seen": "2026-12-08"
   },
   {
+    "name": "社長一人で動かす会社から、組織で動く会社へ。沖縄の経営者向け実践型セミナーを1月20日・2月26日に開催",
+    "name_zh": "從單一總裁經營的公司到組織經營的公司。 1月20日、2月26日舉辦沖繩管理者實作研討會",
+    "date_start": "2027-01-20",
+    "date_end": "2027-02-26",
+    "url": "https://prtimes.jp/main/html/rd/p/000000003.000195831.html",
+    "source": "prtimes",
+    "category": "",
+    "stars": 0,
+    "description": "從單一總裁經營的公司到組織經營的公司。 1月20日、2月26日舉辦沖繩管理者實作研討會",
+    "image": "https://prcdn.freetls.fastly.net/release_image/195831/3/195831-3-8f33d396cd24bb7e4c6e3e1918cae4a7-1200x630.jpg",
+    "location": "Edift",
+    "price": "",
+    "official_url": "",
+    "description_ja": "社長一人で動かす会社から、組織で動く会社へ。沖縄の経営者向け実践型セミナーを1月20日・2月26日に開催",
+    "first_seen": "2026-12-22"
+  },
+  {
     "name": "ＪＴＯ先島諸島 自転車旅　宮古島～石垣島～西表島　２０２７　Sakishima islands Miyako Ishigaki Iriomote round bicycle journey",
     "name_zh": "JTO 崎島列島自行車之旅",
     "date_start": "2027-01-21",
@@ -3842,7 +3845,7 @@
     "first_seen": "2026-12-08"
   },
   {
-    "name": "🌸🌸🌸第20回やえせ桜まつり🌸🌸🌸",
+    "name": "第20回やえせ桜まつり",
     "name_zh": "🇨🇳第20屆八重瀨櫻花祭🇨🇳🇨🇳",
     "date_start": "2027-01-25",
     "date_end": "2027-02-07",
