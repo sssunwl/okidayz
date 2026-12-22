@@ -1,66 +1,66 @@
 {
-  "generated": "2026-12-21 10:27",
+  "generated": "2026-12-22 12:25",
   "fetched": 19,
   "summarized": 0,
   "skipped": [
     {
-      "item": "沖縄タイムス：アルミ缶回収の売り上げ全額を寄付へ　沖縄・北中城中の生徒らS",
+      "item": "沖縄タイムス：ウミガメ料理「ドゥー汁煮」が20分で完売　沖縄・石垣市のお魚",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：浦添市城間の路上でひったくり　後ろから近づき財布奪う　70代",
+      "item": "沖縄タイムス：マグロ解体に「すごい！」の連続　宜野湾・喜友名区、公民館でお",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：那覇市与儀で不発弾処理　12月22日午前10時から　40世帯",
+      "item": "沖縄タイムス：RBC元アナウンサーが否認「全く身に覚えがありません」　元同",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：「棋聖も驚いたのでは」　1682年、浜比嘉と四世本因坊道策の",
+      "item": "沖縄タイムス：社会人バスケ九州予選　沖縄ゼネラル、YOUMORE沖縄が3位",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：キングス、ホームで連勝　神戸に79－70　バスケBリーグ　西",
+      "item": "沖縄タイムス：【詳しく】沖縄初の「義務教育学校」設置へ　小中9年間を一つの",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：「道の真ん中で女性が倒れている」午前4時の通報　東村で80代",
+      "item": "沖縄タイムス：テニスSENKO CUP　比嘉明人が40歳以上ラストV、単複",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：「沖縄の人もやるときはやる」　米軍関係車両が炎上したコザ騒動",
+      "item": "沖縄タイムス：「スポーツでも何でもベスト3に」　高さ8メートル超のシンボル",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：市町村をまたぐ移動を便利に　うるま・沖縄市と浦添・北谷を結ぶ",
+      "item": "沖縄タイムス：ライフル九州高校新人　興南勢躍進　大宜見・照屋組V、難波・神",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：【沖縄の天気】12月21日から22日　沖縄本島地方・宮古島地",
+      "item": "沖縄タイムス：「特別な日に行く、浮き浮きする店」　1963年創業、宮古島で",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：［大弦小弦］「わが国の覚悟」を嗤う - 大弦小弦",
+      "item": "沖縄タイムス：【沖縄選抜の選手名簿あり】全国中学バレー、25日開幕　沖縄選",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：【沖縄の社食潜入】浦添総合病院　レストランティーダ　多彩な職",
+      "item": "沖縄タイムス：ごぼうのポタージュや舞茸おかゆ　店舗の味をレトルト食品で再現",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：北風ビューッ　沖縄各地で今季最低気温　国頭村奥で14.2度、",
+      "item": "沖縄タイムス：≪おでん東大店主殺害≫被告の夫、虚偽証言の指示「一切ない」と",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：米軍の拠点化、条件の一つは「水」　自衛隊が島々の資源調査　港",
+      "item": "沖縄タイムス：【沖縄不動産のいま】高騰続いた宮古・八重山の住宅地価、先行き",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：沖縄本島縦断の鉄軌道構想実現へ　国と県が協議体設置　関連経費",
+      "item": "沖縄タイムス：「300年続く会社にしよう」　父と交わした約束を胸に　電気用",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：陸自隊員、船浮の水源地を複数回訪問　「インフラ設備等を把握」",
+      "item": "沖縄タイムス：「これっぽっちでどこに住めというのか」　那覇の築50年超マン",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
