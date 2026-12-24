@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-23T12:11:02+09:00",
+  "generated_at": "2026-12-24T11:52:48+09:00",
   "items": [
+    {
+      "id": "today-6a1336b6",
+      "kind": "today",
+      "title": "🐈 貓の日",
+      "summary": "2-22音似「喵喵喵」，散步時常會遇到在街角曬太陽的島貓",
+      "source": "today_is",
+      "url": "",
+      "date": "2027-02-22",
+      "date_end": "2027-02-22",
+      "area": "全島",
+      "category": "生活",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": null
+    },
     {
       "id": "event-c7bab597",
       "kind": "event",
@@ -3230,29 +3246,6 @@
       "vibe": false
     },
     {
-      "id": "event-dac1370e",
-      "kind": "event",
-      "title": "星期三阿特姆合唱團 20 週年聖誕音樂會",
-      "summary": "",
-      "source": "okimeguri",
-      "url": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/10/1223%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%9C%89%EF%BC%89.pdf",
-      "date": "2026-12-23",
-      "date_end": "2026-12-23",
-      "area": "那霸",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-16",
-      "image": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/12/1223_%E3%82%A2%E3%82%A4%E3%82%AD%E3%83%A3%E3%83%83%E3%83%81%E7%94%BB%E5%83%8F%E7%94%A8-2.jpg",
-      "image_credit": "圖：naha-palette.jp",
-      "image_credit_url": "https://naha-palette.jp/gekijo/cms/wp-content/uploads/2026/10/1223%EF%BC%88%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E6%9C%89%EF%BC%89.pdf",
-      "name_ja": "2026 年 12 月 23 日水 合唱団アーテム結成20周年 クリスマスコンサート",
-      "location": "調色盤市民劇場/那霸市",
-      "location_ja": "パレット市民劇場 ・ 那覇市",
-      "price": "有料"
-    },
-    {
       "id": "event-6af7b35e",
       "kind": "event",
       "title": "【沖縄・南風原町】食体験と出会いが人生を豊かにする。「お料理とお酒 結い廻」が2026年12月23日(水)オープン",
@@ -3790,24 +3783,6 @@
       "name_ja": "企画展「史跡首里城跡―発掘調査の軌跡ー」",
       "location": "沖繩縣埋藏文化遺產中心特別展示室 ・沖繩縣中神郡西原町上原 193-7",
       "price": "免費"
-    },
-    {
-      "id": "event-42216016",
-      "kind": "event",
-      "title": "国際女子野球クリスマスリーグ2026 開催決定",
-      "summary": "今年も沖縄で国際女子野球クリスマスリーグを開催します\n\n国内外から集まった女子野球選手が、所属チームの枠を越えてチームを結成。\n海外選手、日本女子野球のトップクラスの指導者と一緒に、野球を通じて交流できる特別な6日間です\n\n野球だけでなく…",
-      "source": "okimeguri",
-      "url": "https://www.instagram.com/p/DedUWT-mTYs/",
-      "date": "2026-12-18",
-      "date_end": "2026-12-23",
-      "area": "中部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-23",
-      "location": "嘉手納野球場、オキハム読谷平和の森球場 ・ 中頭郡嘉手納町",
-      "price": "有料"
     },
     {
       "id": "event-5db08364",
