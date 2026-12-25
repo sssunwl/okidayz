@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 18:59",
+  "updated": "2026-12-26 03:29",
   "source": "日本氣象廳（沖縄気象台）",
   "forecast_url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
   "warning_url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=471000",
@@ -62,15 +62,15 @@
       ],
       "warnings": [
         {
-          "code": "15",
-          "name": "強風注意報",
-          "level": "advisory",
+          "code": "07",
+          "name": "波浪警報",
+          "level": "warning",
           "marine": true,
           "status": "發布"
         },
         {
-          "code": "16",
-          "name": "波浪注意報",
+          "code": "15",
+          "name": "強風注意報",
           "level": "advisory",
           "marine": true,
           "status": "持續"
@@ -80,30 +80,6 @@
       "tide": [
         {
           "label": "今天",
-          "date": "2026-12-25",
-          "highs": [
-            {
-              "time": "08:28",
-              "cm": 186
-            },
-            {
-              "time": "19:40",
-              "cm": 210
-            }
-          ],
-          "lows": [
-            {
-              "time": "01:46",
-              "cm": -32
-            },
-            {
-              "time": "13:53",
-              "cm": 78
-            }
-          ]
-        },
-        {
-          "label": "明天",
           "date": "2026-12-26",
           "highs": [
             {
@@ -125,10 +101,34 @@
               "cm": 75
             }
           ]
+        },
+        {
+          "label": "明天",
+          "date": "2026-12-27",
+          "highs": [
+            {
+              "time": "09:56",
+              "cm": 182
+            },
+            {
+              "time": "21:20",
+              "cm": 196
+            }
+          ],
+          "lows": [
+            {
+              "time": "03:20",
+              "cm": -21
+            },
+            {
+              "time": "15:31",
+              "cm": 73
+            }
+          ]
         }
       ],
-      "verdict": "caution",
-      "verdict_label": "注意報發布中",
+      "verdict": "avoid",
+      "verdict_label": "警報發布中",
       "verdict_reason": "氣象廳今天預報　風：北風，強／浪：3 公尺後轉 4 公尺"
     },
     {
@@ -187,15 +187,15 @@
       ],
       "warnings": [
         {
-          "code": "15",
-          "name": "強風注意報",
-          "level": "advisory",
+          "code": "07",
+          "name": "波浪警報",
+          "level": "warning",
           "marine": true,
           "status": "發布"
         },
         {
-          "code": "16",
-          "name": "波浪注意報",
+          "code": "15",
+          "name": "強風注意報",
           "level": "advisory",
           "marine": true,
           "status": "持續"
@@ -205,30 +205,6 @@
       "tide": [
         {
           "label": "今天",
-          "date": "2026-12-25",
-          "highs": [
-            {
-              "time": "08:28",
-              "cm": 186
-            },
-            {
-              "time": "19:40",
-              "cm": 210
-            }
-          ],
-          "lows": [
-            {
-              "time": "01:46",
-              "cm": -32
-            },
-            {
-              "time": "13:53",
-              "cm": 78
-            }
-          ]
-        },
-        {
-          "label": "明天",
           "date": "2026-12-26",
           "highs": [
             {
@@ -250,10 +226,34 @@
               "cm": 75
             }
           ]
+        },
+        {
+          "label": "明天",
+          "date": "2026-12-27",
+          "highs": [
+            {
+              "time": "09:56",
+              "cm": 182
+            },
+            {
+              "time": "21:20",
+              "cm": 196
+            }
+          ],
+          "lows": [
+            {
+              "time": "03:20",
+              "cm": -21
+            },
+            {
+              "time": "15:31",
+              "cm": 73
+            }
+          ]
         }
       ],
-      "verdict": "caution",
-      "verdict_label": "注意報發布中",
+      "verdict": "avoid",
+      "verdict_label": "警報發布中",
       "verdict_reason": "氣象廳今天預報　風：北風，強／浪：3 公尺後轉 4 公尺"
     },
     {
@@ -312,15 +312,15 @@
       ],
       "warnings": [
         {
-          "code": "15",
-          "name": "強風注意報",
-          "level": "advisory",
+          "code": "07",
+          "name": "波浪警報",
+          "level": "warning",
           "marine": true,
           "status": "發布"
         },
         {
-          "code": "16",
-          "name": "波浪注意報",
+          "code": "15",
+          "name": "強風注意報",
           "level": "advisory",
           "marine": true,
           "status": "持續"
@@ -330,30 +330,6 @@
       "tide": [
         {
           "label": "今天",
-          "date": "2026-12-25",
-          "highs": [
-            {
-              "time": "08:28",
-              "cm": 186
-            },
-            {
-              "time": "19:40",
-              "cm": 210
-            }
-          ],
-          "lows": [
-            {
-              "time": "01:46",
-              "cm": -32
-            },
-            {
-              "time": "13:53",
-              "cm": 78
-            }
-          ]
-        },
-        {
-          "label": "明天",
           "date": "2026-12-26",
           "highs": [
             {
@@ -375,10 +351,34 @@
               "cm": 75
             }
           ]
+        },
+        {
+          "label": "明天",
+          "date": "2026-12-27",
+          "highs": [
+            {
+              "time": "09:56",
+              "cm": 182
+            },
+            {
+              "time": "21:20",
+              "cm": 196
+            }
+          ],
+          "lows": [
+            {
+              "time": "03:20",
+              "cm": -21
+            },
+            {
+              "time": "15:31",
+              "cm": 73
+            }
+          ]
         }
       ],
-      "verdict": "caution",
-      "verdict_label": "注意報發布中",
+      "verdict": "avoid",
+      "verdict_label": "警報發布中",
       "verdict_reason": "氣象廳今天預報　風：北風，強／浪：3 公尺後轉 4 公尺"
     }
   ]
