@@ -16,6 +16,7 @@
     "https://goyah.net/okinawa_event/archives/10286",
     "https://goyah.net/okinawa_event/archives/10324",
     "https://goyah.net/okinawa_event/archives/10422",
+    "https://goyah.net/okinawa_event/archives/10427",
     "https://goyah.net/okinawa_event/archives/9188",
     "https://goyah.net/okinawa_event/archives/9221",
     "https://goyah.net/okinawa_event/archives/9227",
@@ -818,6 +819,7 @@
     "https://prtimes.jp/main/html/rd/p/000000039.000089740.html",
     "https://prtimes.jp/main/html/rd/p/000000042.000178799.html",
     "https://prtimes.jp/main/html/rd/p/000000043.000178799.html",
+    "https://prtimes.jp/main/html/rd/p/000000044.000011265.html",
     "https://prtimes.jp/main/html/rd/p/000000045.000023869.html",
     "https://prtimes.jp/main/html/rd/p/000000049.000023869.html",
     "https://prtimes.jp/main/html/rd/p/000000049.000039610.html",
@@ -867,6 +869,7 @@
     "https://prtimes.jp/main/html/rd/p/000000823.000021621.html",
     "https://prtimes.jp/main/html/rd/p/000000826.000017486.html",
     "https://prtimes.jp/main/html/rd/p/000001158.000099487.html",
+    "https://prtimes.jp/main/html/rd/p/000001170.000099487.html",
     "https://prtimes.jp/main/html/rd/p/000001336.000155396.html",
     "https://prtimes.jp/main/html/rd/p/000001367.000155396.html",
     "https://prtimes.jp/main/html/rd/p/000001400.000005110.html",
@@ -931,6 +934,7 @@
     "https://www.city.naha.okinawa.jp/kankou-bunka/mice/1013433.html",
     "https://www.city.naha.okinawa.jp/kurasitetuduki/animal/1002272/1008638.html",
     "https://www.city.naha.okinawa.jp/kurasitetuduki/heiwa/1002663/1002689/1002701/1013380.html",
+    "https://www.city.naha.okinawa.jp/kurasitetuduki/kankyou/1002013/1009609.html",
     "https://www.city.naha.okinawa.jp/kurasitetuduki/sankaku-kyoudou/1002706/1004745/1004833/1007488/1012609.html",
     "https://www.city.naha.okinawa.jp/lib/n-courseguidance/1011768.html",
     "https://www.city.naha.okinawa.jp/lib/n-ohanasi/1006711.html",
@@ -1763,5 +1767,5 @@
     "prtimes",
     "visitokinawa"
   ],
-  "updated": "2026-12-24T03:06:03.445755"
+  "updated": "2026-12-25T02:57:01.909871"
 }
