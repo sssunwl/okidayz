@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:06:03+09:00",
+  "generated_at": "2026-12-25T11:43:54+09:00",
   "items": [
     {
       "id": "today-6a1336b6",
@@ -3449,29 +3449,6 @@
       "tourist_impact": "high",
       "local_life": false,
       "vibe": false
-    },
-    {
-      "id": "event-09236a7c",
-      "kind": "event",
-      "title": "觀星 12月24日（星期四）欣賞神聖夜空超級月亮",
-      "summary": "日期2026/12/24 (星期四)\n時間 19:3020:30\n地點 5F 舞台天空\n致今天也努力的我\n星空下的片刻放鬆\n夜間獎勵，星空時光\n\n我仰望著那些從未改變過的星星。一種奢華的消磨時光的方式\n今晚，Rycom 的屋頂對我來說是一…",
-      "source": "okimeguri",
-      "url": "https://okinawarycom.aeonmall.jp/event/0ff4759f-9681-4471-8827-ce110316fbbf",
-      "date": "2026-12-24",
-      "date_end": "2026-12-24",
-      "area": "中部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-16",
-      "image": "https://image-cdn.aeonmall.jp/uploads/2a943c5e-0dfc-4f64-86dd-c6ba787580c0.jpg?width=1200&amp",
-      "image_credit": "圖：okinawarycom.aeonmall.jp",
-      "image_credit_url": "https://okinawarycom.aeonmall.jp/event/0ff4759f-9681-4471-8827-ce110316fbbf",
-      "name_ja": "星空観賞12月24日(木) 聖夜の夜空 スーパームーンをたのしもう",
-      "location": "永旺夢樂城沖繩來客夢 5F Stage Sky / 北中城村",
-      "location_ja": "イオンモール沖縄ライカム　5F ステージスカイ ・ 北中城村",
-      "time": "19:30–20:30"
     },
     {
       "id": "event-f07a96a2",
