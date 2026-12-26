@@ -1,66 +1,66 @@
 {
-  "generated": "2026-12-25 11:42",
+  "generated": "2026-12-26 11:29",
   "fetched": 19,
   "summarized": 0,
   "skipped": [
     {
-      "item": "沖縄タイムス：中学ハンド・ジュニアセレクト杯　男子沖縄選抜が決勝進出　女子",
+      "item": "沖縄タイムス：11月の沖縄観光客数90万9200人　前年同月比1.6％増　",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：沖縄の花き産出額、ピーク時の159億円から82億円に　生産者",
+      "item": "沖縄タイムス：アイムホームが一戸建て販売数と売上高で1位　沖縄ハウスメーカ",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：【選手名簿あり】全国高校ラグビー　名護、2大会ぶり花園　全員",
+      "item": "沖縄タイムス：首里城公園で琉球料理を学ぶ　「花ぼうる」の形作り体験や歴史講",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：本場メキシコの新感覚タコス　3年連続ミシュラン掲載の人気店が",
+      "item": "沖縄タイムス：皿やカップ、シーサーなど千点以上　那覇で陶芸の展示販売　入場",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：『デューン　砂の惑星PART3』英雄崇拝が招く暴走【スターシ",
+      "item": "沖縄タイムス：80代男性宅に侵入した疑い　在沖縄米兵の男を現行犯逮捕　リバ",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：国道331号の歩道橋でボルト腐食発見　国道58号の落下事故受",
+      "item": "沖縄タイムス：「大声抗議対策を」「議論の時間必要」　沖縄全戦没者追悼式の意",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：浦添市、子育て支援センターの条例未制定を謝罪　「問題ない」と",
+      "item": "沖縄タイムス：「残りの人生を楽しみたい」　宜野湾市の宮平商店、68年の営業",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：PFAS汚染、沖縄県が米軍に直接説明したいと申し出たのに…　",
+      "item": "沖縄タイムス：思いやり予算、5年間で1兆6600億円　日米合意、前回を大幅",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：検問通過した車を追跡、職務質問すると…　酒気帯び運転の疑いで",
+      "item": "沖縄タイムス：海保、2027年度予算は前年比39％増の4120億円　中国海",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：先島の住民避難、輸送は民間の航空機と船を想定　国民保護計画、",
+      "item": "沖縄タイムス：竹富町と多良間村に避難シェルター整備へ　消防庁、工事費25億",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：浦添市長らボーナス増を可決　新体育館問題で「到底認められない",
+      "item": "沖縄タイムス：辺野古新基地建設の関連経費、過去最高3458億円　2027年",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：まん丸いおしりがチャームポイント　3代目ヤンバルクイナに名前",
+      "item": "沖縄タイムス：【記者の解説】2027年度の沖縄関係予算　辺野古新基地容認の",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：「大丈夫ですか」「大丈夫そう」 運転手、通報せず去る　高校生",
+      "item": "沖縄タイムス：【識者の解説】税制優遇は一時的な手段　2027年度の沖縄関係",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：「誰でも対象になり得る」　沖縄県警の免許証情報流用、市民に警",
+      "item": "沖縄タイムス：沖縄関係予算案、3178億円に決定　概算要求から281億円上",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "沖縄タイムス：【記者解説】普天間返還条件に課題山積　辺野古新基地の工期や滑",
+      "item": "沖縄タイムス：PFAS対策に10億8500万円を計上　環境省、有害性評価の",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
