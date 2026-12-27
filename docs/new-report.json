@@ -1,9 +1,37 @@
 {
-  "generated": "2026-12-26 11:30",
-  "listed": 145,
+  "generated": "2026-12-27 10:46",
+  "listed": 142,
   "asked": 45,
   "kept": 0,
   "skipped": [
+    {
+      "item": "飛行機に乗らなくても、マイルは貯まる。貯め方・使い方をゼロか",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "株式会社あしびかんぱにーは、アニメ映画『超かぐや姫！』による",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "セブン‐イレブンがTBS系『ジョブチューン』の「コンビニスイ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【2027年リユース大予言】出張買取「買いクル」が2026年",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【日本医師会】お年玉プレゼント企画を実施中！クロスワードクイ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【沖縄ハーバービューホテル】知られざるフランスの美食に出逢う",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "累計1,000名超が入学したNIJINアカデミーの学びを、放",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
     {
       "item": "【海洋博公園】「海洋博美ら海通信1月号」発行！",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
@@ -134,34 +162,6 @@
     },
     {
       "item": "【FRONTIER】 PCの買い替えを応援！お使いのPCを5",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "京浜急行電鉄×キビヤック、ホテルステイ産後ケア「TAYORU",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "スタジオAQUA新宿店、冬から春に選ばれているロケーションを",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "【防災】水を使わないトイレ『クレサナ』の売上高が約2.8倍に",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "農業の未来を、もっと身近に。若者の新規就農を支える次世代型植",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "「カラオケまねきねこ」全国47都道府県出店達成記念！公式キャ",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "兵庫県播磨町で約200名が次世代スポーツ「HADO」を体験！",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄「ザ・ヨミタンリゾート アクアグレイス」に新プラン登場！",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
