@@ -1,23 +1,175 @@
 {
-  "generated": "2026-12-28 11:17",
-  "listed": 140,
+  "generated": "2026-12-29 13:19",
+  "listed": 142,
   "asked": 45,
   "kept": 0,
   "skipped": [
     {
+      "item": "新型キャンピングカーからEV、防災まで。創業31年のトイファ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【まぐろ問屋】新年は“食べるお守り”で幕開け‼「招福万来」「",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【Neakasa 2027新春初売り】全自動猫トイレが最大3",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄・宜野湾「さふぃスパ沖縄」公式サイトをリニューアル！施設",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【そごう広島店】2027年の初売りは、1月2日（土）午前9時",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "EV急速充電器「FLASH」が全47都道府県で稼働。12月2",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "TVアニメ「夏目友人帳」の描き下ろし うたた寝ver. トレ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "操作を覚えなくていい産業動物獣医師向け電子カルテ　日本初・国",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "ゴーディー訪問・交流会(2026年12月) 実施のご報告",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "日本の再資源化技術をネパールへ。「ごみを国の宝に」するため、",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄発、女子高生バンドE’sekaiがインドで話題に！約2万",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "「FOUND NATION」が2026年の世界的クルーバトル",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄の食卓でおなじみのオリオンビールから2商品 南城市ふるさ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "2027年に向けて、欧州高級家具の「JCM Online S",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄だけの手渡しフリマ「オキバイ」、写真1枚からAIが出品文",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "エアトリ、各種プロモーションにより更なる認知拡大・ブランディ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "ラフ×ラフ、待望のファースト写真集が2027年3月12日(金",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "ブルースタイル沖縄、一般社団法人「顔晴れ会」へ100万円を寄",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "12/31　【年忘れアウフグースイベント】年末の特別な熱波体",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "レッドボックス、「2026年 年次報告書」を公開　生理用品の",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "スタジオTVB 京都店、冬から春の撮影相談会を実施！祇園、八",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "トレカプロ株式会社、計100万円を寄附　企業版ふるさと納税で",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "平和マネキン、令和8年熊本地震後の「ゆめタウンはません」「ゆ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "#21 ケビン・ジョーンズ選手 退団のご報告",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【職人仕事体験イベント】2026年 職人まつりを開催しました",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【ホテルインターゲート広島】「INTERGATE Local",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "宿の持続可能な取り組みを表彰「RYOKAN SUSTAINA",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "株式会社ツクリエ、沖縄県嘉手納町の「嘉手納町屋良東部地区地域",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "月収例38.2万円。スチームシップ 新卒の基本給を引き上げ、",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "komham、2026年の歩み。設置は延べ54件、海外実証も",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄の果実と日本のお茶が出会う。「YUM GELATO」が名",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "Anfini、「ResorTech EXPO 2026 in",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "開業10ヶ月で会員数2000名突破、堀江サウナシバコヤに次ぐ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "博多・祇園の空に、屋上プール。全24室の「Hotel Mod",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "大阪府立芦間高等学校、全国268校の頂点に！　第6回全国高校",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【おうちにプロ】数日自宅を空けた後の清掃実態に関するアンケー",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "蓄電所（系統用蓄電池）の売り案件288件の2026年のまとめ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "サイバーステップホールディングスとトレバ、沖縄市の自治会・子",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【北海道・富良野】販売開始後1分22秒で全24名分の申込｜広",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "【スカイマーク臨時便】1月・2月の追加便を「グッドトリップエ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "スキルマネジメントシステム「スキルナビ」、Peachに導入",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
       "item": "【やっぱりステーキ】約2週間で海外3店舗オープン！フィリピン",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "【イオン限定】アニメ『薬屋のひとりごと』デザインのプルオーバ",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "【最終営業日決定】26年連続ハワイベストバーガー賞受賞「TE",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄のスタディツアー参加者が累計6,000人を突破。修学旅行",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
@@ -25,163 +177,11 @@
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "2027年もCEV補助金対象に*1。Model 3は実質45",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "クリスマスイベントへゴーディー参加のご報告",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
       "item": "台湾の「舞日 Dancing For Life」、那覇の台湾",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "旅行・レジャー好きの4割超が「水中写真・動画に魅力」！プロの",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "「うんこミュージアムYOKOHAMA BAY」来場者10万人",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "新潟県が誇る幻の洋梨！西村さんの『大玉ル・レクチェ』",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "THS-白衣NETが今年の「いちばん」を集めました",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "出前館、2026年の年間デリバリートレンドを発表！",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "お年賀に、甘酒を。代官山発「おいしいあまざけ KURU」、住",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "長崎大学とビジョンインキュベイト、大学発スタートアップ創出に",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "松本人志がサプライズ参戦！賞レース王者・ファイナリストら15",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄・国際通りエリアの「琉球ソフトクリーム」が開業2周年、累",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "旅のはじまりは、トイファクトリーで！キャンピングカーのメンテ",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "【関東初出店】濃厚抹茶スイーツブランド「MAMIDORI」が",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "飛行機に乗らなくても、マイルは貯まる。貯め方・使い方をゼロか",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "株式会社あしびかんぱにーは、アニメ映画『超かぐや姫！』による",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "セブン‐イレブンがTBS系『ジョブチューン』の「コンビニスイ",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "【2027年リユース大予言】出張買取「買いクル」が2026年",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "【日本医師会】お年玉プレゼント企画を実施中！クロスワードクイ",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "【沖縄ハーバービューホテル】知られざるフランスの美食に出逢う",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "累計1,000名超が入学したNIJINアカデミーの学びを、放",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "【海洋博公園】「海洋博美ら海通信1月号」発行！",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "「＃15」竹久夢二のふるさとで受け継がれる菓子づくり。昭和2",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "【シャンパンの代わりではない】ノンアルコールの「乾杯」を特別",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "1月15日『いちごの日』に向けて新商品を展開！12月29日（",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "投資事業 エアトリCVCレポート Vol.12を公開",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "人に聞きづらい「性交痛」について、医師と学ぶ。Florica",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "全国1200の教会を訪ね、8年間毎日インスタ投稿！クリスチャ",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "全国高等学校ラグビーフットボール大会開幕！12月27日からの",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "「第24回琉球海炎祭2027」早割先行(先着)・海外在住のお",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "「ぴあふぇす in OKINAWA 2027」【オフィシャル",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "【おうちにプロ】カーペット・ラグの汚れと清掃実態に関するアン",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "広島のAI研修会社WEAVE、人型ロボット「ぎんちゃん」を迎",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "船穂運送株式会社の物流倉庫が岡山県倉敷市にて竣工",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "【ハンドボール】第35回U-15ジュニアセレクトカップ大会　",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "女性の4割超が睡眠6時間未満。“重み”で休む加重アイマスク®",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄みらいAI＆IT専門学校の学生12名がAIを活用しWeb",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "【やっぱりステーキ】大好評につき累計販売1万食突破！約300",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "FDA 『松本＝那覇』線の新規開設について",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "【第40回NAHAマラソン】どうぞお買い忘れなく！　記念Tシ",
+      "item": "クリスマスイベントへゴーディー参加のご報告",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     }
   ]
