@@ -800,6 +800,7 @@
     "https://okimeguri.com/prediction-calendar/details/events/7418",
     "https://prtimes.jp/main/html/rd/p/000000001.000193995.html",
     "https://prtimes.jp/main/html/rd/p/000000001.000194951.html",
+    "https://prtimes.jp/main/html/rd/p/000000002.000186203.html",
     "https://prtimes.jp/main/html/rd/p/000000002.000194417.html",
     "https://prtimes.jp/main/html/rd/p/000000003.000188953.html",
     "https://prtimes.jp/main/html/rd/p/000000003.000193918.html",
@@ -1757,6 +1758,8 @@
     "https://www.okinawastory.jp/event/600023771",
     "https://www.okinawastory.jp/event/600023772",
     "https://www.okinawastory.jp/event/600023773",
+    "https://www.okinawastory.jp/event/600023800",
+    "https://www.okinawastory.jp/event/600023801",
     "https://www.pref.okinawa.lg.jp/kensei/shinko/1017087/1017118/1030785/1041716.html",
     "https://www.pref.okinawa.lg.jp/kurashikankyo/shohi/1017865/1041531/1041427.html",
     "https://www.pref.okinawa.lg.jp/machizukuri/kenchiku/1013476/1041972.html"
@@ -1771,5 +1774,5 @@
     "prtimes",
     "visitokinawa"
   ],
-  "updated": "2026-12-28T02:43:51.307321"
+  "updated": "2026-12-29T04:35:59.555874"
 }
