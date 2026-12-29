@@ -560,5 +560,16 @@
 "jma_warnings": [],
 "jma_wind": "北の風",
 "jma_wave": "2メートル 後 1.5メートル"
+},
+{
+"at": "2026-12-30 08:15",
+"spot": "cape-maeda",
+"official": "禁止☓",
+"our_verdict": "caution",
+"jma_warnings": [
+"波浪注意報"
+],
+"jma_wind": "東の風 やや強く 後 南東の風 やや強く",
+"jma_wave": "1.5メートル 後 2.5メートル"
 }
 ]

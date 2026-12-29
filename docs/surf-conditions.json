@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 02:00",
+  "updated": "2026-12-30 08:15",
   "source": "日本氣象廳（沖縄気象台）",
   "forecast_url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
   "warning_url": "https://www.jma.go.jp/bosai/warning/#area_type=offices&area_code=471000",
@@ -21,46 +21,41 @@
       "jma_area_name": "本島中南部",
       "forecast": [
         {
-          "date": "2026-12-29",
-          "weather": "多雲",
-          "wind": {
-            "ja": "北東の風",
-            "zh": "東北風"
-          },
-          "wave": {
-            "ja": "1メートル 後 1.5メートル",
-            "zh": "1 公尺後轉 1.5 公尺"
-          },
-          "label": "今天"
-        },
-        {
           "date": "2026-12-30",
           "weather": "多雲轉雨",
           "wind": {
-            "ja": "東の風 後 南東の風 やや強く",
-            "zh": "東風後轉東南風，稍強"
+            "ja": "東の風 やや強く 後 南東の風 やや強く",
+            "zh": "東風，稍強後轉東南風，稍強"
           },
           "wave": {
             "ja": "1.5メートル 後 2.5メートル",
             "zh": "1.5 公尺後轉 2.5 公尺"
           },
-          "label": "明天"
+          "label": "今天"
         },
         {
           "date": "2026-12-31",
-          "weather": "雨轉多雲",
+          "weather": "多雲短暫雨",
           "wind": {
-            "ja": "南西の風 やや強く 後 北西の風 やや強く",
-            "zh": "西南風，稍強後轉西北風，稍強"
+            "ja": "西の風 やや強く 後 北西の風 やや強く",
+            "zh": "西風，稍強後轉西北風，稍強"
           },
           "wave": {
-            "ja": "2メートル",
-            "zh": "2 公尺"
+            "ja": "2メートル 後 2.5メートル",
+            "zh": "2 公尺後轉 2.5 公尺"
           },
-          "label": "後天"
+          "label": "明天"
         }
       ],
-      "warnings": [],
+      "warnings": [
+        {
+          "code": "16",
+          "name": "波浪注意報",
+          "level": "advisory",
+          "marine": true,
+          "status": "發布"
+        }
+      ],
       "tide_station": "那霸",
       "tide": [
         {
@@ -108,9 +103,9 @@
           ]
         }
       ],
-      "verdict": "info",
-      "verdict_label": "無海上相關警報",
-      "verdict_reason": "氣象廳今天預報　風：東北風／浪：1 公尺後轉 1.5 公尺"
+      "verdict": "caution",
+      "verdict_label": "注意報發布中",
+      "verdict_reason": "氣象廳今天預報　風：東風，稍強後轉東南風，稍強／浪：1.5 公尺後轉 2.5 公尺"
     },
     {
       "slug": "maeda-surf",
@@ -127,46 +122,41 @@
       "jma_area_name": "本島北部",
       "forecast": [
         {
-          "date": "2026-12-29",
-          "weather": "多雲",
-          "wind": {
-            "ja": "北東の風",
-            "zh": "東北風"
-          },
-          "wave": {
-            "ja": "1メートル 後 1.5メートル",
-            "zh": "1 公尺後轉 1.5 公尺"
-          },
-          "label": "今天"
-        },
-        {
           "date": "2026-12-30",
           "weather": "多雲轉雨",
           "wind": {
-            "ja": "東の風 後 南東の風 やや強く",
-            "zh": "東風後轉東南風，稍強"
+            "ja": "東の風 やや強く 後 南東の風 やや強く",
+            "zh": "東風，稍強後轉東南風，稍強"
           },
           "wave": {
             "ja": "1.5メートル 後 2.5メートル",
             "zh": "1.5 公尺後轉 2.5 公尺"
           },
-          "label": "明天"
+          "label": "今天"
         },
         {
           "date": "2026-12-31",
-          "weather": "雨轉多雲",
+          "weather": "多雲短暫雨",
           "wind": {
-            "ja": "南西の風 やや強く 後 北西の風 やや強く",
-            "zh": "西南風，稍強後轉西北風，稍強"
+            "ja": "西の風 やや強く 後 北西の風 やや強く",
+            "zh": "西風，稍強後轉西北風，稍強"
           },
           "wave": {
-            "ja": "2メートル",
-            "zh": "2 公尺"
+            "ja": "2メートル 後 2.5メートル",
+            "zh": "2 公尺後轉 2.5 公尺"
           },
-          "label": "後天"
+          "label": "明天"
         }
       ],
-      "warnings": [],
+      "warnings": [
+        {
+          "code": "16",
+          "name": "波浪注意報",
+          "level": "advisory",
+          "marine": true,
+          "status": "發布"
+        }
+      ],
       "tide_station": "那霸",
       "tide": [
         {
@@ -214,9 +204,9 @@
           ]
         }
       ],
-      "verdict": "info",
-      "verdict_label": "無海上相關警報",
-      "verdict_reason": "氣象廳今天預報　風：東北風／浪：1 公尺後轉 1.5 公尺"
+      "verdict": "caution",
+      "verdict_label": "注意報發布中",
+      "verdict_reason": "氣象廳今天預報　風：東風，稍強後轉東南風，稍強／浪：1.5 公尺後轉 2.5 公尺"
     },
     {
       "slug": "zanpa-surf",
@@ -233,46 +223,41 @@
       "jma_area_name": "本島中南部",
       "forecast": [
         {
-          "date": "2026-12-29",
-          "weather": "多雲",
-          "wind": {
-            "ja": "北東の風",
-            "zh": "東北風"
-          },
-          "wave": {
-            "ja": "1メートル 後 1.5メートル",
-            "zh": "1 公尺後轉 1.5 公尺"
-          },
-          "label": "今天"
-        },
-        {
           "date": "2026-12-30",
           "weather": "多雲轉雨",
           "wind": {
-            "ja": "東の風 後 南東の風 やや強く",
-            "zh": "東風後轉東南風，稍強"
+            "ja": "東の風 やや強く 後 南東の風 やや強く",
+            "zh": "東風，稍強後轉東南風，稍強"
           },
           "wave": {
             "ja": "1.5メートル 後 2.5メートル",
             "zh": "1.5 公尺後轉 2.5 公尺"
           },
-          "label": "明天"
+          "label": "今天"
         },
         {
           "date": "2026-12-31",
-          "weather": "雨轉多雲",
+          "weather": "多雲短暫雨",
           "wind": {
-            "ja": "南西の風 やや強く 後 北西の風 やや強く",
-            "zh": "西南風，稍強後轉西北風，稍強"
+            "ja": "西の風 やや強く 後 北西の風 やや強く",
+            "zh": "西風，稍強後轉西北風，稍強"
           },
           "wave": {
-            "ja": "2メートル",
-            "zh": "2 公尺"
+            "ja": "2メートル 後 2.5メートル",
+            "zh": "2 公尺後轉 2.5 公尺"
           },
-          "label": "後天"
+          "label": "明天"
         }
       ],
-      "warnings": [],
+      "warnings": [
+        {
+          "code": "16",
+          "name": "波浪注意報",
+          "level": "advisory",
+          "marine": true,
+          "status": "發布"
+        }
+      ],
       "tide_station": "那霸",
       "tide": [
         {
@@ -320,9 +305,9 @@
           ]
         }
       ],
-      "verdict": "info",
-      "verdict_label": "無海上相關警報",
-      "verdict_reason": "氣象廳今天預報　風：東北風／浪：1 公尺後轉 1.5 公尺"
+      "verdict": "caution",
+      "verdict_label": "注意報發布中",
+      "verdict_reason": "氣象廳今天預報　風：東風，稍強後轉東南風，稍強／浪：1.5 公尺後轉 2.5 公尺"
     }
   ]
 }
