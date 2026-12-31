@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:18:59+09:00",
+  "generated_at": "2026-12-31T11:56:27+09:00",
   "items": [
     {
       "id": "event-f45139bc",
@@ -3126,23 +3126,6 @@
       "location": "Jungria沖繩 ・沖繩縣國頭郡今歸仁村Kuregayama 553-1"
     },
     {
-      "id": "event-5953c2b5",
-      "kind": "event",
-      "title": "セラーレ アイランドビュッフェ",
-      "summary": "マルシェのようなごちそうに心弾む、フェスティブディナー | 年末年始の特別な夜には、大切な人と食卓を囲む時間を。 セラーレ アイランドビュッフェでは、沖縄の魚市場の活気に着想を得たマルシェスタイルのビュッフェをご用意しました。彩り豊かなサ…",
-      "source": "okimeguri",
-      "url": "https://www.hyatt.com/hyatt-regency/ja-JP/okaro-hyatt-regency-seragaki-island-okinawa/events-and-attractions?id=dfd35930-819e-33b2-bdeb-1442dd76ead6",
-      "date": "2026-12-24",
-      "date_end": "2026-12-30",
-      "area": "北部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": true,
-      "vibe": true,
-      "first_seen": "2026-12-30",
-      "location": "ハイアット リージェンシー 瀬良垣アイランド 沖縄 ・ 恩納村"
-    },
-    {
       "id": "news-82dbef80",
       "kind": "news",
       "title": "高中最後便當日　徵求家長祝福留言",
@@ -3366,28 +3349,6 @@
       "tourist_impact": "low",
       "local_life": false,
       "vibe": false
-    },
-    {
-      "id": "event-79e38243",
-      "kind": "event",
-      "title": "至12月30日琉球豪華午餐自助餐假期",
-      "summary": "非常感謝您一直以來對名城海灘琉球酒店度假村的惠顧。\n\n自助餐Nashiro將於2026年12月19日至12月30日舉辦琉球豪華自助午餐假期季節。\n\n期間，人氣自助午餐將升級。\n此外，每天都有藝術家現場表演，營造出美食與音樂交匯的華麗而優雅…",
-      "source": "okimeguri",
-      "url": "https://ryukyuhotel.kenhotels.com/news/122200",
-      "date": "2026-12-19",
-      "date_end": "2026-12-30",
-      "area": "南部",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-26",
-      "image": "https://ryukyuhotel.kenhotels.com/wp/wp-content/uploads/2026/10/37cc24f0ca17115dc14c27779358d3a7-1280x850.jpg",
-      "image_credit": "圖：ryukyuhotel.kenhotels.com",
-      "image_credit_url": "https://ryukyuhotel.kenhotels.com/news/122200",
-      "name_ja": "2026年12月19日12月30日 RYUKYU GRAND LUNCH BUFFET Holiday Season開催のお知らせ",
-      "location": "名城海灘琉球酒店及度假村 / 絲滿市",
-      "location_ja": "琉球ホテル&リゾート 名城ビーチ ・ 糸満市"
     },
     {
       "id": "event-7e6d03e7",
