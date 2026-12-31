@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:56:27+09:00",
+  "generated_at": "2026-12-31T12:29:42+09:00",
   "items": [
     {
       "id": "event-f45139bc",
@@ -2729,6 +2729,21 @@
       "price": "有料"
     },
     {
+      "id": "weather-735043f7",
+      "kind": "weather",
+      "title": "沖繩一週天氣",
+      "summary": "週四晴時多雲、週五多雲、週六多雲、週日多雲時晴、週一多雲時晴、週二有雨、週三有雨；氣溫約 13～23°C。",
+      "source": "日本氣象廳",
+      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
+      "date": "2026-12-31",
+      "date_end": null,
+      "area": "全島",
+      "category": "天氣",
+      "tourist_impact": "high",
+      "local_life": false,
+      "vibe": false
+    },
+    {
       "id": "today-7a4ee3ce",
       "kind": "today",
       "title": "🎋 大晦日",
@@ -2785,6 +2800,24 @@
       "image_credit_url": "https://ryukyuhotel.kenhotels.com/news/122866",
       "name_ja": "エイサーナイトビュッフェ",
       "location": "琉球酒店及度假村名城海灘北翼 2F 大宴會廳 ・沖繩縣絲滿市名城 963"
+    },
+    {
+      "id": "event-9305685c",
+      "kind": "event",
+      "title": "琉球軟冰淇淋",
+      "summary": "沖繩國際通地區的「琉球軟冰淇淋」迎來開業兩週年，累計銷售量突破89,000件 Google地圖上的評論超過950條，評分4.9",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000008.000154333.html",
+      "date": "2026-12-31",
+      "date_end": "2027-01-30",
+      "area": "全島",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-28",
+      "name_ja": "沖縄・国際通りエリアの「琉球ソフトクリーム」が開業2周年、累計販売89,000点突破 Googleマップのクチコミ950件以上、評価4.9",
+      "location": "琉球結株式会社"
     },
     {
       "id": "event-fa4f1124",
@@ -2940,6 +2973,27 @@
       "price": "有料"
     },
     {
+      "id": "event-4f7e022b",
+      "kind": "event",
+      "title": "YUM GELATO",
+      "summary": "沖繩水果與日本茶的邂逅。 「YUM GELATO」名護店開業，開業前6天內光顧人數超過1,000人",
+      "source": "prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000002.000186203.html",
+      "date": "2026-12-31",
+      "date_end": "2027-01-30",
+      "area": "北部",
+      "category": "新開張",
+      "tourist_impact": "low",
+      "local_life": false,
+      "vibe": false,
+      "first_seen": "2026-12-29",
+      "image": "https://prcdn.freetls.fastly.net/release_image/186203/2/186203-2-40a5f5f55db6756f91e793f040d320e7-2880x1920.png",
+      "image_credit": "圖：prtimes.jp",
+      "image_credit_url": "",
+      "name_ja": "沖縄の果実と日本のお茶が出会う。「YUM GELATO」が名護に誕生、プレオープンを含む6日間で1,000人以上が来店",
+      "location": "I AM I 株式会社"
+    },
+    {
       "id": "event-94e8f897",
       "kind": "event",
       "title": "SEAWOOD COUNTDOWN 20262027 詳情已定",
@@ -2986,39 +3040,6 @@
       "price": "有料"
     },
     {
-      "id": "weather-f09f73d2",
-      "kind": "weather",
-      "title": "沖繩一週天氣",
-      "summary": "週三有雨、週四有雨、週五多雲、週六多雲、週日多雲時晴、週一多雲時晴、週二多雲；氣溫約 13～24°C。",
-      "source": "日本氣象廳",
-      "url": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000",
-      "date": "2026-12-30",
-      "date_end": null,
-      "area": "全島",
-      "category": "天氣",
-      "tourist_impact": "high",
-      "local_life": false,
-      "vibe": false
-    },
-    {
-      "id": "event-ce37ee36",
-      "kind": "event",
-      "title": "琉球軟冰淇淋",
-      "summary": "沖繩國際通地區的「琉球軟冰淇淋」迎來開業兩週年，累計銷售量突破89,000件 Google地圖上的評論超過950條，評分4.9",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000008.000154333.html",
-      "date": "2026-12-30",
-      "date_end": "2027-01-29",
-      "area": "全島",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-28",
-      "name_ja": "沖縄・国際通りエリアの「琉球ソフトクリーム」が開業2周年、累計販売89,000点突破 Googleマップのクチコミ950件以上、評価4.9",
-      "location": "琉球結株式会社"
-    },
-    {
       "id": "event-b7ea358d",
       "kind": "event",
       "title": "Yuku Sushi Kuru Sushi ★ 年末年初特別自助午餐",
@@ -3039,27 +3060,6 @@
       "name_ja": "ゆく寿司くる寿司★年末年始スペシャルランチビュッフェ",
       "location": "THE ORION BEER DINING ・ 沖縄県那覇市安里１丁目２−２１ 1階",
       "price": "有料"
-    },
-    {
-      "id": "event-2a2cba14",
-      "kind": "event",
-      "title": "YUM GELATO",
-      "summary": "沖繩水果與日本茶的邂逅。 「YUM GELATO」名護店開業，開業前6天內光顧人數超過1,000人",
-      "source": "prtimes",
-      "url": "https://prtimes.jp/main/html/rd/p/000000002.000186203.html",
-      "date": "2026-12-30",
-      "date_end": "2027-01-29",
-      "area": "北部",
-      "category": "新開張",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-12-29",
-      "image": "https://prcdn.freetls.fastly.net/release_image/186203/2/186203-2-40a5f5f55db6756f91e793f040d320e7-2880x1920.png",
-      "image_credit": "圖：prtimes.jp",
-      "image_credit_url": "",
-      "name_ja": "沖縄の果実と日本のお茶が出会う。「YUM GELATO」が名護に誕生、プレオープンを含む6日間で1,000人以上が来店",
-      "location": "I AM I 株式会社"
     },
     {
       "id": "event-6a735b59",
@@ -3372,27 +3372,6 @@
       "location": "沖繩美麗山公園/東南植物園/沖繩市",
       "location_ja": "美らヤシパークオキナワ・東南植物楽園 ・ 沖縄市",
       "price": "有料"
-    },
-    {
-      "id": "event-d70b7e0c",
-      "kind": "event",
-      "title": "聖誕夢幻燈飾",
-      "summary": "每年的12月至隔年1月，不論大人或小孩都可以在沖繩兒童王國欣賞到燈飾、雷射燈光秀和美麗雪景。",
-      "source": "visitokinawa",
-      "url": "https://www.xmas-fantasy.com/english.html#china2",
-      "date": "2026-12-19",
-      "date_end": "2026-12-31",
-      "area": "全島",
-      "category": "活動",
-      "tourist_impact": "low",
-      "local_life": false,
-      "vibe": false,
-      "first_seen": "2026-11-09",
-      "image": "https://visitokinawajapan.com/wp-content/uploads/2021/11/ev153_01_chirstmas-fantasy.webp",
-      "image_credit": "圖：xmas-fantasy.com",
-      "image_credit_url": "https://www.xmas-fantasy.com/english.html#china2",
-      "location": "沖繩兒童王國",
-      "price": "須購買門票"
     },
     {
       "id": "event-01218135",
