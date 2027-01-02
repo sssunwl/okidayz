@@ -1,9 +1,29 @@
 {
-  "generated": "2027-01-01 12:00",
-  "listed": 140,
+  "generated": "2027-01-02 11:48",
+  "listed": 141,
   "asked": 45,
   "kept": 0,
   "skipped": [
+    {
+      "item": "BUDDICA、「新春初売り2027」を1月2日から開催　直",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "『Mr.都市伝説 関暁夫の裏都市伝説』、新作「呪い地」全17",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "冬の石垣島を食べ歩こう！石垣牛・島魚・八重山そばがお得に。て",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "自立支援型デイ®サービス「レッツ倶楽部名護宇茂佐」を沖縄県名",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "Awichとオーケストラの共演豪華客演を迎えた「Red Bu",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
     {
       "item": "【沖縄・古宇利島】沖縄・古宇利島「One Suite Hot",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
@@ -22,7 +42,7 @@
     },
     {
       "item": "【イラフ SUI ラグジュアリーコレクションホテル 沖縄宮古",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+      "reason": "新聞稿抓取失敗（HTTPSConnectionPool(host='prtimes.com', port=443): Read timed out. (read timeout=20)）"
     },
     {
       "item": "【ウェスティンホテル仙台】ホテル総支配人に、笹川 昭一が就任",
@@ -145,23 +165,7 @@
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
-      "item": "操作を覚えなくていい産業動物獣医師向け電子カルテ　日本初・国",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "ゴーディー訪問・交流会(2026年12月) 実施のご報告",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "日本の再資源化技術をネパールへ。「ごみを国の宝に」するため、",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
       "item": "沖縄発、女子高生バンドE’sekaiがインドで話題に！約2万",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "「FOUND NATION」が2026年の世界的クルーバトル",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {

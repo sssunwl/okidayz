@@ -1,8 +1,40 @@
 {
-  "generated": "2027-01-01 12:00",
-  "fetched": 19,
+  "generated": "2027-01-02 11:48",
+  "fetched": 15,
   "summarized": 0,
   "skipped": [
+    {
+      "item": "沖縄タイムス：元日夜の住宅街でひき逃げか　掃除中の87歳男性が骨折　うるま",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：「風が強い」と連絡の後に… 宜野湾から座間味へ向かったヨット",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：沖縄最大規模のスケートボード場「愛称付けて」　沖縄・宜野湾市",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：頭に♡マーク「かわいくてたまらない」　カラオケ店の黒ヤギ花ち",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：［沖縄days］校内の雑草ムシャムシャ　那覇市・寄宮中学校 ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：学業・健康・商売繁盛…2027年の願いは　沖縄各地で初詣にぎ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：年賀状配達「１通１通、丁寧に」　那覇中央郵便局で出発式 - ",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
+    {
+      "item": "沖縄タイムス：首里城公園で「新春の宴」　復元正殿から国王・王妃が登場　来場",
+      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
+    },
     {
       "item": "沖縄タイムス：初日の出　雲間から陽光　あいにくの雨でも「いい一年になりそう",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
@@ -13,54 +45,6 @@
     },
     {
       "item": "沖縄タイムス：毎日芸術賞　兼島拓也さんに新設「堤戯曲賞」　沖縄県出身 - ",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄タイムス：沖縄公庫理事に崎山美香氏　内閣府、1月1日付で任命【顔写真あ",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄タイムス：［社説］世界史のなかの沖縄　小さな島に宿る「場の力」 - 社",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄タイムス：相手は米軍…それでもPFAS汚染の責任「政府は正面から申し入",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄タイムス：惜しまれつつ閉店した老舗まんじゅう店　心動かされた常連客96",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄タイムス：メェ～でたい　2027年は未年　長寿の羊、草をおいしそうにモ",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄タイムス：元環境相、沖縄のPFAS「米軍が汚染源」　原田氏、2019年",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄タイムス：新年へお守り作り奮闘　名護の仲尾次・川上・呉我・田井等　羽地",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄タイムス：平良さん（向陽高3年）書道全国2位　個性を大切にする筆運び　",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄タイムス：2027年の沖縄経済、期待と懸念　専門家6氏の予測は - 沖",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄タイムス：GW2050、実現へ加速　基地返還が開発の鍵　普天間・牧港・",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄タイムス：手取り額・子育て支援予算「2倍」へ　古謝知事、4月から新体制",
-      "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
-    },
-    {
-      "item": "沖縄タイムス：衆院解散あるか　沖縄4選挙区、候補者の構図は　2027年の県",
       "reason": "OpenAI 呼叫失敗（Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.）"
     },
     {
